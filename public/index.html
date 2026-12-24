@@ -4,38 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
-    <title>OtterSolutions — Apps locales, aprendizaje y utilidades para Windows</title>
-    <meta name="description" content="Portal oficial de OtterSolutions: OtterHTML, OtterOffice y OtterSwiss. Versiones actuales, tamaños, SHA-256 reales, changelogs y descargas directas." />
-    <meta property="og:title" content="OtterSolutions — Suite de software local para Windows" />
-    <meta property="og:description" content="OtterHTML, OtterOffice y OtterSwiss: aprendizaje interactivo, preparación para certificaciones y utilidades nativas con integridad verificable (MIT)." />
+    <title>OtterSolutions — Software nativo de código abierto para Windows</title>
+    <meta name="description" content="Descarga oficial de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 (x64): instaladores, tamaños reales, hashes SHA-256, changelogs y licencias." />
+    <meta property="og:title" content="OtterSolutions — Software nativo para Windows (MIT)" />
+    <meta property="og:description" content="OtterHTML v1.3.0, OtterOffice v2.0.0 y OtterSwiss v7.3.2 con verificación Minisign/SHA-256 e historial completo." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/img/ottersolutions.png?v=10" />
+    <meta property="og:image" content="/img/ottersolutions.png?v=12" />
     <meta name="twitter:card" content="summary" />
-    <link rel="icon" type="image/png" href="/img/ottersolutions-64.png?v=10" />
-    <link rel="apple-touch-icon" href="/img/ottersolutions.png?v=10" />
-    <link rel="stylesheet" href="/styles.css?v=11" />
-    <script src="/theme-init.js?v=10"></script>
+    <link rel="icon" type="image/png" href="/img/ottersolutions-64.png?v=12" />
+    <link rel="apple-touch-icon" href="/img/ottersolutions.png?v=12" />
+    <link rel="stylesheet" href="/styles.css?v=12" />
+    <script src="/theme-init.js?v=12"></script>
   </head>
   <body>
-    <a class="skip-link" href="#apps">Saltar al contenido principal</a>
-
-    <div class="sky-backdrop" aria-hidden="true">
-      <div class="sky-glow glow-a"></div>
-      <div class="sky-glow glow-b"></div>
-      <div class="sky-stars stars-a"></div>
-      <div class="sky-stars stars-b"></div>
-    </div>
+    <a class="skip-link" href="#apps">Saltar a las aplicaciones</a>
 
     <header class="site-header" id="site-header">
       <div class="container header-inner">
         <a class="brand" href="#inicio" aria-label="OtterSolutions inicio">
-          <img src="/img/ottersolutions.png?v=10" alt="Logo de OtterSolutions" width="34" height="34" class="brand-mark" />
-          <span class="brand-name">OtterSolutions</span>
+          <img src="/img/ottersolutions.png?v=12" alt="Logo de OtterSolutions" width="32" height="32" class="brand-mark" />
+          <span>OtterSolutions</span>
         </a>
         <nav class="site-nav" aria-label="Navegación principal">
           <a href="#apps" class="nav-link">Aplicaciones</a>
           <a href="#changelog" class="nav-link">Changelog</a>
-          <a href="#filosofia" class="nav-link">Filosofía</a>
+          <a href="#criterio" class="nav-link">Criterio</a>
           <a href="#legal" class="nav-link">Privacidad y legal</a>
         </nav>
         <div class="header-actions">
@@ -52,202 +45,194 @@
 
     <main>
       <section class="hero" id="inicio">
-        <div class="container hero-inner">
-          <div class="hero-badge">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <span id="hero-status-text">3 apps activas · 17 versiones publicadas · Licencia MIT</span>
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-meta">Windows 10 / 11 (x64) · Licencia MIT · 3 aplicaciones · 17 versiones</p>
+            <h1 class="hero-title">Tres aplicaciones nativas para Windows: HTML, Office/BI y mantenimiento del sistema.</h1>
+            <p class="hero-lead">
+              <strong>OtterSolutions</strong> publica instaladores abiertos, sin cuentas ni telemetría propia.
+              Cada descarga incluye su peso exacto, hash <strong>SHA-256</strong> y registro de cambios verificable en GitHub.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-md btn-primary" href="#apps">Ver fichas y descargas</a>
+              <a class="btn btn-md btn-store" href="https://apps.microsoft.com/detail/9pnftq64v3kx" target="_blank" rel="noopener noreferrer">
+                <svg class="store-svg" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg> OtterSwiss en Microsoft Store
+              </a>
+            </div>
           </div>
-          <h1 class="hero-title">Software local hecho con calma, lógica y detalle.</h1>
-          <p class="hero-lead">
-            <strong>OtterSolutions</strong> reúne aplicaciones gratuitas para aprender desarrollo web,
-            practicar Office, Access y Power BI, y mantener tu PC sin telemetría del desarrollador ni suscripciones.
-          </p>
-          <div class="hero-ctas">
-            <a class="btn btn-lg btn-primary" href="#apps">Explorar las apps</a>
-            <a class="btn btn-lg btn-store-hero" href="https://apps.microsoft.com/detail/9pnftq64v3kx" target="_blank" rel="noopener noreferrer">
-              <svg class="store-svg" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg> OtterSwiss en Microsoft Store
-            </a>
-          </div>
-          <div class="suite-dock" id="suite-dock" aria-label="Acceso rápido a aplicaciones">
-            <a class="dock-item" href="#app-OtterHTML"><img src="/img/otterhtml.png?v=10" alt="OtterHTML" width="48" height="48" /><div><div class="dock-name">OtterHTML</div><div class="dock-ver">v1.3.0</div></div></a>
-            <a class="dock-item" href="#app-OtterOffice"><img src="/img/otteroffice.png?v=10" alt="OtterOffice" width="48" height="48" /><div><div class="dock-name">OtterOffice</div><div class="dock-ver">v2.0.0</div></div></a>
-            <a class="dock-item" href="#app-OtterSwiss"><img src="/img/otterswiss.png?v=10" alt="OtterSwiss" width="48" height="48" /><div><div class="dock-name">OtterSwiss</div><div class="dock-ver">v7.3.2</div></div></a>
-          </div>
+
+          <aside class="release-index" aria-label="Índice rápido de versiones actuales">
+            <div class="release-index-head">
+              <span>Lanzamientos vigentes</span>
+              <span>x64 · MIT</span>
+            </div>
+            <div class="release-index-list" id="release-index-list">
+              <a class="index-row" href="#app-OtterHTML">
+                <img src="/img/otterhtml.png?v=12" alt="OtterHTML" width="36" height="36" />
+                <div>
+                  <div class="index-name">OtterHTML</div>
+                  <div class="index-sub">HTML5, CSS3, JS · 21 módulos + 310 retos</div>
+                </div>
+                <span class="index-ver">v1.3.0</span>
+                <span class="index-size">2,78 MB</span>
+              </a>
+              <a class="index-row" href="#app-OtterOffice">
+                <img src="/img/otteroffice.png?v=12" alt="OtterOffice" width="36" height="36" />
+                <div>
+                  <div class="index-name">OtterOffice</div>
+                  <div class="index-sub">Office, Access, Power BI · 32 módulos + 930 retos</div>
+                </div>
+                <span class="index-ver">v2.0.0</span>
+                <span class="index-size">2,77 MB</span>
+              </a>
+              <a class="index-row" href="#app-OtterSwiss">
+                <img src="/img/otterswiss.png?v=12" alt="OtterSwiss" width="36" height="36" />
+                <div>
+                  <div class="index-name">OtterSwiss</div>
+                  <div class="index-sub">Mantenimiento, S.M.A.R.T., 3D y Player GPU</div>
+                </div>
+                <span class="index-ver">v7.3.2</span>
+                <span class="index-size">135,57 MB</span>
+              </a>
+            </div>
+            <div class="release-index-foot">
+              <span id="sync-status">Datos verificados en build</span>
+              <a href="#changelog">Ver las 17 versiones</a>
+            </div>
+          </aside>
         </div>
       </section>
 
       <section class="section" id="apps">
         <div class="container">
           <div class="section-head">
-            <h2>La suite</h2>
-            <p>Cada herramienta funciona directo en tu equipo, muestra su SHA-256 real con copia en un clic y mantiene su código público en GitHub.</p>
+            <h2>Fichas técnicas y descargas</h2>
+            <p>Instaladores x64, motor utilizado, método de verificación y hash SHA-256 real para comprobar antes de instalar.</p>
           </div>
-          <div class="apps-showcase" id="apps-showcase">
-            <article class="spotlight" id="app-OtterHTML">
-              <div class="spotlight-visual">
-                <img class="spotlight-logo" src="/img/otterhtml.png?v=10" alt="Logo de OtterHTML" width="128" height="128" />
+          <div class="apps-list" id="apps-list">
+            <article class="app-dossier" id="app-OtterHTML">
+              <div class="dossier-rail">
+                <img class="dossier-logo" src="/img/otterhtml.png?v=12" alt="Logo de OtterHTML" width="116" height="116" />
                 <div>
-                  <div class="spotlight-version">v1.3.0</div>
-                  <div class="spotlight-date">Actualizado 2026-12-23</div>
-                  <div class="spotlight-platform">Windows 10 / 11 (x64)</div>
+                  <div class="dossier-ver">v1.3.0</div>
+                  <div class="dossier-date">2026-12-23</div>
+                  <div class="dossier-license">Licencia MIT · x64</div>
                 </div>
               </div>
-              <div class="spotlight-content">
-                <h3>OtterHTML</h3>
-                <p class="spotlight-tagline">Aprende HTML5, CSS3 y JavaScript desde cero</p>
-                <p class="spotlight-summary">Aplicación de escritorio local para principiantes. El aprendizaje funciona sin conexión; se conecta únicamente a GitHub Releases para buscar actualizaciones firmadas con Minisign.</p>
-                <ul class="spotlight-features"><li>Paso 0 con la lógica detrás de HTML antes de memorizar etiquetas</li><li>21 módulos guiados: HTML5 (9), CSS3 (6) y JavaScript (6)</li><li>Laboratorio en vivo con vista Escritorio/Móvil y consola JS</li><li>310 retos diarios sin repetir en 31 días y 38 comandos rápidos</li><li>Temas Claro, Oscuro y Descanso visual azul + timbre suave</li><li>Perfil local personalizable con 30 avatares de animales</li></ul>
-                <div class="release-integrity" aria-label="Información e integridad de la descarga">
-                  <div class="integrity-meta">
-                    <span class="integrity-pair"><span class="integrity-label">Archivo:</span><span>OtterHTML_1.3.0_x64-setup.exe</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Tamaño:</span><span>2,78 MB (2.911.792 bytes)</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Verificación:</span><span>Firma digital Minisign (.sig) + SHA-256</span></span>
-                  </div>
-                  <div class="integrity-hash-row">
-                    <div class="integrity-hash-wrap">
-                      <span class="integrity-label">SHA-256:</span>
-                      <code class="integrity-hash">efad33a11bfe868c6e85a2ed3d2e4997df943b1f79c0c0177a726d793c879661</code>
-                    </div>
-                    <button type="button" class="btn-copy-hash" data-copy-hash="efad33a11bfe868c6e85a2ed3d2e4997df943b1f79c0c0177a726d793c879661" aria-live="polite">Copiar SHA-256</button>
-                  </div>
+              <div class="dossier-body">
+                <div class="dossier-head">
+                  <h3>OtterHTML</h3>
+                  <span class="dossier-tagline">Aprende HTML5, CSS3 y JavaScript desde cero</span>
                 </div>
-                <div class="spotlight-actions">
+                <p class="dossier-summary">Aplicación de escritorio local para principiantes. El aprendizaje funciona sin conexión; se conecta únicamente a GitHub Releases para buscar actualizaciones firmadas con Minisign.</p>
+                <table class="spec-table" aria-label="Especificaciones técnicas de OtterHTML">
+                  <tbody>
+                    <tr><th>Motor / Plataforma</th><td>Tauri v2 + Rust (WebView2 del sistema) · Windows 10 / 11 (x64)</td></tr>
+                    <tr><th>Instalador</th><td><code>OtterHTML_1.3.0_x64-setup.exe</code> · 2,78 MB (2.911.792 bytes)</td></tr>
+                    <tr><th>Integridad</th><td>Firma Minisign (.sig) + SHA-256</td></tr>
+                    <tr>
+                      <th>SHA-256</th>
+                      <td>
+                        <div class="hash-cell">
+                          <code class="integrity-hash">efad33a11bfe868c6e85a2ed3d2e4997df943b1f79c0c0177a726d793c879661</code>
+                          <button type="button" class="btn-copy-hash" data-copy-hash="efad33a11bfe868c6e85a2ed3d2e4997df943b1f79c0c0177a726d793c879661" aria-live="polite">Copiar SHA-256</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <ul class="dossier-features"><li>Paso 0 con la lógica detrás de HTML antes de memorizar etiquetas</li><li>21 módulos guiados: HTML5 (9), CSS3 (6) y JavaScript (6)</li><li>Laboratorio en vivo con vista Escritorio/Móvil y consola JS</li><li>310 retos diarios sin repetir en 31 días y 38 comandos rápidos</li><li>Temas Claro, Oscuro y Descanso visual azul + timbre suave</li><li>Perfil local personalizable con 30 avatares de animales</li></ul>
+                <div class="dossier-actions">
                   <a class="btn btn-md btn-primary" href="https://github.com/Kurobanyi/OtterHTML/releases/download/v1.3.0/OtterHTML_1.3.0_x64-setup.exe" target="_blank" rel="noopener noreferrer">Descargar v1.3.0</a>
                   <span class="store-note" role="note" aria-label="OtterHTML próximamente en Microsoft Store"><svg class="store-svg" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg><span>Store · Pronto</span></span>
-                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterHTML">Ver changelog</button>
-                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterHTML" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterHTML">Historial (6)</button>
+                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterHTML" target="_blank" rel="noopener noreferrer">Código fuente</a>
                 </div>
-                <p class="smartscreen-note">Aviso de Windows SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial, por lo que Windows puede mostrar «Editor desconocido». Comprueba el hash con <code>Get-FileHash .\OtterHTML_1.3.0_x64-setup.exe</code> antes de ejecutar.</p>
-                <div class="app-preview" aria-label="Vista esquemática de OtterHTML">
-                  <div class="preview-bar">
-                    <span>OtterHTML — Paso 0 · Árbol DOM y Laboratorio en vivo</span>
-                    <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-                  </div>
-                  <div class="preview-pills"><span class="preview-pill">Paso 0: Lógica DOM</span><span class="preview-pill">21 módulos</span><span class="preview-pill">Consola JS local</span><span class="preview-pill">310 retos</span></div>
-                  <div class="preview-panes">
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Editor HTML / CSS / JS</div>
-                      <pre class="preview-code">&lt;main class=&quot;card&quot;&gt;
-  &lt;h1&gt;Hola, mundo&lt;/h1&gt;
-  &lt;button id=&quot;btn&quot;&gt;Sumar XP&lt;/button&gt;
-&lt;/main&gt;</pre>
-                    </div>
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Vista previa + Validador</div>
-                      <div class="preview-status">✓ Etiquetas semánticas válidas · +100 XP</div>
-                    </div>
-                  </div>
-                </div>
+                <p class="smartscreen-note">SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial. Verifica antes de ejecutar con <code>Get-FileHash .\OtterHTML_1.3.0_x64-setup.exe</code>.</p>
               </div>
             </article>
-            <article class="spotlight" id="app-OtterOffice">
-              <div class="spotlight-visual">
-                <img class="spotlight-logo" src="/img/otteroffice.png?v=10" alt="Logo de OtterOffice" width="128" height="128" />
+
+            <article class="app-dossier" id="app-OtterOffice">
+              <div class="dossier-rail">
+                <img class="dossier-logo" src="/img/otteroffice.png?v=12" alt="Logo de OtterOffice" width="116" height="116" />
                 <div>
-                  <div class="spotlight-version">v2.0.0</div>
-                  <div class="spotlight-date">Actualizado 2026-12-23</div>
-                  <div class="spotlight-platform">Windows 10 / 11 (x64)</div>
+                  <div class="dossier-ver">v2.0.0</div>
+                  <div class="dossier-date">2026-12-23</div>
+                  <div class="dossier-license">Licencia MIT · x64</div>
                 </div>
               </div>
-              <div class="spotlight-content">
-                <h3>OtterOffice</h3>
-                <p class="spotlight-tagline">Domina Microsoft Office, Access, Power BI y Fabric</p>
-                <p class="spotlight-summary">Suite de aprendizaje integral para Office, Access y Power BI &amp; Fabric. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.</p>
-                <ul class="spotlight-features"><li>Selector inicial personalizado: «¿Qué quieres aprender hoy, {nombre}?»</li><li>Paso 0 con lógica propia en Office, Access y Power BI</li><li>32 módulos guiados: Office (8), Access (8) y Power BI/Fabric (16)</li><li>930 retos diarios únicos: 310 Office + 310 Access + 310 Power BI</li><li>80 comandos, fórmulas, atajos y SQL con búsqueda y copia en 1 clic</li><li>Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700</li></ul>
-                <div class="release-integrity" aria-label="Información e integridad de la descarga">
-                  <div class="integrity-meta">
-                    <span class="integrity-pair"><span class="integrity-label">Archivo:</span><span>OtterOffice_2.0.0_x64-setup.exe</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Tamaño:</span><span>2,77 MB (2.907.758 bytes)</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Verificación:</span><span>Firma digital Minisign (.sig) + SHA-256</span></span>
-                  </div>
-                  <div class="integrity-hash-row">
-                    <div class="integrity-hash-wrap">
-                      <span class="integrity-label">SHA-256:</span>
-                      <code class="integrity-hash">0141402217194dfc1cef8c48978bcbd9f3efe8310f736d17c43cf1a12fc632cc</code>
-                    </div>
-                    <button type="button" class="btn-copy-hash" data-copy-hash="0141402217194dfc1cef8c48978bcbd9f3efe8310f736d17c43cf1a12fc632cc" aria-live="polite">Copiar SHA-256</button>
-                  </div>
+              <div class="dossier-body">
+                <div class="dossier-head">
+                  <h3>OtterOffice</h3>
+                  <span class="dossier-tagline">Domina Microsoft Office, Access, Power BI y Fabric</span>
                 </div>
-                <div class="spotlight-actions">
+                <p class="dossier-summary">Suite de aprendizaje integral para Office, Access y Power BI &amp; Fabric. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.</p>
+                <table class="spec-table" aria-label="Especificaciones técnicas de OtterOffice">
+                  <tbody>
+                    <tr><th>Motor / Plataforma</th><td>Tauri v2 + Rust (WebView2 del sistema) · Windows 10 / 11 (x64)</td></tr>
+                    <tr><th>Instalador</th><td><code>OtterOffice_2.0.0_x64-setup.exe</code> · 2,77 MB (2.907.758 bytes)</td></tr>
+                    <tr><th>Integridad</th><td>Firma Minisign (.sig) + SHA-256</td></tr>
+                    <tr>
+                      <th>SHA-256</th>
+                      <td>
+                        <div class="hash-cell">
+                          <code class="integrity-hash">0141402217194dfc1cef8c48978bcbd9f3efe8310f736d17c43cf1a12fc632cc</code>
+                          <button type="button" class="btn-copy-hash" data-copy-hash="0141402217194dfc1cef8c48978bcbd9f3efe8310f736d17c43cf1a12fc632cc" aria-live="polite">Copiar SHA-256</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <ul class="dossier-features"><li>Selector inicial personalizado: «¿Qué quieres aprender hoy, {nombre}?»</li><li>Paso 0 con lógica propia en Office, Access y Power BI</li><li>32 módulos guiados: Office (8), Access (8) y Power BI/Fabric (16)</li><li>930 retos diarios únicos: 310 Office + 310 Access + 310 Power BI</li><li>80 comandos, fórmulas, atajos y SQL con búsqueda y copia en 1 clic</li><li>Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700</li></ul>
+                <div class="dossier-actions">
                   <a class="btn btn-md btn-primary" href="https://github.com/Kurobanyi/OtterOffice/releases/download/v2.0.0/OtterOffice_2.0.0_x64-setup.exe" target="_blank" rel="noopener noreferrer">Descargar v2.0.0</a>
                   <span class="store-note" role="note" aria-label="OtterOffice próximamente en Microsoft Store"><svg class="store-svg" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg><span>Store · Pronto</span></span>
-                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterOffice">Ver changelog</button>
-                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterOffice" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterOffice">Historial (2)</button>
+                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterOffice" target="_blank" rel="noopener noreferrer">Código fuente</a>
                 </div>
-                <p class="smartscreen-note">Aviso de Windows SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial, por lo que Windows puede mostrar «Editor desconocido». Comprueba el hash con <code>Get-FileHash .\OtterOffice_2.0.0_x64-setup.exe</code> antes de ejecutar.</p>
-                <div class="app-preview" aria-label="Vista esquemática de OtterOffice">
-                  <div class="preview-bar">
-                    <span>OtterOffice — ¿Qué quieres aprender hoy?</span>
-                    <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-                  </div>
-                  <div class="preview-pills"><span class="preview-pill">Office (310)</span><span class="preview-pill">Access + SQL (310)</span><span class="preview-pill">Power BI · PL-300 (310)</span><span class="preview-pill">80 comandos</span></div>
-                  <div class="preview-panes">
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Fórmulas, SQL y DAX</div>
-                      <pre class="preview-code">Ventas YoY % =
-DIVIDE([Ventas] - [Ventas PY], [Ventas PY])</pre>
-                    </div>
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Ruta activa + Certificaciones</div>
-                      <div class="preview-status">✓ Modelo estrella 1:* validado · Guía oficial PL-300</div>
-                    </div>
-                  </div>
-                </div>
+                <p class="smartscreen-note">SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial. Verifica antes de ejecutar con <code>Get-FileHash .\OtterOffice_2.0.0_x64-setup.exe</code>.</p>
               </div>
             </article>
-            <article class="spotlight" id="app-OtterSwiss">
-              <div class="spotlight-visual">
-                <img class="spotlight-logo" src="/img/otterswiss.png?v=10" alt="Logo de OtterSwiss" width="128" height="128" />
+
+            <article class="app-dossier" id="app-OtterSwiss">
+              <div class="dossier-rail">
+                <img class="dossier-logo" src="/img/otterswiss.png?v=12" alt="Logo de OtterSwiss" width="116" height="116" />
                 <div>
-                  <div class="spotlight-version">v7.3.2</div>
-                  <div class="spotlight-date">Actualizado 2026-12-23</div>
-                  <div class="spotlight-platform">Windows 10 / 11 (x64)</div>
+                  <div class="dossier-ver">v7.3.2</div>
+                  <div class="dossier-date">2026-12-23</div>
+                  <div class="dossier-license">Licencia MIT · x64</div>
                 </div>
               </div>
-              <div class="spotlight-content">
-                <h3>OtterSwiss</h3>
-                <p class="spotlight-tagline">Suite de optimización, diagnóstico, 3D y multimedia</p>
-                <p class="spotlight-summary">Suite multifuncional nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.</p>
-                <ul class="spotlight-features"><li>Optimización transaccional con respaldo atómico (backup.json) y rollback</li><li>Inspector de hardware (CPU, RAM SMBIOS, GPU DXGI) y salud S.M.A.R.T./NVMe</li><li>Monitor térmico en tiempo real y limpiador anti-TOCTOU de sistema y shaders</li><li>Visor y editor 3D offline (.stl, .obj, .glb, .gltf) con WebGL2</li><li>Reproductor de video GPU con interpolación local RIFE AI 2x y audio retro</li><li>Disponible en 8 idiomas con edición GitHub y Microsoft Store</li></ul>
-                <div class="release-integrity" aria-label="Información e integridad de la descarga">
-                  <div class="integrity-meta">
-                    <span class="integrity-pair"><span class="integrity-label">Archivo:</span><span>OtterSwiss-Setup-v7.3.2.exe</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Tamaño:</span><span>135,57 MB (142.151.662 bytes)</span></span>
-                    <span class="integrity-pair"><span class="integrity-label">Verificación:</span><span>Verificación SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)</span></span>
-                  </div>
-                  <div class="integrity-hash-row">
-                    <div class="integrity-hash-wrap">
-                      <span class="integrity-label">SHA-256:</span>
-                      <code class="integrity-hash">210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c</code>
-                    </div>
-                    <button type="button" class="btn-copy-hash" data-copy-hash="210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c" aria-live="polite">Copiar SHA-256</button>
-                  </div>
+              <div class="dossier-body">
+                <div class="dossier-head">
+                  <h3>OtterSwiss</h3>
+                  <span class="dossier-tagline">Suite de optimización, diagnóstico, 3D y multimedia</span>
                 </div>
-                <div class="spotlight-actions">
+                <p class="dossier-summary">Suite multifuncional nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.</p>
+                <table class="spec-table" aria-label="Especificaciones técnicas de OtterSwiss">
+                  <tbody>
+                    <tr><th>Motor / Plataforma</th><td>Rust nativo Win32 + Dioxus 0.7 (libmpv + RIFE + FFmpeg) · Windows 10 / 11 (x64)</td></tr>
+                    <tr><th>Instalador</th><td><code>OtterSwiss-Setup-v7.3.2.exe</code> · 135,57 MB (142.151.662 bytes)</td></tr>
+                    <tr><th>Integridad</th><td>SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)</td></tr>
+                    <tr>
+                      <th>SHA-256</th>
+                      <td>
+                        <div class="hash-cell">
+                          <code class="integrity-hash">210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c</code>
+                          <button type="button" class="btn-copy-hash" data-copy-hash="210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c" aria-live="polite">Copiar SHA-256</button>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <ul class="dossier-features"><li>Optimización transaccional con respaldo atómico (backup.json) y rollback</li><li>Inspector de hardware (CPU, RAM SMBIOS, GPU DXGI) y salud S.M.A.R.T./NVMe</li><li>Monitor térmico en tiempo real y limpiador anti-TOCTOU de sistema y shaders</li><li>Visor y editor 3D offline (.stl, .obj, .glb, .gltf) con WebGL2</li><li>Reproductor de video GPU con interpolación local RIFE AI 2x y audio retro</li><li>Disponible en 8 idiomas con edición GitHub y Microsoft Store</li></ul>
+                <div class="dossier-actions">
                   <a class="btn btn-md btn-primary" href="https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.3.2/OtterSwiss-Setup-v7.3.2.exe" target="_blank" rel="noopener noreferrer">Descargar v7.3.2</a>
                   <a class="btn btn-md btn-store" href="https://apps.microsoft.com/detail/9pnftq64v3kx" target="_blank" rel="noopener noreferrer"><svg class="store-svg" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg><span>Microsoft Store</span></a>
-                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterSwiss">Ver changelog</button>
-                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterSwiss" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <button type="button" class="btn btn-md btn-outline" data-open-log="OtterSwiss">Historial (9)</button>
+                  <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterSwiss" target="_blank" rel="noopener noreferrer">Código fuente</a>
                 </div>
-                <p class="smartscreen-note">Aviso de Windows SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial, por lo que Windows puede mostrar «Editor desconocido». Comprueba el hash con <code>Get-FileHash .\OtterSwiss-Setup-v7.3.2.exe</code> antes de ejecutar.</p>
-                <div class="app-preview" aria-label="Vista esquemática de OtterSwiss">
-                  <div class="preview-bar">
-                    <span>OtterSwiss — Optimización transaccional, Visor 3D y Player GPU</span>
-                    <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-                  </div>
-                  <div class="preview-pills"><span class="preview-pill">Rollback atómico</span><span class="preview-pill">S.M.A.R.T. / NVMe</span><span class="preview-pill">Visor 3D WebGL2</span><span class="preview-pill">RIFE Vulkan 2x</span></div>
-                  <div class="preview-panes">
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Estado transaccional</div>
-                      <pre class="preview-code">backup.json verificado · 0 telemetría
-GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
-                    </div>
-                    <div class="preview-pane">
-                      <div class="preview-pane-label">Seguridad e integridad</div>
-                      <div class="preview-status">✓ Dependencias fijadas con SHA-256 · Rollback listo</div>
-                    </div>
-                  </div>
-                </div>
+                <p class="smartscreen-note">SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial. Verifica antes de ejecutar con <code>Get-FileHash .\OtterSwiss-Setup-v7.3.2.exe</code>.</p>
               </div>
             </article>
           </div>
@@ -257,8 +242,8 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
       <section class="section section-alt" id="changelog">
         <div class="container">
           <div class="section-head">
-            <h2>Versiones y changelog</h2>
-            <p>Historial transparente de qué se agregó, mejoró o corrigió en cada lanzamiento (disponible incluso sin JavaScript).</p>
+            <h2>Registro de versiones (17)</h2>
+            <p>Qué se agregó, corrigió o modificó en cada compilación. Visible incluso con JavaScript desactivado.</p>
           </div>
           <div class="changelog-controls">
             <div class="segmented" role="tablist" aria-label="Filtrar por aplicación" id="changelog-tabs">
@@ -267,19 +252,18 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
               <button type="button" class="seg-btn" role="tab" aria-selected="false" data-app="OtterOffice">OtterOffice</button>
               <button type="button" class="seg-btn" role="tab" aria-selected="false" data-app="OtterSwiss">OtterSwiss</button>
             </div>
-            <input type="search" id="changelog-search" class="search-input" placeholder="Buscar versión o cambio…" aria-label="Buscar en el changelog" />
+            <input type="search" id="changelog-search" class="search-input" placeholder="Filtrar versión o cambio…" aria-label="Filtrar en el changelog" />
           </div>
           <div class="timeline" id="changelog-list">
-            
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.3.2</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.2" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.2" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-mejora">Mejora</span><span>Versiones fijadas con verificación SHA-256 obligatoria para libmpv, FFmpeg y RIFE, y recorte del paquete RIFE reduciendo el instalador de 473 MB a 135 MB.</span></li><li><span class="kind-pill is-docs">Docs</span><span>Textos completos de licencias (LGPL/GPL/MIT), PRIVACY.md veraz enlazado desde Configuración y etiquetas «Estilo FSR / Estilo Anime4K» con atribución AMD CAS (MIT).</span></li><li><span class="kind-pill is-correccion">Corrección</span><span>Actualización de serde y serde_json en Cargo.lock para resolver avisos de RustSec.</span></li>
@@ -289,12 +273,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otteroffice.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otteroffice.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterOffice</span>
                   <span class="release-ver">v2.0.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Evolución de OtterBI a OtterOffice con nuevo logo, iconos nativos y selector de bienvenida personalizado.</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Área completa de Microsoft Office (lógica, 8 módulos, 20 comandos y 310 retos diarios únicos).</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Área completa de Microsoft Access (lógica relacional, 8 módulos, 20 comandos SQL/funciones y 310 retos diarios únicos).</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Presentaciones y enlaces oficiales de Microsoft Learn para MO-110, MOS Associate, MOS Expert y MO-500.</span></li>
@@ -304,12 +288,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.3.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Área «Paso 0: La lógica detrás de HTML» antes de la cuadrícula de módulos (árbol DOM, significado semántico y separación HTML/CSS/JS).</span></li><li><span class="kind-pill is-mejora">Mejora</span><span>Actualización de versión y metadatos con firma Minisign y latest.json.</span></li>
@@ -319,12 +303,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.2.1</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.1" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-mejora">Mejora</span><span>Se renombró la sección «Chuleta» a «Comandos» en toda la interfaz y documentación.</span></li><li><span class="kind-pill is-verificado">Verificado</span><span>Primera actualización comprobada de extremo a extremo desde el autoactualizador integrado.</span></li>
@@ -334,12 +318,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.2.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Autoactualizador nativo firmado con Minisign, aviso no intrusivo y botón «Buscar actualizaciones».</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Tema oscuro y tema de descanso visual azul con contraste accesible y sin parpadeo al abrir.</span></li><li><span class="kind-pill is-correccion">Corrección</span><span>Inclusión de serde_json y clave Minisign cifrada en el flujo de compilación automática.</span></li>
@@ -349,12 +333,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.1.1</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.1" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-correccion">Corrección</span><span>Soporte real de Tab (sangría de 2 espacios, multilínea) y Shift+Tab en los editores de práctica y Laboratorio sin perder el foco.</span></li>
@@ -364,12 +348,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.1.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Conversión a aplicación de escritorio nativa para Windows con ventana propia, instalador NSIS y ejecutable portable.</span></li>
@@ -379,12 +363,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterhtml.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterhtml.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterHTML</span>
                   <span class="release-ver">v1.0.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Lanzamiento inicial con 21 módulos, 310 retos diarios, 30 avatares, barra de progreso superior y timbre Web Audio.</span></li>
@@ -394,12 +378,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otteroffice.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otteroffice.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterOffice</span>
                   <span class="release-ver">v1.0.0</span>
                   <span class="release-date">2026-12-23</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Lanzamiento inicial como OtterBI: lógica de Power BI, 16 módulos PL-300 y Fabric (DP-600/DP-700), 310 retos diarios, 40 comandos DAX/M y autoactualizador firmado.</span></li>
@@ -409,12 +393,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.3.1</span>
                   <span class="release-date">2026-12-07</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.1" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-mejora">Mejora</span><span>Empaquetado automático de RIFE NCNN (rife-v4.6, rife-anime) y FFmpeg LGPL x64 dentro del instalador y paquete Store.</span></li><li><span class="kind-pill is-docs">Docs</span><span>Fichas de Microsoft Store actualizadas con descripciones, características y novedades.</span></li>
@@ -424,12 +408,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.3.0</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Visor y editor 3D offline independiente (--viewer3d) con cámara orbital, modos de sombreado, rotación, escala e inversión de normales.</span></li>
@@ -439,12 +423,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.2.3</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.3" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.3" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-mejora">Mejora</span><span>Limpieza profunda de cachés de shaders (DirectX, NVIDIA, AMD) y componentes WinSxS mediante DISM.</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Selector de planes de energía con respaldo para restaurar el plan anterior.</span></li>
@@ -454,12 +438,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.2.1</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.1" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-correccion">Corrección</span><span>Corregido el pánico por claves duplicadas en la tabla de conexiones de red del Monitor (UI-27).</span></li>
@@ -469,12 +453,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.2.0</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Gráficas SVG en vivo (últimos 60 s) de CPU y RAM con resaltado por proceso seleccionado.</span></li><li><span class="kind-pill is-nuevo">Nuevo</span><span>Temas retro y visualizadores clásicos reactivos en OtterSwiss Audio.</span></li>
@@ -484,12 +468,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.1.1</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.1" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Soporte ampliado a 8 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH) e instaladores personalizados con arte oficial.</span></li>
@@ -499,12 +483,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.1.0</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Interpolación neuronal local RIFE NCNN (AI 2x) en OtterSwiss Player con aviso previo de uso de GPU/VRAM.</span></li>
@@ -514,12 +498,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <article class="release-entry">
               <div class="release-top">
                 <div class="release-meta">
-                  <img src="/img/otterswiss.png?v=10" alt="" width="26" height="26" />
+                  <img src="/img/otterswiss.png?v=12" alt="" width="24" height="24" />
                   <span class="release-app-name">OtterSwiss</span>
                   <span class="release-ver">v7.0.0</span>
                   <span class="release-date">2026-12-06</span>
                 </div>
-                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.0.0" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+                <a class="release-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.0.0" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
               </div>
               <ul class="release-items">
                 <li><span class="kind-pill is-nuevo">Nuevo</span><span>Doble edición compilada por separado: GitHub (con autoactualizador) y Microsoft Store (canal oficial MSIX).</span></li>
@@ -529,25 +513,16 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
         </div>
       </section>
 
-      <section class="section" id="filosofia">
+      <section class="section" id="criterio">
         <div class="container">
           <div class="section-head">
-            <h2>Cómo construimos</h2>
-            <p>Tres decisiones simples que se repiten en cada proyecto de OtterSolutions.</p>
+            <h2>Criterio técnico</h2>
+            <p>Por qué estas herramientas están hechas así y no como servicios en la nube.</p>
           </div>
-          <div class="pillars">
-            <div class="pillar">
-              <h3>Local y sin telemetría</h3>
-              <p>Tus archivos y progreso se quedan en tu equipo. Las conexiones externas ocurren solo para actualizaciones o servicios que el usuario solicita (como Windows Update, NVIDIA, Catálogo de Microsoft o winget).</p>
-            </div>
-            <div class="pillar">
-              <h3>Primero la lógica</h3>
-              <p>Antes de memorizar etiquetas, fórmulas o consultas SQL, explicamos cómo funciona el sistema por dentro para que el conocimiento dure.</p>
-            </div>
-            <div class="pillar">
-              <h3>Integridad verificable</h3>
-              <p><strong>OtterHTML</strong> y <strong>OtterOffice</strong> firman sus actualizaciones con <strong>Minisign (.sig)</strong>. <strong>OtterSwiss</strong> (edición de GitHub) verifica integridad mediante <strong>SHA-256</strong>; la edición de Microsoft Store se gestiona por MSIX.</p>
-            </div>
+          <div class="manifesto-box">
+            <p>Construí OtterHTML, OtterOffice y OtterSwiss porque demasiadas herramientas básicas de estudio y mantenimiento en Windows piden suscripción, obligan a crear cuenta o instalan procesos en segundo plano sin avisar.</p>
+            <p>En las apps educativas el contenido va embebido en local y abre siempre con la lógica base antes de los ejercicios; la única conexión saliente es GitHub Releases para actualizaciones firmadas con <strong>Minisign (.sig)</strong>. En <strong>OtterSwiss</strong> cada optimización guarda respaldo atómico (<code>backup.json</code>) con rollback y sus dependencias externas (<code>libmpv</code>, <code>FFmpeg</code>, <code>RIFE</code>) van fijadas por <strong>SHA-256</strong>.</p>
+            <div class="manifesto-sign">— Kurobanyi · Código público bajo licencia MIT · Actualizado 2026-12-23</div>
           </div>
         </div>
       </section>
@@ -556,12 +531,12 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
         <div class="container">
           <div class="section-head">
             <h2>Privacidad, licencias y soporte</h2>
-            <p>Información legal, código abierto y canales oficiales de la suite OtterSolutions.</p>
+            <p>Declaración veraz de conexiones de red, componentes de terceros y aviso de marcas.</p>
           </div>
           <div class="legal-grid">
             <div class="legal-card">
               <h3>Privacidad</h3>
-              <p>OtterSolutions no opera servidores propios de analítica ni recopila datos personales ni telemetría.</p>
+              <p>OtterSolutions no opera servidores de analítica ni recopila telemetría o datos personales.</p>
               <ul>
                 <li><strong>OtterHTML / OtterOffice:</strong> el aprendizaje funciona sin internet; solo consultan GitHub Releases para actualizaciones firmadas con Minisign.</li>
                 <li><strong>OtterSwiss:</strong> consulta únicamente bajo acción del usuario (o actualizaciones en edición GitHub): GitHub, Windows Update, Catálogo de Microsoft (envía IDs de hardware), NVIDIA, DNS, winget y sitios oficiales de fabricantes. Ver <a href="https://github.com/Kurobanyi/OtterSwiss/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">PRIVACY.md</a>.</li>
@@ -569,7 +544,7 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             </div>
             <div class="legal-card">
               <h3>Licencias de terceros</h3>
-              <p>El código propio de las aplicaciones y este portal se publica bajo licencia <strong>MIT</strong>. Componentes externos incluidos en OtterSwiss:</p>
+              <p>El código propio de las tres apps y este portal es <strong>MIT</strong>. Componentes externos incluidos en OtterSwiss:</p>
               <ul>
                 <li><strong>libmpv</strong> y <strong>FFmpeg</strong> (builds LGPL v2.1+ / v3; textos completos en <code>licenses/</code>).</li>
                 <li><strong>rife-ncnn-vulkan</strong> (MIT, nihui), <strong>ncnn</strong> (BSD-3-Clause) y <strong>Practical-RIFE</strong> (MIT).</li>
@@ -577,8 +552,8 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
               </ul>
             </div>
             <div class="legal-card">
-              <h3>Soporte y contacto</h3>
-              <p>Las consultas, reportes de errores y propuestas se gestionan públicamente mediante <strong>GitHub Issues</strong> en cada repositorio oficial:</p>
+              <h3>Soporte y reportes</h3>
+              <p>Las consultas, reportes de errores y propuestas se gestionan públicamente mediante <strong>GitHub Issues</strong>:</p>
               <ul>
                 <li><a href="https://github.com/Kurobanyi/OtterHTML/issues" target="_blank" rel="noopener noreferrer">Issues de OtterHTML</a> · <a href="https://github.com/Kurobanyi/OtterOffice/issues" target="_blank" rel="noopener noreferrer">Issues de OtterOffice</a></li>
                 <li><a href="https://github.com/Kurobanyi/OtterSwiss/issues" target="_blank" rel="noopener noreferrer">Issues de OtterSwiss</a> · <a href="https://github.com/Kurobanyi/OtterSolutions/issues" target="_blank" rel="noopener noreferrer">Issues del portal OtterSolutions</a></li>
@@ -587,7 +562,7 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
             <div class="legal-card">
               <h3>Aviso de marca</h3>
               <p>OtterSolutions, OtterHTML, OtterOffice y OtterSwiss son proyectos independientes y <strong>no están afiliados, patrocinados ni respaldados por Microsoft Corporation</strong>.</p>
-              <p>Microsoft, Windows, Office, Access, Power BI, Fabric y Microsoft Store son marcas comerciales de Microsoft Corporation.</p>
+              <p>Microsoft, Windows, Office, Access, Power BI, Microsoft Fabric y Microsoft Store son marcas comerciales de Microsoft Corporation.</p>
             </div>
           </div>
           <div class="disclaimer-bar">
@@ -600,17 +575,17 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <img src="/img/ottersolutions.png?v=10" alt="" width="28" height="28" class="brand-mark" />
+          <img src="/img/ottersolutions.png?v=12" alt="" width="26" height="26" class="brand-mark" />
           <div>
             <div class="footer-name">OtterSolutions</div>
-            <div class="footer-note">Software abierto bajo licencia MIT · No afiliado con Microsoft</div>
+            <div class="footer-note">Código abierto bajo licencia MIT · No afiliado con Microsoft</div>
           </div>
         </div>
         <div class="footer-links">
           <a href="https://github.com/Kurobanyi/OtterHTML" target="_blank" rel="noopener noreferrer">OtterHTML</a>
           <a href="https://github.com/Kurobanyi/OtterOffice" target="_blank" rel="noopener noreferrer">OtterOffice</a>
           <a href="https://github.com/Kurobanyi/OtterSwiss" target="_blank" rel="noopener noreferrer">OtterSwiss</a>
-          <a href="https://github.com/Kurobanyi/OtterSolutions" target="_blank" rel="noopener noreferrer">Código del portal</a>
+          <a href="https://github.com/Kurobanyi/OtterSolutions" target="_blank" rel="noopener noreferrer">Portal en GitHub</a>
           <a href="https://apps.microsoft.com/detail/9pnftq64v3kx" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
         </div>
       </div>
@@ -620,7 +595,7 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
       <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-head">
           <div class="modal-id">
-            <img id="modal-logo" src="/img/ottersolutions.png?v=10" alt="" width="44" height="44" />
+            <img id="modal-logo" src="/img/ottersolutions.png?v=12" alt="" width="38" height="38" />
             <div>
               <h3 id="modal-title">OtterApp</h3>
               <span id="modal-meta" class="modal-meta"></span>
@@ -632,7 +607,7 @@ GPU: SmoothMotion 120 Hz · Estilo FSR/CAS</pre>
       </div>
     </div>
 
-    <script src="/data.js?v=10"></script>
-    <script src="/app.js?v=10"></script>
+    <script src="/data.js?v=12"></script>
+    <script src="/app.js?v=12"></script>
   </body>
 </html>

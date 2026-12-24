@@ -62,30 +62,6 @@
       </span>`;
   }
 
-  function previewHtml(app) {
-    const p = app.preview;
-    if (!p) return "";
-    const pills = (p.pills || []).map((x) => `<span class="preview-pill">${escapeHtml(x)}</span>`).join("");
-    return `
-      <div class="app-preview" aria-label="Vista esquemática de ${escapeHtml(app.name)}">
-        <div class="preview-bar">
-          <span>${escapeHtml(p.windowTitle)}</span>
-          <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-        </div>
-        <div class="preview-pills">${pills}</div>
-        <div class="preview-panes">
-          <div class="preview-pane">
-            <div class="preview-pane-label">${escapeHtml(p.leftLabel)}</div>
-            <pre class="preview-code">${escapeHtml(p.leftCode)}</pre>
-          </div>
-          <div class="preview-pane">
-            <div class="preview-pane-label">${escapeHtml(p.rightLabel)}</div>
-            <div class="preview-status">${escapeHtml(p.rightStatus)}</div>
-          </div>
-        </div>
-      </div>`;
-  }
-
   function bindCopyButtons(root) {
     root.querySelectorAll("[data-copy-hash]").forEach((btn) => {
       if (btn.dataset.bound === "1") return;
@@ -93,16 +69,33 @@
       btn.addEventListener("click", async () => {
         const hash = btn.dataset.copyHash || "";
         if (!hash) return;
+        const prev = btn.textContent;
         try {
+          if (!navigator.clipboard || !navigator.clipboard.writeText) {
+            throw new Error("Clipboard unavailable");
+          }
           await navigator.clipboard.writeText(hash);
-          const prev = btn.textContent;
-          btn.textContent = "¡Copiado!";
+          btn.textContent = "Copiado";
+          btn.classList.remove("is-error");
           btn.classList.add("is-copied");
-          setTimeout(() => {
-            btn.textContent = prev;
-            btn.classList.remove("is-copied");
-          }, 1800);
-        } catch (_) {}
+        } catch (_) {
+          // Respaldo visible: selecciona el texto del hash para Ctrl+C
+          const codeEl = btn.parentElement && btn.parentElement.querySelector(".integrity-hash");
+          if (codeEl && window.getSelection) {
+            const range = document.createRange();
+            range.selectNodeContents(codeEl);
+            const sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+          }
+          btn.textContent = "Seleccionado (Ctrl+C)";
+          btn.classList.remove("is-copied");
+          btn.classList.add("is-error");
+        }
+        setTimeout(() => {
+          btn.textContent = prev;
+          btn.classList.remove("is-copied", "is-error");
+        }, 2000);
       });
     });
   }
@@ -115,68 +108,73 @@
     });
   }
 
-  function renderDock() {
-    $("suite-dock").innerHTML = window.OTTER_APPS.map(
+  function renderIndex() {
+    $("release-index-list").innerHTML = window.OTTER_APPS.map(
       (app) => `
-      <a class="dock-item" href="#app-${escapeHtml(app.id)}">
-        <img src="${escapeHtml(safeUrl(app.logo))}" alt="${escapeHtml(app.name)}" width="48" height="48" />
+      <a class="index-row" href="#app-${escapeHtml(app.id)}">
+        <img src="${escapeHtml(safeUrl(app.logo))}" alt="${escapeHtml(app.name)}" width="36" height="36" />
         <div>
-          <div class="dock-name">${escapeHtml(app.name)}</div>
-          <div class="dock-ver">${escapeHtml(app.latestVersion)}</div>
+          <div class="index-name">${escapeHtml(app.name)}</div>
+          <div class="index-sub">${escapeHtml(app.shortDesc || app.tagline)}</div>
         </div>
+        <span class="index-ver">${escapeHtml(app.latestVersion)}</span>
+        <span class="index-size">${escapeHtml(app.shortSize || "")}</span>
       </a>`
     ).join("");
   }
 
-  function renderShowcase() {
-    const container = $("apps-showcase");
+  function renderDossiers() {
+    const container = $("apps-list");
     container.innerHTML = window.OTTER_APPS.map((app) => {
       const features = app.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("");
       const dlHref = escapeHtml(safeUrl(app.latestDownloadUrl, ["github.com"]));
       const repoHref = escapeHtml(safeUrl(app.repoUrl, ["github.com"]));
       return `
-        <article class="spotlight" id="app-${escapeHtml(app.id)}">
-          <div class="spotlight-visual">
-            <img class="spotlight-logo" src="${escapeHtml(safeUrl(app.logo))}" alt="Logo de ${escapeHtml(app.name)}" width="128" height="128" />
+        <article class="app-dossier" id="app-${escapeHtml(app.id)}">
+          <div class="dossier-rail">
+            <img class="dossier-logo" src="${escapeHtml(safeUrl(app.logo))}" alt="Logo de ${escapeHtml(app.name)}" width="116" height="116" />
             <div>
-              <div class="spotlight-version">${escapeHtml(app.latestVersion)}</div>
-              <div class="spotlight-date">Actualizado ${escapeHtml(app.latestDate)}</div>
-              <div class="spotlight-platform">${escapeHtml(app.platform)}</div>
+              <div class="dossier-ver">${escapeHtml(app.latestVersion)}</div>
+              <div class="dossier-date">${escapeHtml(app.latestDate)}</div>
+              <div class="dossier-license">Licencia ${escapeHtml(app.license)} · x64</div>
             </div>
           </div>
-          <div class="spotlight-content">
-            <h3>${escapeHtml(app.name)}</h3>
-            <p class="spotlight-tagline">${escapeHtml(app.tagline)}</p>
-            <p class="spotlight-summary">${escapeHtml(app.summary)}</p>
-            <ul class="spotlight-features">${features}</ul>
-            <div class="release-integrity" aria-label="Información e integridad de la descarga">
-              <div class="integrity-meta">
-                <span class="integrity-pair"><span class="integrity-label">Archivo:</span><span>${escapeHtml(app.assetName || "")}</span></span>
-                <span class="integrity-pair"><span class="integrity-label">Tamaño:</span><span>${escapeHtml(app.assetSize || "")}</span></span>
-                <span class="integrity-pair"><span class="integrity-label">Verificación:</span><span>${escapeHtml(app.verificationMethod || "")}</span></span>
-              </div>
-              <div class="integrity-hash-row">
-                <div class="integrity-hash-wrap">
-                  <span class="integrity-label">SHA-256:</span>
-                  <code class="integrity-hash">${escapeHtml(app.assetSha256 || "")}</code>
-                </div>
-                <button type="button" class="btn-copy-hash" data-copy-hash="${escapeHtml(app.assetSha256 || "")}" aria-live="polite">Copiar SHA-256</button>
-              </div>
+          <div class="dossier-body">
+            <div class="dossier-head">
+              <h3>${escapeHtml(app.name)}</h3>
+              <span class="dossier-tagline">${escapeHtml(app.tagline)}</span>
             </div>
-            <div class="spotlight-actions">
+            <p class="dossier-summary">${escapeHtml(app.summary)}</p>
+            <table class="spec-table" aria-label="Especificaciones técnicas de ${escapeHtml(app.name)}">
+              <tbody>
+                <tr><th>Motor / Plataforma</th><td>${escapeHtml(app.runtime)} · ${escapeHtml(app.platform)}</td></tr>
+                <tr><th>Instalador</th><td><code>${escapeHtml(app.assetName)}</code> · ${escapeHtml(app.assetSize)}</td></tr>
+                <tr><th>Integridad</th><td>${escapeHtml(app.verificationMethod)}</td></tr>
+                <tr>
+                  <th>SHA-256</th>
+                  <td>
+                    <div class="hash-cell">
+                      <code class="integrity-hash">${escapeHtml(app.assetSha256)}</code>
+                      <button type="button" class="btn-copy-hash" data-copy-hash="${escapeHtml(app.assetSha256)}" aria-live="polite">Copiar SHA-256</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <ul class="dossier-features">${features}</ul>
+            <div class="dossier-actions">
               <a class="btn btn-md btn-primary" href="${dlHref}" target="_blank" rel="noopener noreferrer">
                 Descargar ${escapeHtml(app.latestVersion)}
               </a>
               ${storeControlHtml(app)}
               <button type="button" class="btn btn-md btn-outline" data-open-log="${escapeHtml(app.id)}">
-                Ver changelog
+                Historial (${app.changelog.length})
               </button>
               <a class="btn btn-md btn-outline" href="${repoHref}" target="_blank" rel="noopener noreferrer">
-                GitHub
+                Código fuente
               </a>
             </div>
-            <p class="smartscreen-note">Aviso de Windows SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial, por lo que Windows puede mostrar «Editor desconocido». Comprueba el hash con <code>Get-FileHash .\\${escapeHtml(app.assetName || "instalador.exe")}</code> antes de ejecutar.</p>
-            ${previewHtml(app)}
+            <p class="smartscreen-note">SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial. Verifica antes de ejecutar con <code>Get-FileHash .\\${escapeHtml(app.assetName)}</code>.</p>
           </div>
         </article>`;
     }).join("");
@@ -207,7 +205,7 @@
 
     const container = $("changelog-list");
     if (!entries.length) {
-      container.innerHTML = `<div class="empty-state">No hay versiones que coincidan con «${escapeHtml(q)}».</div>`;
+      container.innerHTML = `<div class="empty-state">Sin coincidencias para «${escapeHtml(q)}». Prueba buscar por versión (ej. v7.3.2), Access o Minisign.</div>`;
       return;
     }
 
@@ -217,12 +215,12 @@
         <article class="release-entry">
           <div class="release-top">
             <div class="release-meta">
-              <img src="${escapeHtml(safeUrl(app.logo))}" alt="" width="26" height="26" />
+              <img src="${escapeHtml(safeUrl(app.logo))}" alt="" width="24" height="24" />
               <span class="release-app-name">${escapeHtml(app.name)}</span>
               <span class="release-ver">${escapeHtml(rel.version)}</span>
               <span class="release-date">${escapeHtml(rel.date)}</span>
             </div>
-            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
           </div>
           <ul class="release-items">
             ${rel.items
@@ -241,8 +239,8 @@
     if (!app) return;
     $("modal-logo").src = safeUrl(app.logo);
     $("modal-logo").alt = app.name;
-    $("modal-title").textContent = `${app.name} — Changelog`;
-    $("modal-meta").textContent = `${app.changelog.length} versiones publicadas · Última: ${app.latestVersion}`;
+    $("modal-title").textContent = `${app.name} — Historial de versiones`;
+    $("modal-meta").textContent = `${app.changelog.length} versiones · última ${app.latestVersion}`;
     const itemsHtml = app.changelog
       .map(
         (rel) => `
@@ -252,7 +250,7 @@
               <span class="release-ver">${escapeHtml(rel.version)}</span>
               <span class="release-date">${escapeHtml(rel.date)}</span>
             </div>
-            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">Ver release</a>
+            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">Release</a>
           </div>
           <ul class="release-items">
             ${rel.items
@@ -275,12 +273,16 @@
   }
 
   async function syncLiveReleases() {
+    const syncEl = $("sync-status");
     try {
       const res = await fetch("/api/releases");
       if (!res.ok) return;
       const data = await res.json();
       const map = data && (data.apps || data);
-      if (!map || typeof map !== "object") return;
+      if (!map || typeof map !== "object" || Object.keys(map).length === 0) {
+        if (syncEl) syncEl.textContent = "Fuente: datos verificados en build";
+        return;
+      }
 
       let updated = false;
       window.OTTER_APPS.forEach((app) => {
@@ -291,7 +293,10 @@
           app.latestVersion = String(latest.tag).slice(0, 40);
           app.latestDate = String(latest.date || latest.publishedAt || app.latestDate).slice(0, 20);
           if (latest.assetName) app.assetName = String(latest.assetName).slice(0, 80);
-          if (latest.assetSize) app.assetSize = String(latest.assetSize).slice(0, 60);
+          if (latest.assetSize) {
+            app.assetSize = String(latest.assetSize).slice(0, 60);
+            app.shortSize = app.assetSize.split(" (")[0];
+          }
           if (latest.assetSha256 && /^[a-f0-9]{64}$/i.test(latest.assetSha256)) {
             app.assetSha256 = latest.assetSha256.toLowerCase();
           }
@@ -305,14 +310,13 @@
       });
 
       if (updated) {
-        renderDock();
-        renderShowcase();
+        renderIndex();
+        renderDossiers();
         renderChangelog();
       }
-      const total = window.OTTER_APPS.reduce((sum, a) => sum + a.changelog.length, 0);
-      $("hero-status-text").textContent = `${window.OTTER_APPS.length} apps activas · ${total} versiones publicadas · Licencia MIT`;
+      if (syncEl) syncEl.textContent = "Sincronizado con GitHub Releases";
     } catch (_) {
-      // Mantiene datos locales estáticos
+      if (syncEl) syncEl.textContent = "Modo estático (sin conexión a API)";
     }
   }
 
@@ -342,9 +346,8 @@
       if (e.key === "Escape" && !$("app-modal").hidden) closeModal();
     });
 
-    // El HTML ya viene pre-renderizado estáticamente; enlazamos eventos sin provocar parpadeo
-    bindLogButtons($("apps-showcase"));
-    bindCopyButtons($("apps-showcase"));
+    bindLogButtons($("apps-list"));
+    bindCopyButtons($("apps-list"));
     syncLiveReleases();
   }
 
