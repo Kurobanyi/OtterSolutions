@@ -4,7 +4,7 @@ window.OTTER_APPS = [
     name: "OtterHTML",
     tagline: "Aprende HTML5, CSS3 y JavaScript desde cero",
     accent: "#0E5E6F",
-    logo: "/img/otterhtml.png?v=9",
+    logo: "/img/otterhtml.png?v=10",
     platform: "Windows 10 / 11 (x64)",
     latestVersion: "v1.3.0",
     latestDate: "2026-12-23",
@@ -18,6 +18,14 @@ window.OTTER_APPS = [
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
+    preview: {
+      windowTitle: "OtterHTML — Paso 0 · Árbol DOM y Laboratorio en vivo",
+      pills: ["Paso 0: Lógica DOM", "21 módulos", "Consola JS local", "310 retos"],
+      leftLabel: "Editor HTML / CSS / JS",
+      leftCode: "<main class=\"card\">\n  <h1>Hola, mundo</h1>\n  <button id=\"btn\">Sumar XP</button>\n</main>",
+      rightLabel: "Vista previa + Validador",
+      rightStatus: "✓ Etiquetas semánticas válidas · +100 XP"
+    },
     summary:
       "Aplicación de escritorio local para principiantes. El aprendizaje funciona sin conexión; se conecta únicamente a GitHub Releases para buscar actualizaciones firmadas con Minisign.",
     highlights: [
@@ -88,7 +96,7 @@ window.OTTER_APPS = [
     name: "OtterOffice",
     tagline: "Domina Microsoft Office, Access, Power BI y Fabric",
     accent: "#4049C6",
-    logo: "/img/otteroffice.png?v=9",
+    logo: "/img/otteroffice.png?v=10",
     platform: "Windows 10 / 11 (x64)",
     latestVersion: "v2.0.0",
     latestDate: "2026-12-23",
@@ -102,6 +110,14 @@ window.OTTER_APPS = [
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
+    preview: {
+      windowTitle: "OtterOffice — ¿Qué quieres aprender hoy?",
+      pills: ["Office (310)", "Access + SQL (310)", "Power BI · PL-300 (310)", "80 comandos"],
+      leftLabel: "Fórmulas, SQL y DAX",
+      leftCode: "Ventas YoY % =\nDIVIDE([Ventas] - [Ventas PY], [Ventas PY])",
+      rightLabel: "Ruta activa + Certificaciones",
+      rightStatus: "✓ Modelo estrella 1:* validado · Guía oficial PL-300"
+    },
     summary:
       "Suite de aprendizaje integral para Office, Access y Power BI & Fabric. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
     highlights: [
@@ -139,20 +155,28 @@ window.OTTER_APPS = [
     name: "OtterSwiss",
     tagline: "Suite de optimización, diagnóstico, 3D y multimedia",
     accent: "#B87A00",
-    logo: "/img/otterswiss.png?v=9",
+    logo: "/img/otterswiss.png?v=10",
     platform: "Windows 10 / 11 (x64)",
-    latestVersion: "v7.3.1",
-    latestDate: "2026-12-07",
-    assetName: "OtterSwiss-Setup-v7.3.1.exe",
-    assetSize: "473,75 MB (496.764.634 bytes)",
-    assetSha256: "742325c518af58c423d8f2d658993ab516eef7ed47092d50eb2e4447a3038b9d",
+    latestVersion: "v7.3.2",
+    latestDate: "2026-12-23",
+    assetName: "OtterSwiss-Setup-v7.3.2.exe",
+    assetSize: "135,57 MB (142.151.662 bytes)",
+    assetSha256: "210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c",
     verificationMethod: "Verificación SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.3.1/OtterSwiss-Setup-v7.3.1.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.3.2/OtterSwiss-Setup-v7.3.2.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
+    preview: {
+      windowTitle: "OtterSwiss — Optimización transaccional, Visor 3D y Player GPU",
+      pills: ["Rollback atómico", "S.M.A.R.T. / NVMe", "Visor 3D WebGL2", "RIFE Vulkan 2x"],
+      leftLabel: "Estado transaccional",
+      leftCode: "backup.json verificado · 0 telemetría\nGPU: SmoothMotion 120 Hz · Estilo FSR/CAS",
+      rightLabel: "Seguridad e integridad",
+      rightStatus: "✓ Dependencias fijadas con SHA-256 · Rollback listo"
+    },
     summary:
       "Suite multifuncional nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
     highlights: [
@@ -164,6 +188,16 @@ window.OTTER_APPS = [
       "Disponible en 8 idiomas con edición GitHub y Microsoft Store"
     ],
     changelog: [
+      {
+        version: "v7.3.2",
+        date: "2026-12-23",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.2",
+        items: [
+          { type: "Mejora", text: "Versiones fijadas con verificación SHA-256 obligatoria para libmpv, FFmpeg y RIFE, y recorte del paquete RIFE reduciendo el instalador de 473 MB a 135 MB." },
+          { type: "Docs", text: "Textos completos de licencias (LGPL/GPL/MIT), PRIVACY.md veraz enlazado desde Configuración y etiquetas «Estilo FSR / Estilo Anime4K» con atribución AMD CAS (MIT)." },
+          { type: "Corrección", text: "Actualización de serde y serde_json en Cargo.lock para resolver avisos de RustSec." }
+        ]
+      },
       {
         version: "v7.3.1",
         date: "2026-12-07",

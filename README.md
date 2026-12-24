@@ -1,43 +1,77 @@
 <div align="center">
-  <img src="public/img/ottersolutions.png" alt="OtterSolutions" width="140" height="140" />
+  <img src="public/img/ottersolutions.png" alt="OtterSolutions" width="144" height="144" />
   <h1>OtterSolutions</h1>
-  <p><strong>Portal web oficial de la suite OtterSolutions (OtterHTML, OtterOffice y OtterSwiss)</strong></p>
+  <p><strong>Portal web oficial de la suite OtterSolutions — Aplicaciones de escritorio locales, educativas y de mantenimiento para Windows 10 / 11 (x64)</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-success" alt="Licencia MIT" /></a>
+    <img src="https://img.shields.io/badge/Cloudflare-Workers%20%2F%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers / Pages" />
+    <img src="https://img.shields.io/badge/CSP-Estricta%20(sin%20unsafe--inline)-0F766E" alt="CSP Estricta" />
+    <img src="https://img.shields.io/badge/Telemetr%C3%ADa-0%25-4F46E5" alt="0% Telemetría" />
+  </p>
 </div>
 
-- Fichas, versiones, tamaños y **SHA-256 reales** de cada instalador.
-- Changelogs en **HTML estático** (visibles incluso sin JavaScript).
-- 3 temas visuales: **Carmesí** (por defecto), **Claro** y **Oscuro**.
-- Privacidad, licencias de terceros y aviso de no afiliación con Microsoft.
-- **Sin secretos, sin claves API y sin rastreo.**
+---
 
-## Despliegue en Cloudflare (Workers o Pages)
+## Suite de Aplicaciones
 
-- **Cloudflare Workers** (usando `wrangler.jsonc` y `src/worker.js`):
-  - **Build command:** *(vacío)*
-  - **Deploy command:** `npx wrangler deploy`
-- **Cloudflare Pages**:
-  - **Framework preset:** `None`
-  - **Build command:** *(vacío)*
-  - **Build output directory:** `public`
+| Icono | Aplicación | Versión | Enfoque principal | Verificación y canales |
+| :---: | :--- | :---: | :--- | :--- |
+| <img src="public/img/otterhtml.png" alt="OtterHTML" width="52" /> | **[OtterHTML](https://github.com/Kurobanyi/OtterHTML)** | `v1.3.0` | Aprende HTML5, CSS3 y JavaScript desde la lógica del DOM con laboratorio en vivo, validador local y 310 retos diarios. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterHTML/releases) |
+| <img src="public/img/otteroffice.png" alt="OtterOffice" width="52" /> | **[OtterOffice](https://github.com/Kurobanyi/OtterOffice)** | `v2.0.0` | Domina Microsoft Office, Access (SQL/relacional) y Power BI & Fabric con lógica base, 32 módulos, 80 comandos y 930 retos diarios (`3 × 310`). | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterOffice/releases) |
+| <img src="public/img/otterswiss.png" alt="OtterSwiss" width="52" /> | **[OtterSwiss](https://github.com/Kurobanyi/OtterSwiss)** | `v7.3.2` | Optimización transaccional con rollback (`backup.json`), diagnóstico S.M.A.R.T./NVMe, visor/editor 3D offline y reproductores GPU/RIFE. | **SHA-256** en [GitHub Releases](https://github.com/Kurobanyi/OtterSwiss/releases) · **MSIX** en [Microsoft Store](https://apps.microsoft.com/detail/9pnftq64v3kx) |
 
-Incluye:
-- `public/_headers` y `src/worker.js` con cabeceras de seguridad y **CSP estricta** (`script-src 'self'`, `style-src 'self'`, `X-Frame-Options: DENY`, `HSTS`, `nosniff`, `COOP`, `CORP`).
-- `src/worker.js` y `functions/api/releases.js` para consultar la API pública de GitHub Releases con caché en el borde de **10 minutos** (sin tokens ni variables de entorno).
+---
 
-## Estructura
+## Características del Portal
 
-- `public/index.html` — Portal estático completo.
-- `public/styles.css` — Estilos y temas (Carmesí, Claro, Oscuro).
-- `public/theme-init.js` — Restauración temprana del tema sin scripts inline.
-- `public/data.js` — Metadatos y changelogs de la suite.
-- `public/app.js` — Filtros, búsqueda, cambio de tema, modal de changelog y validación segura de URLs.
-- `public/img/` — Logos transparentes oficiales de la suite.
-- `public/_headers` — Cabeceras HTTP de seguridad y caché para Cloudflare Pages.
-- `wrangler.jsonc` y `src/worker.js` — Configuración y Worker para Cloudflare Workers.
-- `functions/api/releases.js` — Endpoint público `/api/releases` con caché en Cloudflare Pages.
+- **HTML estático completo (funciona incluso sin JavaScript):** fichas de cada aplicación, tamaño exacto en bytes, hash **SHA-256 real** y las **17 entradas de changelog** pre-renderizadas en `public/index.html`.
+- **Hidratación progresiva y copia en 1 clic:** filtro por aplicación, buscador instantáneo de versiones/cambios, modal de historial por app, botón **Copiar SHA-256** y sincronización automática con GitHub Releases (`/api/releases`).
+- **3 temas con contraste accesible:** **Carmesí** (por defecto), **Claro** y **Oscuro**, con restauración sin parpadeo (`public/theme-init.js`) y logos PNG transparentes integrados sin marcos rígidos.
+- **Seguridad endurecida ([`SECURITY.md`](SECURITY.md)):**
+  - **CSP estricta** (`script-src 'self'; style-src 'self'`) sin scripts ni estilos inline y sin fuentes o CDNs de terceros.
+  - Cabeceras `HSTS`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `COOP`, `CORP`, `Referrer-Policy` y `Permissions-Policy`.
+  - Sin claves API, sin tokens, sin cookies y sin rastreadores.
 
-## Licencia y Aviso Legal
+---
 
-Distribuido bajo licencia **MIT** (`LICENSE`).
+## Estructura del Repositorio
 
-> OtterSolutions, OtterHTML, OtterOffice y OtterSwiss son proyectos independientes y **no están afiliados, patrocinados ni respaldados por Microsoft Corporation**. Microsoft, Windows, Office, Access, Power BI, Microsoft Fabric y Microsoft Store son marcas comerciales de Microsoft Corporation.
+```text
+OtterSolutions/
+├── public/
+│   ├── index.html        # Portal estático pre-renderizado (fichas, hashes, previews y changelogs)
+│   ├── styles.css        # Sistema visual adaptable y temas Carmesí / Claro / Oscuro
+│   ├── theme-init.js     # Inicialización temprana del tema compatible con CSP estricta
+│   ├── data.js           # Fuente de datos estructurada de las 3 aplicaciones
+│   ├── app.js            # Filtros, búsqueda, copia de SHA-256, modal y sincronización /api/releases
+│   ├── _headers          # Cabeceras HTTP de seguridad y caché para Cloudflare Pages
+│   └── img/              # Logos oficiales en PNG transparente
+├── src/
+│   └── worker.js         # Cloudflare Worker (activos estáticos + /api/health + /api/releases con caché)
+├── functions/api/
+│   └── releases.js       # Función equivalente para despliegues en Cloudflare Pages
+├── wrangler.jsonc        # Configuración de despliegue para Cloudflare Workers
+├── SECURITY.md           # Política de seguridad y cabeceras activas
+└── LICENSE               # Licencia MIT
+```
+
+---
+
+## Despliegue en Cloudflare
+
+### Opción A — Cloudflare Workers (configuración activa)
+- **Build command:** *(vacío)*
+- **Deploy command:** `npx wrangler deploy`
+
+### Opción B — Cloudflare Pages
+- **Framework preset:** `None`
+- **Build command:** *(vacío)*
+- **Build output directory:** `public`
+
+---
+
+## Licencia y Aviso de Marca
+
+Distribuido bajo licencia **[MIT](LICENSE)**.
+
+> **Aviso legal:** OtterSolutions, OtterHTML, OtterOffice y OtterSwiss son proyectos independientes de código abierto y **no están afiliados, patrocinados ni respaldados por Microsoft Corporation**. Microsoft, Windows, Office, Access, Power BI, Microsoft Fabric y Microsoft Store son marcas comerciales de Microsoft Corporation.

@@ -1,6 +1,45 @@
 const REPOS = ["OtterHTML", "OtterOffice", "OtterSwiss"];
 const CACHE_TTL_SECONDS = 600;
 
+function formatSizeEs(bytes) {
+  if (typeof bytes !== "number" || !Number.isFinite(bytes) || bytes <= 0) return "";
+  const mb = (bytes / (1024 * 1024)).toFixed(2).replace(".", ",");
+  const formattedBytes = String(Math.round(bytes)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return `${mb} MB (${formattedBytes} bytes)`;
+}
+
+function pickPrimaryInstaller(assets, repo) {
+  if (!Array.isArray(assets)) return null;
+  const setup = assets.find(
+    (a) =>
+      a &&
+      typeof a.name === "string" &&
+      /setup.*\.exe$/i.test(a.name) &&
+      !/store-setup/i.test(a.name)
+  );
+  const exe =
+    setup ||
+    assets.find((a) => a && typeof a.name === "string" && /\.exe$/i.test(a.name));
+  if (!exe) return null;
+
+  const rawDigest = typeof exe.digest === "string" ? exe.digest : "";
+  const sha256 = rawDigest.startsWith("sha256:")
+    ? rawDigest.slice(7).toLowerCase()
+    : "";
+  const url =
+    typeof exe.browser_download_url === "string" &&
+    exe.browser_download_url.startsWith(`https://github.com/Kurobanyi/${repo}/releases/download/`)
+      ? exe.browser_download_url
+      : "";
+
+  return {
+    assetName: exe.name.slice(0, 80),
+    assetSize: formatSizeEs(exe.size),
+    assetSha256: /^[a-f0-9]{64}$/.test(sha256) ? sha256 : "",
+    downloadUrl: url,
+  };
+}
+
 export async function onRequestGet(context) {
   const cacheUrl = new URL(context.request.url);
   cacheUrl.search = "";
@@ -28,30 +67,36 @@ export async function onRequestGet(context) {
         if (!res.ok) return;
         const list = await res.json();
         if (!Array.isArray(list)) return;
-        result[repo] = list.map((r) => ({
-          tag: typeof r.tag_name === "string" ? r.tag_name.slice(0, 40) : "",
-          date: typeof r.published_at === "string" ? r.published_at.slice(0, 10) : "",
-          url:
-            typeof r.html_url === "string" &&
-            r.html_url.startsWith(`https://github.com/Kurobanyi/${repo}/`)
-              ? r.html_url
-              : `https://github.com/Kurobanyi/${repo}/releases`,
-        }));
+        const stable = list.filter((r) => r && !r.prerelease && !r.draft);
+        result[repo] = stable.map((r) => {
+          const installer = pickPrimaryInstaller(r.assets, repo);
+          return {
+            tag: typeof r.tag_name === "string" ? r.tag_name.slice(0, 40) : "",
+            date: typeof r.published_at === "string" ? r.published_at.slice(0, 10) : "",
+            url:
+              typeof r.html_url === "string" &&
+              r.html_url.startsWith(`https://github.com/Kurobanyi/${repo}/`)
+                ? r.html_url
+                : `https://github.com/Kurobanyi/${repo}/releases`,
+            ...(installer || {}),
+          };
+        });
       } catch (_) {}
     })
   );
 
+  const hasData = Object.keys(result).length > 0;
   const response = new Response(JSON.stringify(result), {
     status: 200,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": `public, max-age=${CACHE_TTL_SECONDS}`,
+      "Cache-Control": hasData ? `public, max-age=${CACHE_TTL_SECONDS}` : "no-store",
       "X-Content-Type-Options": "nosniff",
       "Cross-Origin-Resource-Policy": "same-origin",
     },
   });
 
-  if (Object.keys(result).length > 0) {
+  if (hasData) {
     context.waitUntil(cache.put(cacheKey, response.clone()));
   }
 
