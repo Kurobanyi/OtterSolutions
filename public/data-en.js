@@ -29,6 +29,11 @@ window.OTTER_APPS_EN = {
         "Use the Lab (DOM/JS challenges, CSS Inspector, and accessibility linter) and the Mock Exam to practice."
       ],
       changelog: {
+        "v1.7.0": [
+          "Mock-exam history with evolution bar chart (last 20 attempts) and keyboard shortcuts (1–4, Enter, S) across Daily, Review, and Mock Exam.",
+          "3 combined guided mini-projects (To-Do List, Calculator, and Live Search Filter) with automatic checklist and .html export.",
+          "English introductory content (Step 0 and all 21 module titles/summaries) when English is selected."
+        ],
         "v1.6.0": [
           "Interface available in all 10 suite languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) with a Spanish educational-content notice.",
           "Interactive CSS Inspector (Flexbox, Grid, and Box Model) with live preview, Copy CSS, and Insert into editor.",
@@ -89,6 +94,11 @@ window.OTTER_APPS_EN = {
         "Take a 30-question Mock Exam (with Guided Study mode) and save your JSON backup regularly."
       ],
       changelog: {
+        "v2.4.0": [
+          "Interactive 5×5 spreadsheet (A1:E5) in the Lab with a safe no-eval formula engine (=SUM, =AVERAGE, =IF, =COUNTIF, arithmetic, and cycle detection).",
+          "Executable SQL queries on user-imported CSV tables (SELECT, WHERE, ORDER BY, LIMIT) with safely escaped results.",
+          "Per-area mock-exam history with SVG chart, keyboard shortcuts (1–4, Enter, S), and English translations for areas and all 32 modules."
+        ],
         "v2.3.0": [
           "Interface available in all 10 suite languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) with a Spanish educational-content notice.",
           "DAX (Power BI) tab with 5 exercises (CALCULATE, SUMX, RELATED, FILTER, DIVIDE) and custom CSV importer in the Lab.",
@@ -136,6 +146,10 @@ window.OTTER_APPS_EN = {
         "Before applying system tweaks, review the automatic backup (backup.json) and history in Tools."
       ],
       changelog: {
+        "v7.7.0": [
+          "“Otter Suite” card in Tools with local install detection in %LOCALAPPDATA%\Programs / Program Files plus direct local launch from Ctrl+K.",
+          "JSON preferences export and import (language and theme) in Settings across all 10 languages."
+        ],
         "v7.6.0": [
           "Otter Suite Hub in Ctrl+K (OtterSolutions, OtterHTML, and OtterOffice) across all 10 languages using safe open_external_url.",
           "External binary caching (libmpv, RIFE, and FFmpeg) in the release workflow using actions/cache@v4."
