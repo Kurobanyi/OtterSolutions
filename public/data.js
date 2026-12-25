@@ -26,9 +26,9 @@ window.OTTER_APPS = [
       "Paso 0 con la lógica detrás de HTML antes de memorizar etiquetas",
       "21 módulos guiados: HTML5 (9), CSS3 (6) y JavaScript (6)",
       "Laboratorio en vivo con vista Escritorio/Móvil y consola JS",
-      "310 retos diarios sin repetir en 31 días y 38 comandos rápidos",
-      "Temas Claro, Oscuro y Descanso visual azul + timbre suave",
-      "Perfil local personalizable con 30 avatares de animales"
+      "310 retos diarios, repaso de errores (0→1→2) y puntos débiles por tema",
+      "Respaldo local JSON (exportar/importar), constancia HTML imprimible y validación CI",
+      "Botón para reportar errores en preguntas vía GitHub Issues"
     ],
     changelog: [
       {
@@ -110,11 +110,11 @@ window.OTTER_APPS = [
       "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
     highlights: [
       "Selector inicial personalizado: «¿Qué quieres aprender hoy, {nombre}?»",
-      "Paso 0 con lógica propia en Office, Access y Power BI",
       "32 módulos guiados: Office (8), Access (8) y Power BI/Fabric (16)",
-      "930 retos diarios únicos: 310 Office + 310 Access + 310 Power BI",
-      "80 comandos, fórmulas, atajos y SQL con búsqueda y copia en 1 clic",
-      "Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700"
+      "930 retos diarios con opciones mezcladas, distractores equilibrados y validación CI",
+      "Repaso de errores por área (0→1→2), puntos débiles y reporte vía GitHub Issues",
+      "Respaldo local JSON (exportar/importar) y constancia HTML personal imprimible",
+      "Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (verificado dic. 2026)"
     ],
     changelog: [
       {
@@ -163,11 +163,11 @@ window.OTTER_APPS = [
       "Herramienta nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
     highlights: [
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
+      "Buscador global Ctrl+K entre todas las secciones y herramientas",
       "Inspector de hardware (CPU, RAM SMBIOS, GPU DXGI) y salud S.M.A.R.T./NVMe",
       "Monitor térmico en tiempo real y limpiador anti-TOCTOU de sistema y shaders",
-      "Visor y editor 3D offline (.stl, .obj, .glb, .gltf) con WebGL2",
-      "Reproductor de video GPU con interpolación local RIFE AI 2x y audio retro",
-      "Disponible en 8 idiomas con edición GitHub y Microsoft Store"
+      "Visor y editor 3D offline (.stl, .obj, .glb, .gltf) con WebGL2 y player GPU/RIFE",
+      "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) en GitHub y Microsoft Store"
     ],
     changelog: [
       {
