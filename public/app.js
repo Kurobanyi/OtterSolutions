@@ -1,5 +1,12 @@
 (function () {
   const $ = (id) => document.getElementById(id);
+  const i18n = window.OTTER_I18N || {
+    getLang: () => "es",
+    setLang: (l) => l,
+    apply: () => {},
+    t: (k) => k
+  };
+  const t = (key, vars) => i18n.t(key, vars);
   let activeAppFilter = "all";
 
   const MS_STORE_SVG =
@@ -56,9 +63,9 @@
         </a>`;
     }
     return `
-      <span class="store-note" role="note" aria-label="${escapeHtml(app.name)} próximamente en Microsoft Store">
+      <span class="store-note" role="note" aria-label="${escapeHtml(app.name)} ${escapeHtml(t("btn_store_soon"))}">
         ${MS_STORE_SVG}
-        <span>Store · Pronto</span>
+        <span>${escapeHtml(t("btn_store_soon"))}</span>
       </span>`;
   }
 
@@ -75,7 +82,7 @@
             throw new Error("Clipboard unavailable");
           }
           await navigator.clipboard.writeText(hash);
-          btn.textContent = "Copiado";
+          btn.textContent = t("btn_copied");
           btn.classList.remove("is-error");
           btn.classList.add("is-copied");
         } catch (_) {
@@ -88,12 +95,12 @@
             sel.removeAllRanges();
             sel.addRange(range);
           }
-          btn.textContent = "Seleccionado (Ctrl+C)";
+          btn.textContent = t("btn_copy_fallback");
           btn.classList.remove("is-copied");
           btn.classList.add("is-error");
         }
         setTimeout(() => {
-          btn.textContent = prev;
+          btn.textContent = t("btn_copy_sha") || prev;
           btn.classList.remove("is-copied", "is-error");
         }, 2000);
       });
@@ -136,7 +143,7 @@
             <div>
               <div class="dossier-ver">${escapeHtml(app.latestVersion)}</div>
               <div class="dossier-date">${escapeHtml(app.latestDate)}</div>
-              <div class="dossier-license">Licencia ${escapeHtml(app.license)} · x64</div>
+              <div class="dossier-license">${escapeHtml(t("spec_license"))}</div>
             </div>
           </div>
           <div class="dossier-body">
@@ -147,15 +154,15 @@
             <p class="dossier-summary">${escapeHtml(app.summary)}</p>
             <table class="spec-table" aria-label="Especificaciones técnicas de ${escapeHtml(app.name)}">
               <tbody>
-                <tr><th>Motor / Plataforma</th><td>${escapeHtml(app.runtime)} · ${escapeHtml(app.platform)}</td></tr>
-                <tr><th>Instalador</th><td><code>${escapeHtml(app.assetName)}</code> · ${escapeHtml(app.assetSize)}</td></tr>
-                <tr><th>Integridad</th><td>${escapeHtml(app.verificationMethod)}</td></tr>
+                <tr><th>${escapeHtml(t("spec_engine"))}</th><td>${escapeHtml(app.runtime)} · ${escapeHtml(app.platform)}</td></tr>
+                <tr><th>${escapeHtml(t("spec_installer"))}</th><td><code>${escapeHtml(app.assetName)}</code> · ${escapeHtml(app.assetSize)}</td></tr>
+                <tr><th>${escapeHtml(t("spec_integrity"))}</th><td>${escapeHtml(app.verificationMethod)}</td></tr>
                 <tr>
                   <th>SHA-256</th>
                   <td>
                     <div class="hash-cell">
                       <code class="integrity-hash">${escapeHtml(app.assetSha256)}</code>
-                      <button type="button" class="btn-copy-hash" data-copy-hash="${escapeHtml(app.assetSha256)}" aria-live="polite">Copiar SHA-256</button>
+                      <button type="button" class="btn-copy-hash" data-copy-hash="${escapeHtml(app.assetSha256)}" aria-live="polite">${escapeHtml(t("btn_copy_sha"))}</button>
                     </div>
                   </td>
                 </tr>
@@ -164,17 +171,17 @@
             <ul class="dossier-features">${features}</ul>
             <div class="dossier-actions">
               <a class="btn btn-md btn-primary" href="${dlHref}" target="_blank" rel="noopener noreferrer">
-                Descargar ${escapeHtml(app.latestVersion)}
+                ${escapeHtml(t("btn_download"))} ${escapeHtml(app.latestVersion)}
               </a>
               ${storeControlHtml(app)}
               <button type="button" class="btn btn-md btn-outline" data-open-log="${escapeHtml(app.id)}">
-                Historial (${app.changelog.length})
+                ${escapeHtml(t("btn_history"))} (${app.changelog.length})
               </button>
               <a class="btn btn-md btn-outline" href="${repoHref}" target="_blank" rel="noopener noreferrer">
-                Código fuente
+                ${escapeHtml(t("btn_source"))}
               </a>
             </div>
-            <p class="smartscreen-note">SmartScreen: los instaladores de GitHub no tienen firma EV/OV comercial. Verifica antes de ejecutar con <code>Get-FileHash .\\${escapeHtml(app.assetName)}</code>.</p>
+            <p class="smartscreen-note">${escapeHtml(t("smartscreen_prefix"))} <code>Get-FileHash .\\${escapeHtml(app.assetName)}</code>.</p>
           </div>
         </article>`;
     }).join("");
@@ -205,7 +212,7 @@
 
     const container = $("changelog-list");
     if (!entries.length) {
-      container.innerHTML = `<div class="empty-state">Sin coincidencias para «${escapeHtml(q)}». Prueba buscar por versión (ej. v7.3.2), Access o Minisign.</div>`;
+      container.innerHTML = `<div class="empty-state">${escapeHtml(t("empty_search", { q }))}</div>`;
       return;
     }
 
@@ -220,7 +227,7 @@
               <span class="release-ver">${escapeHtml(rel.version)}</span>
               <span class="release-date">${escapeHtml(rel.date)}</span>
             </div>
-            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">Release en GitHub</a>
+            <a class="release-link" href="${escapeHtml(safeUrl(rel.url, ["github.com"]))}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("release_link"))}</a>
           </div>
           <ul class="release-items">
             ${rel.items
@@ -239,8 +246,8 @@
     if (!app) return;
     $("modal-logo").src = safeUrl(app.logo);
     $("modal-logo").alt = app.name;
-    $("modal-title").textContent = `${app.name} — Historial de versiones`;
-    $("modal-meta").textContent = `${app.changelog.length} versiones · última ${app.latestVersion}`;
+    $("modal-title").textContent = `${app.name}${t("modal_title_suffix")}`;
+    $("modal-meta").textContent = `${app.changelog.length} · ${app.latestVersion}`;
     const itemsHtml = app.changelog
       .map(
         (rel) => `
@@ -280,7 +287,7 @@
       const data = await res.json();
       const map = data && (data.apps || data);
       if (!map || typeof map !== "object" || Object.keys(map).length === 0) {
-        if (syncEl) syncEl.textContent = "Fuente: datos verificados en build";
+        if (syncEl) syncEl.textContent = t("sync_build");
         return;
       }
 
@@ -314,13 +321,25 @@
         renderDossiers();
         renderChangelog();
       }
-      if (syncEl) syncEl.textContent = "Sincronizado con GitHub Releases";
+      if (syncEl) syncEl.textContent = t("sync_live");
     } catch (_) {
-      if (syncEl) syncEl.textContent = "Modo estático (sin conexión a API)";
+      if (syncEl) syncEl.textContent = t("sync_static");
     }
   }
 
   function init() {
+    i18n.apply(i18n.getLang());
+    const langSelect = $("lang-select");
+    if (langSelect) {
+      langSelect.value = i18n.getLang();
+      langSelect.addEventListener("change", (e) => {
+        i18n.setLang(e.target.value);
+        if (($("changelog-search").value || "").trim() || activeAppFilter !== "all") {
+          renderChangelog();
+        }
+      });
+    }
+
     applyTheme(document.documentElement.dataset.theme || "crimson");
     $("theme-select").addEventListener("change", (e) => {
       applyTheme(e.target.value);

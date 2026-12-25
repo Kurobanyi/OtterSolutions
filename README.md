@@ -26,6 +26,7 @@
 
 - **HTML estático completo (funciona incluso sin JavaScript):** fichas de cada aplicación, tamaño exacto en bytes, hash **SHA-256 real** y las **24 entradas de changelog** pre-renderizadas en `public/index.html`.
 - **Hidratación progresiva y copia en 1 clic:** filtro por aplicación, buscador instantáneo de versiones/cambios, modal de historial por app, botón **Copiar SHA-256** y sincronización automática con GitHub Releases (`/api/releases`).
+- **10 idiomas (i18n local sin CDNs):** Español (`es`), English (`en`), Português (`pt`), Français (`fr`), Deutsch (`de`), Italiano (`it`), 日本語 (`ja`), 中文 (`zh`), Lietuvių (`lt`) e हिन्दी (`hi`), con persistencia en `localStorage` (`otter_solutions_lang_v1`) y fallback estático en español sin JavaScript.
 - **3 temas con contraste accesible:** **Carmesí** (por defecto), **Claro** y **Oscuro**, con restauración sin parpadeo (`public/theme-init.js`) y logos PNG transparentes integrados sin marcos rígidos.
 - **Seguridad endurecida ([`SECURITY.md`](SECURITY.md)):**
   - **CSP estricta** (`script-src 'self'; style-src 'self'`) sin scripts ni estilos inline y sin fuentes o CDNs de terceros.
@@ -43,7 +44,8 @@ OtterSolutions/
 │   ├── styles.css        # Sistema visual adaptable y temas Carmesí / Claro / Oscuro
 │   ├── theme-init.js     # Inicialización temprana del tema compatible con CSP estricta
 │   ├── data.js           # Fuente de datos estructurada de las 3 aplicaciones
-│   ├── app.js            # Filtros, búsqueda, copia de SHA-256, modal y sincronización /api/releases
+│   ├── i18n.js           # Diccionario en 10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) compatible con CSP estricta
+│   ├── app.js            # Filtros, búsqueda, copia de SHA-256, idioma, modal y sincronización /api/releases
 │   ├── _headers          # Cabeceras HTTP de seguridad y caché para Cloudflare Pages
 │   └── img/              # Logos oficiales en PNG transparente
 ├── src/
