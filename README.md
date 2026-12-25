@@ -25,9 +25,9 @@
 ## Características del Portal
 
 - **HTML estático completo (funciona incluso sin JavaScript):** fichas de cada aplicación, tamaño exacto en bytes, hash **SHA-256 real** y las **27 entradas de changelog** pre-renderizadas en `public/index.html`.
-- **Hidratación progresiva y copia en 1 clic:** filtro por aplicación, buscador instantáneo de versiones/cambios, modal de historial por app, botón **Copiar SHA-256** y sincronización automática con GitHub Releases (`/api/releases`).
-- **Herramientas locales 100% client-side (`#verificar`):** verificador de integridad **SHA-256** con drag-and-drop vía **Web Crypto API** (comparado contra todos los hashes registrados en `window.OTTER_APPS`) y visor seguro de respaldos **JSON** de OtterHTML/OtterOffice (máximo 10 MB, sin subida de datos, renderizado seguro con `textContent`/`createElement` y botón para imprimir resumen).
-- **10 idiomas (i18n local sin CDNs):** Español (`es`), English (`en`), Português (`pt`), Français (`fr`), Deutsch (`de`), Italiano (`it`), 日本語 (`ja`), 中文 (`zh`), Lietuvių (`lt`) e हिन्दी (`hi`), con persistencia en `localStorage` (`otter_solutions_lang_v1`) y fallback estático en español sin JavaScript.
+- **Hidratación progresiva y copia en 1 clic:** filtro por aplicación, buscador instantáneo de versiones/cambios, modal de historial por app, botones **Copiar SHA-256** y **Copiar comando PowerShell (`Get-FileHash`)**, y sincronización automática con GitHub Releases (`/api/releases`) que propaga los `digest` SHA-256 de todos los assets, `extraHashes` y enlaces a notas de versión.
+- **Herramientas locales 100% client-side (`#verificar`):** verificador de integridad **SHA-256** con drag-and-drop vía **Web Crypto API** (comparado contra todos los hashes registrados en `window.OTTER_APPS`, incluidos lanzamientos recién sincronizados desde `/api/releases`, con enlace directo a las notas de versión en GitHub) y visor seguro de respaldos **JSON** de OtterHTML/OtterOffice (máximo 10 MB, sin subida de datos, renderizado seguro con `textContent`/`createElement` y botón para imprimir resumen).
+- **10 idiomas (i18n local sin CDNs):** Español (`es`), English (`en`), Português (`pt`), Français (`fr`), Deutsch (`de`), Italiano (`it`), 日本語 (`ja`), 中文 (`zh`), Lietuvių (`lt`) e हिन्दी (`hi`), con persistencia en `localStorage` (`otter_solutions_lang_v1`), traducciones al inglés internacional para descripciones, highlights, métodos de verificación y changelogs (`public/data-en.js`) en idiomas distintos de `es`, y fallback estático en español sin JavaScript.
 - **3 temas con contraste accesible:** **Carmesí** (por defecto), **Claro** y **Oscuro**, con restauración sin parpadeo (`public/theme-init.js`) y logos PNG transparentes integrados sin marcos rígidos.
 - **Seguridad endurecida ([`SECURITY.md`](SECURITY.md)):**
   - **CSP estricta** (`script-src 'self'; style-src 'self'`) sin scripts ni estilos inline y sin fuentes o CDNs de terceros.
@@ -41,17 +41,18 @@
 ```text
 OtterSolutions/
 ├── public/
-│   ├── index.html        # Portal estático pre-renderizado (fichas, hashes, previews y changelogs)
+│   ├── index.html        # Portal estático pre-renderizado (fichas, hashes, comandos Get-FileHash y changelogs)
 │   ├── styles.css        # Sistema visual adaptable y temas Carmesí / Claro / Oscuro
 │   ├── theme-init.js     # Inicialización temprana del tema compatible con CSP estricta
-│   ├── data.js           # Fuente de datos estructurada de las 3 aplicaciones
+│   ├── data.js           # Fuente de datos estructurada de las 3 aplicaciones (español)
+│   ├── data-en.js        # Traducciones al inglés de descripciones, highlights, verificación y changelogs
 │   ├── i18n.js           # Diccionario en 10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) compatible con CSP estricta
-│   ├── app.js            # Filtros, búsqueda, copia de SHA-256, idioma, modal y sincronización /api/releases
-│   ├── tools.js          # Verificador SHA-256 (Web Crypto API) y visor local de respaldos JSON
+│   ├── app.js            # Filtros, búsqueda, copia de SHA-256 / Get-FileHash, idioma, modal y sincronización /api/releases
+│   ├── tools.js          # Verificador SHA-256 (Web Crypto API) con enlaces a notas de versión y visor local de respaldos JSON
 │   ├── _headers          # Cabeceras HTTP de seguridad y caché para Cloudflare Pages
 │   └── img/              # Logos oficiales en PNG transparente
 ├── src/
-│   └── worker.js         # Cloudflare Worker (activos estáticos + /api/health + /api/releases con caché)
+│   └── worker.js         # Cloudflare Worker (activos estáticos + /api/health + /api/releases con digests SHA-256 y caché)
 ├── functions/api/
 │   └── releases.js       # Función equivalente para despliegues en Cloudflare Pages
 ├── wrangler.jsonc        # Configuración de despliegue para Cloudflare Workers

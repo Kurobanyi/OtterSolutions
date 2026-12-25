@@ -44,39 +44,84 @@
     return hex.join("");
   }
 
+  function safeGithubUrl(raw) {
+    if (typeof raw !== "string" || !raw.trim()) return "";
+    try {
+      var u = new URL(raw.trim(), window.location.origin);
+      if (u.protocol === "https:" && u.hostname === "github.com") {
+        return u.href;
+      }
+    } catch (_) {}
+    return "";
+  }
+
+  function findReleaseUrl(app, version) {
+    if (Array.isArray(app.changelog) && version) {
+      for (var i = 0; i < app.changelog.length; i++) {
+        var rel = app.changelog[i];
+        if (rel && rel.version === version && rel.url) {
+          var found = safeGithubUrl(rel.url);
+          if (found) return found;
+        }
+      }
+    }
+    if (version && version === app.latestVersion && app.latestReleaseUrl) {
+      var latest = safeGithubUrl(app.latestReleaseUrl);
+      if (latest) return latest;
+    }
+    return safeGithubUrl(app.releasesUrl || app.repoUrl || "");
+  }
+
   function collectOfficialHashes() {
     var entries = [];
     var seen = Object.create(null);
     var apps = Array.isArray(window.OTTER_APPS) ? window.OTTER_APPS : [];
 
-    function pushEntry(hash, appName, version, asset) {
+    function pushEntry(hash, appName, version, asset, releaseUrl) {
       if (typeof hash !== "string") return;
-      var normalized = hash.trim().toLowerCase();
+      var trimmed = hash.trim();
+      var normalized = /^sha256:/i.test(trimmed)
+        ? trimmed.slice(7).trim().toLowerCase()
+        : trimmed.toLowerCase();
       if (!/^[a-f0-9]{64}$/.test(normalized)) return;
+      var safeUrl = safeGithubUrl(releaseUrl);
       var key = normalized + "|" + appName + "|" + version;
-      if (seen[key]) return;
-      seen[key] = true;
-      entries.push({
+      if (seen[key]) {
+        if (safeUrl && !seen[key].releaseUrl) seen[key].releaseUrl = safeUrl;
+        return;
+      }
+      var entry = {
         hash: normalized,
         app: String(appName || ""),
         version: String(version || ""),
-        asset: String(asset || "")
-      });
+        asset: String(asset || ""),
+        releaseUrl: safeUrl
+      };
+      seen[key] = entry;
+      entries.push(entry);
     }
 
     apps.forEach(function (app) {
       if (!app || typeof app !== "object") return;
-      pushEntry(app.assetSha256, app.name, app.latestVersion, app.assetName);
+      pushEntry(
+        app.assetSha256,
+        app.name,
+        app.latestVersion,
+        app.assetName,
+        app.latestReleaseUrl || findReleaseUrl(app, app.latestVersion)
+      );
 
-      // Soporte opcional para hashes adicionales si el catálogo los expone
+      // Soporte opcional para hashes adicionales si el catálogo o /api/releases los expone
       if (Array.isArray(app.extraHashes)) {
         app.extraHashes.forEach(function (item) {
           if (item && typeof item === "object") {
+            var itemVer = item.version || app.latestVersion;
             pushEntry(
-              item.sha256 || item.assetSha256 || item.hash,
+              item.sha256 || item.assetSha256 || item.hash || item.digest,
               app.name,
-              item.version || app.latestVersion,
-              item.assetName || item.asset || app.assetName
+              itemVer,
+              item.assetName || item.asset || item.name || app.assetName,
+              item.releaseUrl || item.url || findReleaseUrl(app, itemVer)
             );
           }
         });
@@ -86,13 +131,15 @@
         Object.keys(app.hashes).forEach(function (label) {
           var val = app.hashes[label];
           if (typeof val === "string") {
-            pushEntry(val, app.name, app.latestVersion, label);
+            pushEntry(val, app.name, app.latestVersion, label, findReleaseUrl(app, app.latestVersion));
           } else if (val && typeof val === "object") {
+            var valVer = val.version || app.latestVersion;
             pushEntry(
-              val.sha256 || val.assetSha256 || val.hash,
+              val.sha256 || val.assetSha256 || val.hash || val.digest,
               app.name,
-              val.version || app.latestVersion,
-              val.assetName || val.asset || label
+              valVer,
+              val.assetName || val.asset || label,
+              val.releaseUrl || val.url || findReleaseUrl(app, valVer)
             );
           }
         });
@@ -102,10 +149,11 @@
         app.changelog.forEach(function (rel) {
           if (!rel || typeof rel !== "object") return;
           pushEntry(
-            rel.assetSha256 || rel.sha256,
+            rel.assetSha256 || rel.sha256 || rel.digest,
             app.name,
             rel.version,
-            rel.assetName || app.assetName
+            rel.assetName || app.assetName,
+            rel.url || findReleaseUrl(app, rel.version)
           );
         });
       }
@@ -167,6 +215,13 @@
           })
         )
       );
+      if (state.match.releaseUrl) {
+        var relLink = el("a", "tool-release-link", t("verify_sha_release_notes"));
+        relLink.href = state.match.releaseUrl;
+        relLink.target = "_blank";
+        relLink.rel = "noopener noreferrer";
+        resultEl.appendChild(relLink);
+      }
     } else {
       resultEl.classList.add("is-mismatch");
       resultEl.appendChild(el("p", "tool-status-msg", t("verify_sha_mismatch")));
@@ -598,6 +653,22 @@
         }
       });
     }
+
+    window.addEventListener("otter:releases-synced", function () {
+      if (!lastShaState || lastShaState.status !== "done" || !lastShaState.hash) return;
+      var official = collectOfficialHashes();
+      var match = null;
+      for (var i = 0; i < official.length; i++) {
+        if (official[i].hash === lastShaState.hash) {
+          match = official[i];
+          break;
+        }
+      }
+      if (match) {
+        lastShaState.match = match;
+        renderShaResult(lastShaState);
+      }
+    });
   }
 
   init();

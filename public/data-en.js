@@ -1,0 +1,191 @@
+window.OTTER_APPS_EN = {
+  types: {
+    Nuevo: "New",
+    Mejora: "Improved",
+    "Corrección": "Fixed",
+    Seguridad: "Security",
+    Docs: "Docs",
+    Verificado: "Verified"
+  },
+  apps: {
+    OtterHTML: {
+      shortDesc: "HTML5, CSS3, JS · 21 modules + 310 challenges",
+      tagline: "Learn HTML5, CSS3 and JavaScript from scratch",
+      runtime: "Tauri v2 + Rust (system WebView2)",
+      verificationMethod: "Minisign signature (.sig) + SHA-256",
+      summary:
+        "Local desktop app for beginners. Learning works offline; it connects only to GitHub Releases to check for Minisign-signed updates.",
+      highlights: [
+        "Step 0 covering the logic behind HTML plus 21 guided modules (HTML5, CSS3, and JS)",
+        "Timed mock exam (20 questions · 15 min) with topic-by-topic breakdown",
+        "Interactive CSS Inspector (Flexbox/Grid/Box Model), 8 hands-on challenges (DOM + JS), and a11y linter",
+        "310 daily challenges, mistake review (0→1→2), and weak-spot tracking by topic",
+        "Per-question notes & bookmarks in local JSON backup + printable HTML completion certificate",
+        "10-language UI, automated CI question validation, and release notes from CHANGELOG"
+      ],
+      quickstart: [
+        "Install the .exe and verify the SHA-256 hash for extra assurance.",
+        "Start with Step 0 and progress through HTML → CSS → JS.",
+        "Use the Lab (DOM/JS challenges, CSS Inspector, and accessibility linter) and the Mock Exam to practice."
+      ],
+      changelog: {
+        "v1.6.0": [
+          "Interface available in all 10 suite languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) with a Spanish educational-content notice.",
+          "Interactive CSS Inspector (Flexbox, Grid, and Box Model) with live preview, Copy CSS, and Insert into editor.",
+          "3 new hands-on JavaScript sandbox challenges (5 → 8: .filter, input event, and localStorage) plus automatic CI release notes."
+        ],
+        "v1.5.0": [
+          "Timed mock exam (20 questions · 15 min) filterable by track with auto-submit, score breakdown, and mistake review.",
+          "5 hands-on challenges evaluated with DOMParser/sandboxed iframe, 4 exportable (.html) templates, and a live basic accessibility linter.",
+          "Personal notes and per-question bookmarks integrated into JSON backups (compatible with previous backups)."
+        ],
+        "v1.4.0": [
+          "Local JSON backup (export/import progress and draft), mistake review (0→1→2), weak spots by topic, and printable HTML certificate.",
+          "Automated CI question validation (scripts/validate-questions.mjs), balanced distractors, and GitHub Issues error reporting link.",
+          "Tauri CSP policy, backwards-compatible ID import, and SmartScreen notice in README."
+        ],
+        "v1.3.0": [
+          "Added “Step 0: The logic behind HTML” section before the module grid (DOM tree, semantic meaning, and HTML/CSS/JS separation).",
+          "Version and metadata update with Minisign signature and latest.json."
+        ],
+        "v1.2.1": [
+          "Renamed the “Cheat sheet” section to “Commands” across the entire interface and documentation.",
+          "First end-to-end verified update delivered via the built-in auto-updater."
+        ],
+        "v1.2.0": [
+          "Native Minisign-signed auto-updater, non-intrusive notice, and “Check for updates” button.",
+          "Dark theme and blue eye-comfort theme with accessible contrast and flicker-free startup.",
+          "Included serde_json and encrypted Minisign key in the automated build workflow."
+        ],
+        "v1.1.1": [
+          "Real Tab (2-space indent, multiline) and Shift+Tab support in practice and Lab editors without losing focus."
+        ],
+        "v1.1.0": [
+          "Converted into a native Windows desktop app with its own window, NSIS installer, and portable executable."
+        ],
+        "v1.0.0": [
+          "Initial release with 21 modules, 310 daily challenges, 30 avatars, top progress bar, and Web Audio chime."
+        ]
+      }
+    },
+    OtterOffice: {
+      shortDesc: "Office, Access, Power BI · 32 modules + 930 challenges",
+      tagline: "Study Microsoft Office, Access, Power BI and Fabric",
+      runtime: "Tauri v2 + Rust (system WebView2)",
+      verificationMethod: "Minisign signature (.sig) + SHA-256",
+      summary:
+        "Local study guide for Office, Access, and Power BI & Fabric with 32 modules, an offline Excel/SQL/DAX lab, and 930 daily challenges. Works offline; connects to GitHub Releases only to check for Minisign-signed updates.",
+      highlights: [
+        "Timed mock exam (30 questions · 25 min) with Guided Study mode",
+        "Offline lab for Excel (ES/EN), SQL (Access), DAX (Power BI), and custom CSV importer",
+        "Searchable quick-reference sheet with 42 shortcuts/formulas and Copy button",
+        "32 guided modules and 930 shuffled challenges with balanced distractors and CI checks",
+        "Per-question notes/bookmarks, JSON backup, and printable HTML completion certificate",
+        "10-language UI and official MOS, PL-900, PL-300, DP-600, and DP-700 links (Dec 2026)"
+      ],
+      quickstart: [
+        "Install the .exe and choose your starting track (Office, Access, or Power BI & Fabric).",
+        "Practice in the Lab (Excel formulas, SQL, DAX, and CSV importer) and browse the 42-shortcut cheat sheet.",
+        "Take a 30-question Mock Exam (with Guided Study mode) and save your JSON backup regularly."
+      ],
+      changelog: {
+        "v2.3.0": [
+          "Interface available in all 10 suite languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) with a Spanish educational-content notice.",
+          "DAX (Power BI) tab with 5 exercises (CALCULATE, SUMX, RELATED, FILTER, DIVIDE) and custom CSV importer in the Lab.",
+          "Guided Study mode in the timed Mock Exam and automatic release notes from CHANGELOG.md."
+        ],
+        "v2.2.0": [
+          "Timed certification mock exam per area (30 questions · 25 min) with topic breakdown and mistakes-only review.",
+          "Offline Lab with 6 Excel formula exercises (ES/EN), 5 SQL queries (Access), and a searchable 42 shortcuts/formulas reference with Copy button.",
+          "Personal notes and per-question bookmarks saved per area in JSON backups."
+        ],
+        "v2.1.0": [
+          "Local JSON backup (export/import), per-area mistake review (0→1→2), weak spots, and printable personal HTML certificate (no Microsoft logos).",
+          "Options shuffled with mulberry32 preserving original indices, 3,021 hand-rewritten distractors by topic, and strict CI validator.",
+          "GitHub Issues link for question bug reports, certification verification date (Dec 2026), transparent PNG logo, and Tauri CSP."
+        ],
+        "v2.0.0": [
+          "Evolved from OtterBI to OtterOffice with a new logo, native icons, and personalized welcome picker.",
+          "Complete Microsoft Office track (core logic, 8 modules, 20 commands, and 310 unique daily challenges).",
+          "Complete Microsoft Access track (relational logic, 8 modules, 20 SQL/function commands, and 310 unique daily challenges).",
+          "Official Microsoft Learn overviews and links for MO-110, MOS Associate, MOS Expert, and MO-500."
+        ],
+        "v1.0.0": [
+          "Initial release as OtterBI: Power BI logic, 16 PL-300 & Fabric (DP-600/DP-700) modules, 310 daily challenges, 40 DAX/M commands, and signed auto-updater."
+        ]
+      }
+    },
+    OtterSwiss: {
+      shortDesc: "Maintenance, S.M.A.R.T., 3D & GPU Player",
+      tagline: "Optimization, diagnostics, 3D and multimedia suite",
+      runtime: "Native Win32 Rust + Dioxus 0.7 (libmpv + RIFE + FFmpeg)",
+      verificationMethod: "SHA-256 (GitHub) / Official MSIX channel (Microsoft Store)",
+      summary:
+        "Native Win32 tool featuring transactional optimization with rollback, quick profiles with history, hardware and S.M.A.R.T./NVMe inspector, thermal monitor, safe cleaner, offline 3D viewer/editor, and satellite players.",
+      highlights: [
+        "Transactional optimization with atomic backup (backup.json) and rollback",
+        "Quick profiles in Tools (cleanup, power plan, report) with session history and undo",
+        "Global Ctrl+K search with Otter Suite Hub (OtterSolutions, OtterHTML, and OtterOffice)",
+        "Explorer context menu for both Program Files (HKLM) and per-user (HKCU) installs",
+        "S.M.A.R.T./NVMe inspector, offline 3D viewer (.stl/.obj/.glb/.gltf), and GPU/RIFE player",
+        "10 languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) and WinGet manifest ready"
+      ],
+      quickstart: [
+        "Install from GitHub or Microsoft Store (works in both Program Files and per-user installs).",
+        "Press Ctrl+K to jump straight to any tool, quick profile, or Otter suite app.",
+        "Before applying system tweaks, review the automatic backup (backup.json) and history in Tools."
+      ],
+      changelog: {
+        "v7.6.0": [
+          "Otter Suite Hub in Ctrl+K (OtterSolutions, OtterHTML, and OtterOffice) across all 10 languages using safe open_external_url.",
+          "External binary caching (libmpv, RIFE, and FFmpeg) in the release workflow using actions/cache@v4."
+        ],
+        "v7.5.0": [
+          "Quick profiles in Tools (quick cleanup, power plan, JSON report) with session history and one-click undo.",
+          "WinGet singleton manifest ready (packaging/winget/Kurobanyi.OtterSwiss.yaml) and docs/WINGET.md guide.",
+          "Faster CI downloads and extraction ($ProgressPreference='SilentlyContinue' and ZipFile::ExtractToDirectory)."
+        ],
+        "v7.4.1": [
+          "Explorer context menu now supports per-user installs (%LOCALAPPDATA%\\Programs) by registering under HKCU\\Software\\Classes without elevation, keeping SEC-13 intact for HKLM/Program Files."
+        ],
+        "v7.4.0": [
+          "Global Ctrl+K search (CommandPalette) to navigate across all 14 sections, case- and accent-insensitive.",
+          "Expanded to 10 languages by adding Lithuanian (LT) and Hindi (HI) across the entire interface.",
+          "Installer enforces legal files and the release workflow reuses ensure-libmpv.ps1."
+        ],
+        "v7.3.2": [
+          "Pinned versions with mandatory SHA-256 verification for libmpv, FFmpeg, and RIFE, trimming the RIFE bundle to shrink the installer from 473 MB to 135 MB.",
+          "Full license texts (LGPL/GPL/MIT), truthful PRIVACY.md linked from Settings, and “FSR-style / Anime4K-style” labels with AMD CAS (MIT) attribution.",
+          "Updated serde and serde_json in Cargo.lock to resolve RustSec advisories."
+        ],
+        "v7.3.1": [
+          "Automatic bundling of RIFE NCNN (rife-v4.6, rife-anime) and FFmpeg LGPL x64 inside the installer and Store package.",
+          "Updated Microsoft Store listings with descriptions, features, and release notes."
+        ],
+        "v7.3.0": [
+          "Standalone offline 3D viewer and editor (--viewer3d) with orbit camera, shading modes, rotation, scaling, and normal inversion."
+        ],
+        "v7.2.3": [
+          "Deep shader cache cleanup (DirectX, NVIDIA, AMD) and WinSxS component cleanup via DISM.",
+          "Power plan selector with backup to restore the previous plan."
+        ],
+        "v7.2.1": [
+          "Fixed duplicate-key panic in the Monitor network connections table (UI-27)."
+        ],
+        "v7.2.0": [
+          "Live SVG charts (last 60 s) for CPU and RAM with highlighting for the selected process.",
+          "Retro themes and classic reactive visualizers in OtterSwiss Audio."
+        ],
+        "v7.1.1": [
+          "Expanded to 8 languages (ES, EN, PT, FR, DE, IT, JA, ZH) and custom installers with official artwork."
+        ],
+        "v7.1.0": [
+          "Local RIFE NCNN neural frame interpolation (AI 2x) in OtterSwiss Player with upfront GPU/VRAM usage notice."
+        ],
+        "v7.0.0": [
+          "Dual separately built editions: GitHub (with auto-updater) and Microsoft Store (official MSIX channel)."
+        ]
+      }
+    }
+  }
+};

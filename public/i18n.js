@@ -138,7 +138,12 @@
       verify_backup_unknown: "No especificado",
       verify_backup_print: "Imprimir resumen",
       verify_backup_clear: "Limpiar",
-      verify_backup_days: "días"
+      verify_backup_days: "días",
+      btn_copy_cmd: "Copiar Get-FileHash",
+      btn_copy_cmd_aria: "Copiar comando PowerShell Get-FileHash",
+      verify_sha_release_notes: "Ver notas de versión en GitHub →",
+      release_live_item: "Nuevo lanzamiento {tag} publicado en GitHub Releases.",
+      dossier_specs_aria: "Especificaciones técnicas de {app}"
     },
     en: {
       page_title: "OtterSolutions | Native MIT software for Windows",
@@ -263,7 +268,12 @@
       verify_backup_unknown: "Not specified",
       verify_backup_print: "Print summary",
       verify_backup_clear: "Clear",
-      verify_backup_days: "days"
+      verify_backup_days: "days",
+      btn_copy_cmd: "Copy Get-FileHash",
+      btn_copy_cmd_aria: "Copy PowerShell Get-FileHash command",
+      verify_sha_release_notes: "View release notes on GitHub →",
+      release_live_item: "New release {tag} published on GitHub Releases.",
+      dossier_specs_aria: "Technical specifications for {app}"
     },
     pt: {
       page_title: "OtterSolutions | Software nativo MIT para Windows",
@@ -388,7 +398,12 @@
       verify_backup_unknown: "Não especificado",
       verify_backup_print: "Imprimir resumo",
       verify_backup_clear: "Limpar",
-      verify_backup_days: "dias"
+      verify_backup_days: "dias",
+      btn_copy_cmd: "Copiar Get-FileHash",
+      btn_copy_cmd_aria: "Copiar comando PowerShell Get-FileHash",
+      verify_sha_release_notes: "Ver notas da versão no GitHub →",
+      release_live_item: "Nova versão {tag} publicada no GitHub Releases.",
+      dossier_specs_aria: "Especificações técnicas de {app}"
     },
     fr: {
       page_title: "OtterSolutions | Logiciels natifs MIT pour Windows",
@@ -513,7 +528,12 @@
       verify_backup_unknown: "Non spécifié",
       verify_backup_print: "Imprimer le résumé",
       verify_backup_clear: "Effacer",
-      verify_backup_days: "jours"
+      verify_backup_days: "jours",
+      btn_copy_cmd: "Copier Get-FileHash",
+      btn_copy_cmd_aria: "Copier la commande PowerShell Get-FileHash",
+      verify_sha_release_notes: "Voir les notes de version sur GitHub →",
+      release_live_item: "Nouvelle version {tag} publiée sur GitHub Releases.",
+      dossier_specs_aria: "Spécifications techniques de {app}"
     },
     de: {
       page_title: "OtterSolutions | Native MIT-Software für Windows",
@@ -638,7 +658,12 @@
       verify_backup_unknown: "Nicht angegeben",
       verify_backup_print: "Zusammenfassung drucken",
       verify_backup_clear: "Leeren",
-      verify_backup_days: "Tage"
+      verify_backup_days: "Tage",
+      btn_copy_cmd: "Get-FileHash kopieren",
+      btn_copy_cmd_aria: "PowerShell-Befehl Get-FileHash kopieren",
+      verify_sha_release_notes: "Versionshinweise auf GitHub ansehen →",
+      release_live_item: "Neue Version {tag} auf GitHub Releases veröffentlicht.",
+      dossier_specs_aria: "Technische Daten für {app}"
     },
     it: {
       page_title: "OtterSolutions | Software nativo MIT per Windows",
@@ -763,7 +788,12 @@
       verify_backup_unknown: "Non specificato",
       verify_backup_print: "Stampa riepilogo",
       verify_backup_clear: "Pulisci",
-      verify_backup_days: "giorni"
+      verify_backup_days: "giorni",
+      btn_copy_cmd: "Copia Get-FileHash",
+      btn_copy_cmd_aria: "Copia comando PowerShell Get-FileHash",
+      verify_sha_release_notes: "Vedi note di rilascio su GitHub →",
+      release_live_item: "Nuova versione {tag} pubblicata su GitHub Releases.",
+      dossier_specs_aria: "Specifiche tecniche di {app}"
     },
     ja: {
       page_title: "OtterSolutions | Windows向けネイティブMITソフトウェア",
@@ -888,7 +918,12 @@
       verify_backup_unknown: "未指定",
       verify_backup_print: "概要を印刷",
       verify_backup_clear: "クリア",
-      verify_backup_days: "日"
+      verify_backup_days: "日",
+      btn_copy_cmd: "Get-FileHash をコピー",
+      btn_copy_cmd_aria: "PowerShell の Get-FileHash コマンドをコピー",
+      verify_sha_release_notes: "GitHub でリリースノートを見る →",
+      release_live_item: "新しいリリース {tag} が GitHub Releases に公開されました。",
+      dossier_specs_aria: "{app} の技術仕様"
     },
     zh: {
       page_title: "OtterSolutions | 适用于 Windows 的原生 MIT 软件",
@@ -1013,7 +1048,12 @@
       verify_backup_unknown: "未指定",
       verify_backup_print: "打印摘要",
       verify_backup_clear: "清除",
-      verify_backup_days: "天"
+      verify_backup_days: "天",
+      btn_copy_cmd: "复制 Get-FileHash",
+      btn_copy_cmd_aria: "复制 PowerShell Get-FileHash 命令",
+      verify_sha_release_notes: "在 GitHub 查看发行说明 →",
+      release_live_item: "新版本 {tag} 已发布到 GitHub Releases。",
+      dossier_specs_aria: "{app} 技术规格"
     },
     lt: {
       page_title: "OtterSolutions | Vietinė MIT programinė įranga Windows",
@@ -1138,7 +1178,12 @@
       verify_backup_unknown: "Nenurodyta",
       verify_backup_print: "Spausdinti suvestinę",
       verify_backup_clear: "Išvalyti",
-      verify_backup_days: "d."
+      verify_backup_days: "d.",
+      btn_copy_cmd: "Kopijuoti Get-FileHash",
+      btn_copy_cmd_aria: "Kopijuoti PowerShell komandą Get-FileHash",
+      verify_sha_release_notes: "Peržiūrėti leidimo pastabas GitHub →",
+      release_live_item: "Naujas leidimas {tag} paskelbtas GitHub Releases.",
+      dossier_specs_aria: "{app} techninės specifikacijos"
     },
     hi: {
       page_title: "OtterSolutions | Windows के लिए नेटिव MIT सॉफ़्टवेयर",
@@ -1263,7 +1308,12 @@
       verify_backup_unknown: "निर्दिष्ट नहीं",
       verify_backup_print: "सारांश प्रिंट करें",
       verify_backup_clear: "साफ़ करें",
-      verify_backup_days: "दिन"
+      verify_backup_days: "दिन",
+      btn_copy_cmd: "Get-FileHash कॉपी करें",
+      btn_copy_cmd_aria: "PowerShell Get-FileHash कमांड कॉपी करें",
+      verify_sha_release_notes: "GitHub पर रिलीज़ नोट्स देखें →",
+      release_live_item: "नया रिलीज़ {tag} GitHub Releases पर प्रकाशित हुआ।",
+      dossier_specs_aria: "{app} की तकनीकी विशेषताएँ"
     }
   };
 

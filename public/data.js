@@ -23,6 +23,7 @@ window.OTTER_APPS = [
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterHTML",
     releasesUrl: "https://github.com/Kurobanyi/OtterHTML/releases",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.6.0",
     latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.6.0/OtterHTML_1.6.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
@@ -36,6 +37,11 @@ window.OTTER_APPS = [
       "310 retos diarios, repaso de errores (0→1→2) y puntos débiles por tema",
       "Notas y marcadores por pregunta en respaldo local JSON + constancia HTML imprimible",
       "Interfaz en 10 idiomas, validación automática en CI y notas de release desde CHANGELOG"
+    ],
+    quickstart: [
+      "Instala el .exe y verifica el SHA-256 si quieres mayor certeza.",
+      "Empieza por el Paso 0 y avanza por HTML → CSS → JS.",
+      "Usa el Laboratorio (retos DOM/JS, Inspector CSS y linter de accesibilidad) y el Simulacro para practicar."
     ],
     changelog: [
       {
@@ -146,6 +152,7 @@ window.OTTER_APPS = [
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterOffice",
     releasesUrl: "https://github.com/Kurobanyi/OtterOffice/releases",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.3.0",
     latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.3.0/OtterOffice_2.3.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
@@ -159,6 +166,11 @@ window.OTTER_APPS = [
       "32 módulos guiados y 930 retos mezclados con distractores equilibrados y CI",
       "Notas/marcadores por pregunta, respaldo JSON y constancia HTML imprimible",
       "Interfaz en 10 idiomas y enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (dic. 2026)"
+    ],
+    quickstart: [
+      "Instala el .exe y elige tu área inicial (Office, Access o Power BI & Fabric).",
+      "Practica en el Laboratorio (fórmulas Excel, SQL, DAX e importador CSV) y consulta la hoja de 42 atajos.",
+      "Haz un Simulacro de 30 preguntas (con modo Estudio guiado) y guarda tu respaldo JSON periódicamente."
     ],
     changelog: [
       {
@@ -241,6 +253,7 @@ window.OTTER_APPS = [
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.6.0",
     latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.6.0/OtterSwiss-Setup-v7.6.0.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
@@ -254,6 +267,11 @@ window.OTTER_APPS = [
       "Menú contextual del Explorador en Program Files (HKLM) y por usuario (HKCU)",
       "Inspector S.M.A.R.T./NVMe, visor 3D offline (.stl/.obj/.glb/.gltf) y player GPU/RIFE",
       "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto WinGet listo"
+    ],
+    quickstart: [
+      "Instala desde GitHub o Microsoft Store (funciona tanto en Program Files como por usuario).",
+      "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter.",
+      "Antes de aplicar cambios del sistema, revisa el respaldo automático (backup.json) y el historial en Herramientas."
     ],
     changelog: [
       {

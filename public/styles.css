@@ -491,6 +491,11 @@ code {
   color: var(--accent-text);
 }
 
+.dossier-ver a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .dossier-date {
   font-family: var(--font-mono);
   font-size: 11.5px;
@@ -587,7 +592,15 @@ code {
   word-break: break-all;
 }
 
-.btn-copy-hash {
+.hash-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.btn-copy-hash,
+.btn-copy-cmd {
   height: 26px;
   padding: 0 10px;
   border-radius: var(--radius-xs);
@@ -601,17 +614,26 @@ code {
   flex-shrink: 0;
 }
 
-.btn-copy-hash:hover {
-  background: var(--surface-hover);
-  border-color: var(--border-strong);
+.btn-copy-cmd {
+  background: var(--surface-alt);
+  color: var(--text-muted);
 }
 
-.btn-copy-hash.is-copied {
+.btn-copy-hash:hover,
+.btn-copy-cmd:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.btn-copy-hash.is-copied,
+.btn-copy-cmd.is-copied {
   border-color: var(--success);
   color: var(--success);
 }
 
-.btn-copy-hash.is-error {
+.btn-copy-hash.is-error,
+.btn-copy-cmd.is-error {
   border-color: var(--warn);
   color: var(--warn);
 }
@@ -805,7 +827,8 @@ code {
 .kind-pill.is-mejora { color: var(--info); border-color: color-mix(in srgb, var(--info) 45%, var(--border)); }
 .kind-pill.is-correccion { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 45%, var(--border)); }
 .kind-pill.is-verificado,
-.kind-pill.is-docs { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, var(--border)); }
+.kind-pill.is-docs,
+.kind-pill.is-seguridad { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, var(--border)); }
 
 /* Nota del autor (reemplaza las 3 columnas SaaS de "Cómo construimos") */
 .manifesto-box {
@@ -1249,6 +1272,21 @@ code {
 .tool-result.is-mismatch .tool-status-msg,
 .tool-result.is-error .tool-status-msg {
   color: var(--danger);
+}
+
+.tool-release-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tool-release-link:hover {
+  color: var(--text);
 }
 
 .backup-stats-grid {
