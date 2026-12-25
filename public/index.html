@@ -13,7 +13,7 @@
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/png" href="/img/ottersolutions-64.png?v=12" />
     <link rel="apple-touch-icon" href="/img/ottersolutions.png?v=12" />
-    <link rel="stylesheet" href="/styles.css?v=13" />
+    <link rel="stylesheet" href="/styles.css?v=14" />
     <script src="/theme-init.js?v=12"></script>
   </head>
   <body>
@@ -29,6 +29,7 @@
           <a href="#apps" class="nav-link" data-i18n="nav_apps">Aplicaciones</a>
           <a href="#changelog" class="nav-link" data-i18n="nav_changelog">Changelog</a>
           <a href="#criterio" class="nav-link" data-i18n="nav_criterio">Criterio</a>
+          <a href="#verificar" class="nav-link" data-i18n="nav_verify">Verificar</a>
           <a href="#legal" class="nav-link" data-i18n="nav_legal">Privacidad y legal</a>
         </nav>
         <div class="header-actions">
@@ -643,7 +644,42 @@
         </div>
       </section>
 
-      <section class="section section-alt" id="legal">
+      <section class="section section-alt" id="verificar">
+        <div class="container">
+          <div class="section-head">
+            <h2 data-i18n="verify_title">Verificar instaladores y respaldos locales</h2>
+            <p data-i18n="verify_subtitle">Herramientas 100% locales en tu navegador. Ningún archivo se sube ni se comparte con servidores externos.</p>
+          </div>
+          <div class="tools-grid">
+            <article class="tool-card" id="sha-tool-card">
+              <h3 data-i18n="verify_sha_title">Verificador de integridad SHA-256</h3>
+              <p class="tool-card-desc" data-i18n="verify_sha_desc">Comprueba el instalador .exe o .zip descargado con Web Crypto API y compáralo contra los hashes oficiales publicados.</p>
+              <div class="dropzone" id="sha-dropzone">
+                <p class="dropzone-label" data-i18n="verify_sha_drop">Arrastra tu archivo aquí o elige uno desde tu equipo</p>
+                <input type="file" id="sha-file-input" class="sr-only" accept=".exe,.zip,.msi,.msix,.bin" />
+                <label for="sha-file-input" class="btn btn-md btn-outline" data-i18n="verify_sha_btn">Elegir archivo</label>
+              </div>
+              <p class="tool-hint" data-i18n="verify_sha_hint">Formatos habituales: .exe, .zip, .msix · Cálculo 100% en tu navegador</p>
+              <div class="tool-result" id="sha-result" aria-live="polite" aria-atomic="true" hidden></div>
+            </article>
+
+            <article class="tool-card" id="backup-tool-card">
+              <h3 data-i18n="verify_backup_title">Tus respaldos locales</h3>
+              <p class="tool-card-desc" data-i18n="verify_backup_desc">Carga un respaldo JSON exportado desde OtterHTML u OtterOffice para ver tu progreso y notas de forma segura.</p>
+              <div class="backup-upload-area">
+                <div class="tool-controls">
+                  <input type="file" id="backup-file-input" class="sr-only" accept=".json,application/json" />
+                  <label for="backup-file-input" class="btn btn-md btn-outline" data-i18n="verify_backup_btn">Cargar respaldo JSON</label>
+                </div>
+                <p class="tool-hint" data-i18n="verify_backup_hint">Solo archivos .json · Tamaño máximo: 10 MB · Sin subida de datos</p>
+              </div>
+              <div class="tool-result" id="backup-result" aria-live="polite" aria-atomic="true" hidden></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="legal">
         <div class="container">
           <div class="section-head">
             <h2 data-i18n="legal_title">Privacidad, licencias y soporte</h2>
@@ -724,7 +760,8 @@
     </div>
 
     <script src="/data.js?v=12"></script>
-    <script src="/i18n.js?v=1"></script>
+    <script src="/i18n.js?v=2"></script>
     <script src="/app.js?v=13"></script>
+    <script src="/tools.js?v=1"></script>
   </body>
 </html>
