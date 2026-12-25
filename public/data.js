@@ -7,30 +7,40 @@ window.OTTER_APPS = [
     logo: "/img/otterhtml.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v1.4.0",
+    latestVersion: "v1.5.0",
     latestDate: "2026-12-25",
-    assetName: "OtterHTML_1.4.0_x64-setup.exe",
-    assetSize: "2,78 MB (2.913.053 bytes)",
-    shortSize: "2,78 MB",
-    assetSha256: "ac2b03a635757b1ba6c10267f4386e1bf2231978afaf864b21e785d01b208973",
+    assetName: "OtterHTML_1.5.0_x64-setup.exe",
+    assetSize: "2,79 MB (2.922.875 bytes)",
+    shortSize: "2,79 MB",
+    assetSha256: "2f810d04cf1402a8f607b42c1d51c09b140334972cf3069c234b93c38b92c196",
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterHTML",
     releasesUrl: "https://github.com/Kurobanyi/OtterHTML/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.4.0/OtterHTML_1.4.0_x64-setup.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.5.0/OtterHTML_1.5.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
     summary:
       "Aplicación de escritorio local para principiantes. El aprendizaje funciona sin conexión; se conecta únicamente a GitHub Releases para buscar actualizaciones firmadas con Minisign.",
     highlights: [
-      "Paso 0 con la lógica detrás de HTML antes de memorizar etiquetas",
-      "21 módulos guiados: HTML5 (9), CSS3 (6) y JavaScript (6)",
-      "Laboratorio en vivo con vista Escritorio/Móvil y consola JS",
+      "Paso 0 con la lógica detrás de HTML y 21 módulos guiados (HTML5, CSS3 y JS)",
+      "Simulacro de examen cronometrado (20 preguntas · 15 min) con desglose por tema",
+      "5 retos prácticos DOM, 4 plantillas exportables y linter de accesibilidad en vivo",
       "310 retos diarios, repaso de errores (0→1→2) y puntos débiles por tema",
-      "Respaldo local JSON (exportar/importar), constancia HTML imprimible y validación CI",
-      "Botón para reportar errores en preguntas vía GitHub Issues"
+      "Notas y marcadores por pregunta en respaldo local JSON + constancia HTML imprimible",
+      "Validación automática de preguntas en CI y reporte vía GitHub Issues"
     ],
     changelog: [
+      {
+        version: "v1.5.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.5.0",
+        items: [
+          { type: "Nuevo", text: "Simulacro de examen cronometrado (20 preguntas · 15 min) filtrable por ruta con cierre automático, desglose y repaso de errores." },
+          { type: "Nuevo", text: "5 retos prácticos evaluados con DOMParser/iframe sandbox, 4 plantillas exportables (.html) y linter básico de accesibilidad en vivo." },
+          { type: "Nuevo", text: "Notas personales y marcadores por pregunta integrados en el respaldo JSON (compatible con respaldos anteriores)." }
+        ]
+      },
       {
         version: "v1.4.0",
         date: "2026-12-25",
@@ -103,30 +113,40 @@ window.OTTER_APPS = [
     logo: "/img/otteroffice.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v2.1.0",
+    latestVersion: "v2.2.0",
     latestDate: "2026-12-25",
-    assetName: "OtterOffice_2.1.0_x64-setup.exe",
-    assetSize: "2,76 MB (2.896.440 bytes)",
-    shortSize: "2,76 MB",
-    assetSha256: "bdc5e2f729f7c4002bd46cdd96ecf1c8cefbfecc1fd30e815de6391cbe4e32c3",
+    assetName: "OtterOffice_2.2.0_x64-setup.exe",
+    assetSize: "2,77 MB (2.909.746 bytes)",
+    shortSize: "2,77 MB",
+    assetSha256: "f46051d8b0810263bc047bb6240d2dd48787814a611794b8510e7ea257e2cf7d",
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterOffice",
     releasesUrl: "https://github.com/Kurobanyi/OtterOffice/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.1.0/OtterOffice_2.1.0_x64-setup.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.2.0/OtterOffice_2.2.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
     summary:
-      "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
+      "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos, laboratorio offline de Excel/SQL y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
     highlights: [
-      "Selector inicial personalizado: «¿Qué quieres aprender hoy, {nombre}?»",
-      "32 módulos guiados: Office (8), Access (8) y Power BI/Fabric (16)",
-      "930 retos diarios con opciones mezcladas, distractores equilibrados y validación CI",
-      "Repaso de errores por área (0→1→2), puntos débiles y reporte vía GitHub Issues",
-      "Respaldo local JSON (exportar/importar) y constancia HTML personal imprimible",
+      "Simulacro de certificación cronometrado (30 preguntas · 25 min) por área",
+      "Laboratorio offline de fórmulas Excel (ES/EN) y consultas SQL (Access)",
+      "Hoja de referencia rápida buscable con 42 atajos/fórmulas y botón Copiar",
+      "32 módulos guiados y 930 retos mezclados con distractores equilibrados y CI",
+      "Notas/marcadores por pregunta, respaldo JSON y constancia HTML imprimible",
       "Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (verificado dic. 2026)"
     ],
     changelog: [
+      {
+        version: "v2.2.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.2.0",
+        items: [
+          { type: "Nuevo", text: "Simulacro de certificación cronometrado por área (30 preguntas · 25 min) con desglose por tema y repaso solo de errores." },
+          { type: "Nuevo", text: "Laboratorio offline con 6 ejercicios de fórmulas Excel (ES/EN), 5 consultas SQL (Access) y hoja buscable de 42 atajos/fórmulas con botón Copiar." },
+          { type: "Nuevo", text: "Notas personales y marcadores por pregunta guardados por área en respaldo JSON." }
+        ]
+      },
       {
         version: "v2.1.0",
         date: "2026-12-25",
@@ -166,30 +186,48 @@ window.OTTER_APPS = [
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + RIFE + FFmpeg)",
-    latestVersion: "v7.4.0",
+    latestVersion: "v7.5.0",
     latestDate: "2026-12-25",
-    assetName: "OtterSwiss-Setup-v7.4.0.exe",
-    assetSize: "135,53 MB (142.116.963 bytes)",
-    shortSize: "135,53 MB",
-    assetSha256: "104aca76ebe8c3f96b73b45bbc6114b2bb9575b7dd27bf0ab7ed594895941044",
+    assetName: "OtterSwiss-Setup-v7.5.0.exe",
+    assetSize: "135,55 MB (142.137.749 bytes)",
+    shortSize: "135,55 MB",
+    assetSha256: "d2d52b9d30a3bdbec9e21481ac736508ec7fead9e79f1feb3011e19f8e8a66a9",
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.4.0/OtterSwiss-Setup-v7.4.0.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.5.0/OtterSwiss-Setup-v7.5.0.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
     summary:
-      "Herramienta nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
+      "Herramienta nativa en Win32 con optimización transaccional y rollback, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
     highlights: [
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
+      "Perfiles rápidos en Herramientas (limpieza, energía, reporte) e historial/deshacer",
       "Buscador global Ctrl+K entre todas las secciones y herramientas",
-      "Inspector de hardware (CPU, RAM SMBIOS, GPU DXGI) y salud S.M.A.R.T./NVMe",
-      "Monitor térmico en tiempo real y limpiador anti-TOCTOU de sistema y shaders",
-      "Visor y editor 3D offline (.stl, .obj, .glb, .gltf) con WebGL2 y player GPU/RIFE",
-      "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) en GitHub y Microsoft Store"
+      "Menú contextual del Explorador en Program Files (HKLM) y por usuario (HKCU)",
+      "Inspector S.M.A.R.T./NVMe, visor 3D offline (.stl/.obj/.glb/.gltf) y player GPU/RIFE",
+      "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto WinGet listo"
     ],
     changelog: [
+      {
+        version: "v7.5.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.5.0",
+        items: [
+          { type: "Nuevo", text: "Perfiles rápidos en Herramientas (limpieza rápida, plan de energía, reporte JSON) con historial de sesión y deshacer en un clic." },
+          { type: "Nuevo", text: "Manifiesto singleton WinGet (packaging/winget/Kurobanyi.OtterSwiss.yaml) y guía docs/WINGET.md." },
+          { type: "Mejora", text: "Descargas y extracción aceleradas en CI ($ProgressPreference='SilentlyContinue' y ZipFile::ExtractToDirectory)." }
+        ]
+      },
+      {
+        version: "v7.4.1",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.1",
+        items: [
+          { type: "Corrección", text: "Menú contextual del Explorador ahora soporta instalaciones por usuario (%LOCALAPPDATA%\\Programs) registrando en HKCU\\Software\\Classes sin elevación, manteniendo SEC-13 intacto para HKLM/Program Files." }
+        ]
+      },
       {
         version: "v7.4.0",
         date: "2026-12-25",

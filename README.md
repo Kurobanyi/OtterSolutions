@@ -16,15 +16,15 @@
 
 | Icono | Aplicación | Versión | Enfoque principal | Verificación y canales |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="public/img/otterhtml.png" alt="OtterHTML" width="52" /> | **[OtterHTML](https://github.com/Kurobanyi/OtterHTML)** | `v1.4.0` | Aprende HTML5, CSS3 y JavaScript con laboratorio en vivo, 310 retos diarios, repaso de errores, respaldo JSON, constancia HTML y validación CI. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterHTML/releases) |
-| <img src="public/img/otteroffice.png" alt="OtterOffice" width="52" /> | **[OtterOffice](https://github.com/Kurobanyi/OtterOffice)** | `v2.1.0` | Estudia Microsoft Office, Access y Power BI & Fabric con 32 módulos, 930 retos mezclados y equilibrados, repaso, constancia, respaldo JSON y validación CI. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterOffice/releases) |
-| <img src="public/img/otterswiss.png" alt="OtterSwiss" width="52" /> | **[OtterSwiss](https://github.com/Kurobanyi/OtterSwiss)** | `v7.4.0` | Optimización transaccional con rollback (`backup.json`), buscador `Ctrl+K`, 10 idiomas (incl. LT y HI), S.M.A.R.T./NVMe, visor 3D offline y reproductores GPU/RIFE. | **SHA-256** en [GitHub Releases](https://github.com/Kurobanyi/OtterSwiss/releases) · **MSIX** en [Microsoft Store](https://apps.microsoft.com/detail/9pnftq64v3kx) |
+| <img src="public/img/otterhtml.png" alt="OtterHTML" width="52" /> | **[OtterHTML](https://github.com/Kurobanyi/OtterHTML)** | `v1.5.0` | Aprende HTML5, CSS3 y JavaScript con simulacro cronometrado, 5 retos DOM, 4 plantillas, linter a11y, notas/marcadores y respaldo JSON. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterHTML/releases) |
+| <img src="public/img/otteroffice.png" alt="OtterOffice" width="52" /> | **[OtterOffice](https://github.com/Kurobanyi/OtterOffice)** | `v2.2.0` | Estudia Microsoft Office, Access y Power BI & Fabric con simulacro por área, laboratorio offline Excel/SQL, hoja rápida de 42 atajos y notas. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterOffice/releases) |
+| <img src="public/img/otterswiss.png" alt="OtterSwiss" width="52" /> | **[OtterSwiss](https://github.com/Kurobanyi/OtterSwiss)** | `v7.5.0` | Optimización transaccional con rollback, perfiles rápidos, menú contextual HKLM/HKCU, `Ctrl+K`, 10 idiomas, visor 3D, player GPU/RIFE y manifiesto WinGet. | **SHA-256** en [GitHub Releases](https://github.com/Kurobanyi/OtterSwiss/releases) · **MSIX** en [Microsoft Store](https://apps.microsoft.com/detail/9pnftq64v3kx) |
 
 ---
 
 ## Características del Portal
 
-- **HTML estático completo (funciona incluso sin JavaScript):** fichas de cada aplicación, tamaño exacto en bytes, hash **SHA-256 real** y las **20 entradas de changelog** pre-renderizadas en `public/index.html`.
+- **HTML estático completo (funciona incluso sin JavaScript):** fichas de cada aplicación, tamaño exacto en bytes, hash **SHA-256 real** y las **24 entradas de changelog** pre-renderizadas en `public/index.html`.
 - **Hidratación progresiva y copia en 1 clic:** filtro por aplicación, buscador instantáneo de versiones/cambios, modal de historial por app, botón **Copiar SHA-256** y sincronización automática con GitHub Releases (`/api/releases`).
 - **3 temas con contraste accesible:** **Carmesí** (por defecto), **Claro** y **Oscuro**, con restauración sin parpadeo (`public/theme-init.js`) y logos PNG transparentes integrados sin marcos rígidos.
 - **Seguridad endurecida ([`SECURITY.md`](SECURITY.md)):**
