@@ -7,16 +7,16 @@ window.OTTER_APPS = [
     logo: "/img/otterhtml.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v1.3.0",
-    latestDate: "2026-12-23",
-    assetName: "OtterHTML_1.3.0_x64-setup.exe",
-    assetSize: "2,78 MB (2.911.792 bytes)",
+    latestVersion: "v1.4.0",
+    latestDate: "2026-12-25",
+    assetName: "OtterHTML_1.4.0_x64-setup.exe",
+    assetSize: "2,78 MB (2.913.053 bytes)",
     shortSize: "2,78 MB",
-    assetSha256: "efad33a11bfe868c6e85a2ed3d2e4997df943b1f79c0c0177a726d793c879661",
+    assetSha256: "ac2b03a635757b1ba6c10267f4386e1bf2231978afaf864b21e785d01b208973",
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterHTML",
     releasesUrl: "https://github.com/Kurobanyi/OtterHTML/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.3.0/OtterHTML_1.3.0_x64-setup.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.4.0/OtterHTML_1.4.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
@@ -31,6 +31,16 @@ window.OTTER_APPS = [
       "Botón para reportar errores en preguntas vía GitHub Issues"
     ],
     changelog: [
+      {
+        version: "v1.4.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.4.0",
+        items: [
+          { type: "Nuevo", text: "Respaldo local JSON (exportar/importar progreso y borrador), repaso de errores (0→1→2), puntos débiles por tema y constancia HTML imprimible." },
+          { type: "Nuevo", text: "Validación automática de preguntas en CI (scripts/validate-questions.mjs), distractores equilibrados y enlace para reportar errores vía GitHub Issues." },
+          { type: "Seguridad", text: "Política CSP en Tauri, importación tolerante a IDs antiguos y aviso de SmartScreen en README." }
+        ]
+      },
       {
         version: "v1.3.0",
         date: "2026-12-23",
@@ -93,16 +103,16 @@ window.OTTER_APPS = [
     logo: "/img/otteroffice.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v2.0.0",
-    latestDate: "2026-12-23",
-    assetName: "OtterOffice_2.0.0_x64-setup.exe",
-    assetSize: "2,77 MB (2.907.758 bytes)",
-    shortSize: "2,77 MB",
-    assetSha256: "0141402217194dfc1cef8c48978bcbd9f3efe8310f736d17c43cf1a12fc632cc",
+    latestVersion: "v2.1.0",
+    latestDate: "2026-12-25",
+    assetName: "OtterOffice_2.1.0_x64-setup.exe",
+    assetSize: "2,76 MB (2.896.440 bytes)",
+    shortSize: "2,76 MB",
+    assetSha256: "bdc5e2f729f7c4002bd46cdd96ecf1c8cefbfecc1fd30e815de6391cbe4e32c3",
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterOffice",
     releasesUrl: "https://github.com/Kurobanyi/OtterOffice/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.0.0/OtterOffice_2.0.0_x64-setup.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.1.0/OtterOffice_2.1.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
@@ -117,6 +127,16 @@ window.OTTER_APPS = [
       "Enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (verificado dic. 2026)"
     ],
     changelog: [
+      {
+        version: "v2.1.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.1.0",
+        items: [
+          { type: "Nuevo", text: "Respaldo local JSON (exportar/importar), repaso de errores por área (0→1→2), puntos débiles y constancia HTML personal imprimible (sin logos de Microsoft)." },
+          { type: "Mejora", text: "Opciones mezcladas con mulberry32 conservando índice original, 3.021 distractores reescritos a mano por tema y validador CI estricto (largo, corto y finales repetidos)." },
+          { type: "Nuevo", text: "Enlace para reportar errores en preguntas vía GitHub Issues, fecha de verificación de certificaciones (dic. 2026), logo PNG transparente y CSP en Tauri." }
+        ]
+      },
       {
         version: "v2.0.0",
         date: "2026-12-23",
@@ -146,16 +166,16 @@ window.OTTER_APPS = [
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + RIFE + FFmpeg)",
-    latestVersion: "v7.3.2",
-    latestDate: "2026-12-23",
-    assetName: "OtterSwiss-Setup-v7.3.2.exe",
-    assetSize: "135,57 MB (142.151.662 bytes)",
-    shortSize: "135,57 MB",
-    assetSha256: "210c7bf09b3753d375b178021ba749f847752fd48fec1ece3af7efef41b9989c",
+    latestVersion: "v7.4.0",
+    latestDate: "2026-12-25",
+    assetName: "OtterSwiss-Setup-v7.4.0.exe",
+    assetSize: "135,53 MB (142.116.963 bytes)",
+    shortSize: "135,53 MB",
+    assetSha256: "104aca76ebe8c3f96b73b45bbc6114b2bb9575b7dd27bf0ab7ed594895941044",
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.3.2/OtterSwiss-Setup-v7.3.2.exe",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.4.0/OtterSwiss-Setup-v7.4.0.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
@@ -170,6 +190,16 @@ window.OTTER_APPS = [
       "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) en GitHub y Microsoft Store"
     ],
     changelog: [
+      {
+        version: "v7.4.0",
+        date: "2026-12-25",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.0",
+        items: [
+          { type: "Nuevo", text: "Buscador global con Ctrl+K (CommandPalette) para navegar entre las 14 secciones, ignorando mayúsculas y tildes." },
+          { type: "Nuevo", text: "Soporte ampliado a 10 idiomas añadiendo Lituano (LT) e Hindi (HI) en toda la interfaz." },
+          { type: "Mejora", text: "Instalador exige archivos legales y el workflow de release reutiliza ensure-libmpv.ps1." }
+        ]
+      },
       {
         version: "v7.3.2",
         date: "2026-12-23",
