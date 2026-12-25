@@ -13,6 +13,13 @@ window.OTTER_APPS = [
     assetSize: "2,79 MB (2.922.875 bytes)",
     shortSize: "2,79 MB",
     assetSha256: "2f810d04cf1402a8f607b42c1d51c09b140334972cf3069c234b93c38b92c196",
+    extraHashes: [
+      {
+        version: "v1.5.0",
+        assetName: "OtterHTML.exe",
+        sha256: "2000889a4359dbf5e0a9644c30b514918c19ffeb1065466e3e7b9daa64f949ec"
+      }
+    ],
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterHTML",
     releasesUrl: "https://github.com/Kurobanyi/OtterHTML/releases",
@@ -119,6 +126,13 @@ window.OTTER_APPS = [
     assetSize: "2,77 MB (2.909.746 bytes)",
     shortSize: "2,77 MB",
     assetSha256: "f46051d8b0810263bc047bb6240d2dd48787814a611794b8510e7ea257e2cf7d",
+    extraHashes: [
+      {
+        version: "v2.2.0",
+        assetName: "OtterOffice.exe",
+        sha256: "55e89178157f2183cafa19bb4fdb65f5d64089fa0b96b483d2fa0301a7acc7e8"
+      }
+    ],
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterOffice",
     releasesUrl: "https://github.com/Kurobanyi/OtterOffice/releases",
@@ -192,6 +206,18 @@ window.OTTER_APPS = [
     assetSize: "135,55 MB (142.137.749 bytes)",
     shortSize: "135,55 MB",
     assetSha256: "d2d52b9d30a3bdbec9e21481ac736508ec7fead9e79f1feb3011e19f8e8a66a9",
+    extraHashes: [
+      {
+        version: "v7.5.0",
+        assetName: "OtterSwiss-Store-Setup-v7.5.0.exe",
+        sha256: "f76ccaad5f1bfdc7489eb8f3d3523e42d68dbbd16bd989f34489df7a88f20f20"
+      },
+      {
+        version: "v7.5.0",
+        assetName: "OtterSwiss-Store-v7.5.0-x64.zip",
+        sha256: "aca707199e80e4224c82c68667ade60c8e2e1b360817ecda9ff54321e21c0cf8"
+      }
+    ],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
