@@ -89,7 +89,7 @@ window.OTTER_APPS = [
     id: "OtterOffice",
     name: "OtterOffice",
     shortDesc: "Office, Access, Power BI · 32 módulos + 930 retos",
-    tagline: "Domina Microsoft Office, Access, Power BI y Fabric",
+    tagline: "Estudia Microsoft Office, Access, Power BI y Fabric",
     logo: "/img/otteroffice.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
@@ -107,7 +107,7 @@ window.OTTER_APPS = [
     storeUrl: null,
     license: "MIT",
     summary:
-      "Suite de aprendizaje integral para Office, Access y Power BI & Fabric. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
+      "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
     highlights: [
       "Selector inicial personalizado: «¿Qué quieres aprender hoy, {nombre}?»",
       "Paso 0 con lógica propia en Office, Access y Power BI",
@@ -160,7 +160,7 @@ window.OTTER_APPS = [
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
     summary:
-      "Suite multifuncional nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
+      "Herramienta nativa en Win32 con optimización transaccional y rollback, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
     highlights: [
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
       "Inspector de hardware (CPU, RAM SMBIOS, GPU DXGI) y salud S.M.A.R.T./NVMe",

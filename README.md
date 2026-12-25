@@ -1,7 +1,7 @@
 <div align="center">
   <img src="public/img/ottersolutions.png" alt="OtterSolutions" width="144" height="144" />
   <h1>OtterSolutions</h1>
-  <p><strong>Portal web oficial de la suite OtterSolutions — Aplicaciones de escritorio locales, educativas y de mantenimiento para Windows 10 / 11 (x64)</strong></p>
+  <p><strong>Portal web oficial de OtterSolutions: aplicaciones de escritorio locales, educativas y de mantenimiento para Windows 10 / 11 (x64)</strong></p>
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-success" alt="Licencia MIT" /></a>
     <img src="https://img.shields.io/badge/Cloudflare-Workers%20%2F%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers / Pages" />
@@ -17,7 +17,7 @@
 | Icono | Aplicación | Versión | Enfoque principal | Verificación y canales |
 | :---: | :--- | :---: | :--- | :--- |
 | <img src="public/img/otterhtml.png" alt="OtterHTML" width="52" /> | **[OtterHTML](https://github.com/Kurobanyi/OtterHTML)** | `v1.3.0` | Aprende HTML5, CSS3 y JavaScript desde la lógica del DOM con laboratorio en vivo, validador local y 310 retos diarios. | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterHTML/releases) |
-| <img src="public/img/otteroffice.png" alt="OtterOffice" width="52" /> | **[OtterOffice](https://github.com/Kurobanyi/OtterOffice)** | `v2.0.0` | Domina Microsoft Office, Access (SQL/relacional) y Power BI & Fabric con lógica base, 32 módulos, 80 comandos y 930 retos diarios (`3 × 310`). | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterOffice/releases) |
+| <img src="public/img/otteroffice.png" alt="OtterOffice" width="52" /> | **[OtterOffice](https://github.com/Kurobanyi/OtterOffice)** | `v2.0.0` | Estudia Microsoft Office, Access (SQL/relacional) y Power BI & Fabric con lógica base, 32 módulos, 80 comandos y 930 retos diarios (`3 × 310`). | Firma **Minisign (`.sig`)** + SHA-256 · [GitHub Releases](https://github.com/Kurobanyi/OtterOffice/releases) |
 | <img src="public/img/otterswiss.png" alt="OtterSwiss" width="52" /> | **[OtterSwiss](https://github.com/Kurobanyi/OtterSwiss)** | `v7.3.2` | Optimización transaccional con rollback (`backup.json`), diagnóstico S.M.A.R.T./NVMe, visor/editor 3D offline y reproductores GPU/RIFE. | **SHA-256** en [GitHub Releases](https://github.com/Kurobanyi/OtterSwiss/releases) · **MSIX** en [Microsoft Store](https://apps.microsoft.com/detail/9pnftq64v3kx) |
 
 ---
