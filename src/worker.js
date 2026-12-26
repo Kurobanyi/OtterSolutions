@@ -175,6 +175,11 @@ export default {
     }
 
     const url = new URL(request.url);
+    if (url.hostname === "www.ottersolutions.org") {
+      url.hostname = "ottersolutions.org";
+      url.protocol = "https:";
+      return withSecurityHeaders(Response.redirect(url.toString(), 301));
+    }
     if (
       url.pathname.split("/").some((seg) => seg.startsWith(".") && seg.length > 0)
     ) {
