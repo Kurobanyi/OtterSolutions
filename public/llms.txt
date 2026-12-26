@@ -1,0 +1,53 @@
+# OtterSolutions
+
+> Official portal for OtterSolutions: three free, open-source (MIT) Windows 10/11 (x64) desktop applications built with Rust, Tauri v2, and Dioxus — local-first, zero telemetry, verified with Minisign signatures and SHA-256 hashes.
+
+- **Official Website:** https://ottersolutions.org/
+- **Author / Maintainer:** Kurobanyi (https://github.com/Kurobanyi)
+- **License:** MIT (core source code of all three apps and this portal)
+- **Platform:** Windows 10 / 11 (x64)
+- **Last updated:** 2026-12-26
+
+## Applications
+
+### OtterHTML (`v1.7.0`)
+- **Purpose:** Offline desktop app to learn HTML5, CSS3, and JavaScript from scratch.
+- **Stack:** Tauri v2 + Rust (system WebView2).
+- **Features:** Step 0 logic guide, 21 guided modules (English intro available), 310 daily challenges, spaced repetition review, weak-spot analytics, timed mock exam (20 questions / 15 min) with history chart, keyboard shortcuts (`1-4`, `Enter`, `S`), interactive CSS Inspector (Flexbox/Grid/Box Model), 8 sandbox challenges, 3 combined guided projects, live accessibility linter, 4 exportable `.html` templates, per-question notes/bookmarks, JSON backup, printable HTML certificate, 10-language UI.
+- **Installer:** `OtterHTML_1.7.0_x64-setup.exe` · 2,966,021 bytes (2.83 MB)
+- **SHA-256 (Installer):** `637ff7d0e2ba4c991738dc405a8e75ae3931d86900f0dce4af8fe6c70d32aab1`
+- **Portable:** `OtterHTML.exe` · 9,470,464 bytes · SHA-256 `9ab5deccb56ce65271af5a85f7cbef07f1cd4f523b1b2c6433eac4cb92273c45`
+- **Integrity:** Minisign signature (`.sig`) + SHA-256
+- **Repository:** https://github.com/Kurobanyi/OtterHTML
+- **Release:** https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.7.0
+
+### OtterOffice (`v2.4.0`)
+- **Purpose:** Offline desktop study guide for Microsoft Office, Access, Power BI, and Microsoft Fabric (independent project, not affiliated with or endorsed by Microsoft).
+- **Stack:** Tauri v2 + Rust (system WebView2).
+- **Features:** 32 guided modules (English translations for areas and modules), 930 daily challenges with balanced distractors and CI validation, spaced repetition by area, weak spots, timed mock exams (30 questions / 25 min) with Guided Study mode and history chart, keyboard shortcuts, offline 5×5 spreadsheet with safe no-eval formula engine, Excel/SQL/DAX lab, CSV importer with executable SQL queries, 42-entry searchable shortcut/formula sheet, JSON backup, printable personal study certificate, 10-language UI.
+- **Installer:** `OtterOffice_2.4.0_x64-setup.exe` · 2,957,460 bytes (2.82 MB)
+- **SHA-256 (Installer):** `388da060f69699a8a3a9986a3774d70e44b8c487893e09475752ad3d6fd1f063`
+- **Portable:** `OtterOffice.exe` · 9,460,224 bytes · SHA-256 `8cabbbb11adeb298e32d70ee0f2aedd4f9739368181fd5495a22f124cca74dae`
+- **Integrity:** Minisign signature (`.sig`) + SHA-256
+- **Repository:** https://github.com/Kurobanyi/OtterOffice
+- **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0
+
+### OtterSwiss (`v7.7.0`)
+- **Purpose:** Native Windows optimization, cleaning, diagnostics, 3D viewer/editor, and GPU/RIFE media player suite.
+- **Stack:** Native Win32 Rust + Dioxus 0.7 (`libmpv`, `FFmpeg`, `rife-ncnn-vulkan`).
+- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), 10-language UI, JSON settings backup/import, WinGet manifest ready.
+- **GitHub Installer:** `OtterSwiss-Setup-v7.7.0.exe` · 142,137,902 bytes (135.55 MB) · SHA-256 `a18c1ecbe6e4dab35425f0878948a2e2c810b90b067e64a4086cbd813988bf9c`
+- **Store Setup:** `OtterSwiss-Store-Setup-v7.7.0.exe` · 142,128,638 bytes (135.54 MB) · SHA-256 `e106061edd870700b3cfb6514597c3379ea3e6700e0538530a3025aa2e689970`
+- **Store ZIP:** `OtterSwiss-Store-v7.7.0-x64.zip` · 178,650,336 bytes (170.37 MB) · SHA-256 `a0497cfd52edda59e30d4e70d2c074c88420f50ede69a0399159f6098b0e0673`
+- **Microsoft Store:** https://apps.microsoft.com/detail/9pnftq64v3kx
+- **Repository:** https://github.com/Kurobanyi/OtterSwiss
+- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.7.0
+
+## Key Facts & Verification
+- **Browser SHA-256 verifier:** https://ottersolutions.org/#verificar (uses Web Crypto API `crypto.subtle.digest('SHA-256')` locally; files are never uploaded).
+- **Local JSON backup viewer:** https://ottersolutions.org/#verificar (inspects OtterHTML/OtterOffice progress JSON locally with print support).
+- **Privacy Policy (OtterSwiss):** https://github.com/Kurobanyi/OtterSwiss/blob/main/PRIVACY.md
+- **Third-Party Notices (OtterSwiss):** https://github.com/Kurobanyi/OtterSwiss/blob/main/THIRD_PARTY_NOTICES.md
+- **Portal Source & Security Policy:** https://github.com/Kurobanyi/OtterSolutions
+- **Support / Bug Reports:** GitHub Issues on each repository.
+- **Trademark Notice:** OtterSolutions, OtterHTML, OtterOffice, and OtterSwiss are independent open-source projects not affiliated with, sponsored by, or endorsed by Microsoft Corporation.
