@@ -6,7 +6,7 @@
     <atom:link href="https://ottersolutions.org/releases.xml" rel="self" type="application/rss+xml" />
     <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 x64.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:20:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
       <title>OtterSwiss v7.8.1</title>
       <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1</link>

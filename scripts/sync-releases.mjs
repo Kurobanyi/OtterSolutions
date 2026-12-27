@@ -104,6 +104,18 @@ async function fetchLatestFromGitHub(apps) {
   }
 }
 
+function getLatestReleaseDate(apps) {
+  const dates = [];
+  for (const app of apps) {
+    if (app.latestDate) dates.push(app.latestDate);
+    for (const rel of app.changelog || []) {
+      if (rel.date) dates.push(rel.date);
+    }
+  }
+  dates.sort();
+  return dates[dates.length - 1] || "2026-01-01";
+}
+
 function buildRss(apps) {
   const entries = [];
   for (const app of apps) {
@@ -119,7 +131,8 @@ function buildRss(apps) {
     }
   }
   entries.sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.version.localeCompare(a.version));
-  const lastBuild = new Date().toUTCString();
+  const latestDate = getLatestReleaseDate(apps);
+  const lastBuild = new Date(`${latestDate}T12:00:00Z`).toUTCString();
   const itemsXml = entries
     .map((e) => {
       const pubDate = new Date(`${e.date}T12:00:00Z`).toUTCString();
@@ -220,7 +233,7 @@ function buildAppPage(app) {
     <meta property="og:url" content="${canonical}" />
     <meta property="og:image" content="${SITE_ORIGIN}${escapeHtml(app.logo)}" />
     <link rel="icon" type="image/png" href="/img/ottersolutions-64.png?v=12" />
-    <link rel="stylesheet" href="/styles.css?v=16" />
+    <link rel="stylesheet" href="/styles.css?v=17" />
     <script src="/theme-init.js?v=12"></script>
     <script type="application/ld+json">
 ${jsonLd}
@@ -237,12 +250,12 @@ ${jsonLd}
           </span>
         </a>
         <nav class="site-nav" aria-label="Navegación principal">
-          <a href="/">Inicio</a>
-          <a href="/otterhtml/">OtterHTML</a>
-          <a href="/otteroffice/">OtterOffice</a>
-          <a href="/otterswiss/">OtterSwiss</a>
-          <a href="/#verificar">Verificar SHA-256</a>
-          <a href="/releases.xml">RSS</a>
+          <a class="nav-link" href="/">Inicio</a>
+          <a class="nav-link" href="/otterhtml/">OtterHTML</a>
+          <a class="nav-link" href="/otteroffice/">OtterOffice</a>
+          <a class="nav-link" href="/otterswiss/">OtterSwiss</a>
+          <a class="nav-link" href="/#verificar">Verificar SHA-256</a>
+          <a class="nav-link" href="/releases.xml">RSS</a>
         </nav>
       </div>
     </header>
@@ -372,10 +385,10 @@ async function main() {
   if (DO_FETCH) {
     await fetchLatestFromGitHub(apps);
   }
-  const today = new Date().toISOString().slice(0, 10);
+  const latestDate = getLatestReleaseDate(apps);
 
   fs.writeFileSync(path.join(PUBLIC_DIR, "releases.xml"), buildRss(apps), "utf8");
-  fs.writeFileSync(path.join(PUBLIC_DIR, "sitemap.xml"), buildSitemap(today), "utf8");
+  fs.writeFileSync(path.join(PUBLIC_DIR, "sitemap.xml"), buildSitemap(latestDate), "utf8");
 
   for (const app of apps) {
     const dir = path.join(PUBLIC_DIR, app.id.toLowerCase());
