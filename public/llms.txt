@@ -32,18 +32,21 @@
 - **Repository:** https://github.com/Kurobanyi/OtterOffice
 - **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0
 
-### OtterSwiss (`v7.7.0`)
+### OtterSwiss (`v7.8.1`)
 - **Purpose:** Native Windows optimization, cleaning, diagnostics, 3D viewer/editor, and GPU/RIFE media player suite.
-- **Stack:** Native Win32 Rust + Dioxus 0.7 (`libmpv`, `FFmpeg`, `rife-ncnn-vulkan`).
-- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), 10-language UI, JSON settings backup/import, WinGet manifest ready.
-- **GitHub Installer:** `OtterSwiss-Setup-v7.7.0.exe` · 142,137,902 bytes (135.55 MB) · SHA-256 `a18c1ecbe6e4dab35425f0878948a2e2c810b90b067e64a4086cbd813988bf9c`
-- **Store Setup:** `OtterSwiss-Store-Setup-v7.7.0.exe` · 142,128,638 bytes (135.54 MB) · SHA-256 `e106061edd870700b3cfb6514597c3379ea3e6700e0538530a3025aa2e689970`
-- **Store ZIP:** `OtterSwiss-Store-v7.7.0-x64.zip` · 178,650,336 bytes (170.37 MB) · SHA-256 `a0497cfd52edda59e30d4e70d2c074c88420f50ede69a0399159f6098b0e0673`
+- **Stack:** Native Win32 Rust + Dioxus 0.7 (`libmpv`, portable `VapourSynth R82`, `FFmpeg`, `rife-ncnn-vulkan`, `VapourSynth-RIFE-ncnn-Vulkan r9_mod_v33`).
+- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), OtterSwiss Player with GPU Oversample (`display-vdrop`), Live RIFE (VapourSynth, zero disk writes, `720p` cap, HDR safeguard, real-time `time-pos`/drop watchdog) and offline RIFE `.mkv` output, 10-language UI, JSON settings backup/import, WinGet manifest ready.
+- **GitHub Installer:** `OtterSwiss-Setup-v7.8.1.exe` · 164,050,562 bytes (156.45 MB) · SHA-256 `b8e7bd55e76b11654d5018052965c896d46ec3693bbb47eb00d1472d3c72fc28`
+- **Store Setup:** `OtterSwiss-Store-Setup-v7.8.1.exe` · 164,046,411 bytes (156.45 MB) · SHA-256 `4c68c0d9a1ad747a5d0b35013f28fac05cb85900463ad607565a4c8806b93fdd`
+- **Store ZIP:** `OtterSwiss-Store-v7.8.1-x64.zip` · 207,157,039 bytes (197.56 MB) · SHA-256 `956f85b951efa230a21fbcb2fce7bb05878d53cc10ecc1db07faf8480128fa25`
 - **Microsoft Store:** https://apps.microsoft.com/detail/9pnftq64v3kx
 - **Repository:** https://github.com/Kurobanyi/OtterSwiss
-- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.7.0
+- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1
 
 ## Key Facts & Verification
+- **Dedicated App Pages:** https://ottersolutions.org/otterhtml/ · https://ottersolutions.org/otteroffice/ · https://ottersolutions.org/otterswiss/
+- **Releases RSS Feed:** https://ottersolutions.org/releases.xml
+- **Troubleshooting Guide:** https://ottersolutions.org/#solucion-problemas
 - **Browser SHA-256 verifier:** https://ottersolutions.org/#verificar (uses Web Crypto API `crypto.subtle.digest('SHA-256')` locally; files are never uploaded).
 - **Local JSON backup viewer:** https://ottersolutions.org/#verificar (inspects OtterHTML/OtterOffice progress JSON locally with print support).
 - **Privacy Policy (OtterSwiss):** https://github.com/Kurobanyi/OtterSwiss/blob/main/PRIVACY.md

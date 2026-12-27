@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OtterSolutions — Lanzamientos oficiales</title>
+    <link>https://ottersolutions.org/</link>
+    <atom:link href="https://ottersolutions.org/releases.xml" rel="self" type="application/rss+xml" />
+    <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 x64.</description>
+    <language>es</language>
+    <lastBuildDate>Sun, 27 Dec 2026 00:20:40 GMT</lastBuildDate>
+    <item>
+      <title>OtterSwiss v7.8.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Corrección] Watchdog de «RIFE en vivo» (ERR-32): deja de depender de estimated-vf-fps y vuelve a GPU Oversample si time-pos avanza &lt;85 % del tiempo real × speed o frame-drop-count crece de forma sostenida durante 5 s.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.8.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.0</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Modo «RIFE en vivo» dentro de mpv mediante VapourSynth portable (&lt;exe&gt;\vs\) con carga verificada LoadLibraryExW, opción 720p y bloqueo automático en HDR. · [Mejora] Simplificación de SmoothMotion (fuera OtterMotion FG; GPU Oversample por defecto con display-vdrop), salida RIFE offline en .mkv con subtítulos/adjuntos y estimación real de espacio por muestra.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.7.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.7.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.7.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Tarjeta «Suite Otter» en Herramientas con detección local en %LOCALAPPDATA%Programs / Program Files y lanzamiento local directo desde Ctrl+K. · [Nuevo] Exportación e importación JSON de preferencias (idioma y tema) desde Configuración en los 10 idiomas.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.6.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.6.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.6.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Hub de la suite Otter en Ctrl+K (OtterSolutions, OtterHTML y OtterOffice) en los 10 idiomas usando open_external_url seguro. · [Mejora] Caché de binarios externos (libmpv, RIFE y FFmpeg) en el workflow de release con actions/cache@v4.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.5.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.5.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.5.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Perfiles rápidos en Herramientas (limpieza rápida, plan de energía, reporte JSON) con historial de sesión y deshacer en un clic. · [Nuevo] Manifiesto singleton WinGet (packaging/winget/Kurobanyi.OtterSwiss.yaml) y guía docs/WINGET.md. · [Mejora] Descargas y extracción aceleradas en CI ($ProgressPreference=&apos;SilentlyContinue&apos; y ZipFile::ExtractToDirectory).</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.4.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.1</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Corrección] Menú contextual del Explorador ahora soporta instalaciones por usuario (%LOCALAPPDATA%\Programs) registrando en HKCU\Software\Classes sin elevación, manteniendo SEC-13 intacto para HKLM/Program Files.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.4.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.4.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Buscador global con Ctrl+K (CommandPalette) para navegar entre las 14 secciones, ignorando mayúsculas y tildes. · [Nuevo] Soporte ampliado a 10 idiomas añadiendo Lituano (LT) e Hindi (HI) en toda la interfaz. · [Mejora] Instalador exige archivos legales y el workflow de release reutiliza ensure-libmpv.ps1.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.4.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Mini hoja de cálculo interactiva 5×5 (A1:E5) en el Laboratorio con motor de fórmulas seguro sin eval (=SUMA, =PROMEDIO, =SI, =CONTAR.SI, aritmética y detección de ciclos). · [Nuevo] Consultas SQL ejecutables sobre el CSV importado (SELECT, WHERE, ORDER BY, LIMIT) con resultados escapados. · [Nuevo] Historial de simulacros por área con gráfica SVG, atajos de teclado (1–4, Enter, S) y traducciones al inglés para áreas y los 32 módulos.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.3.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.3.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Interfaz disponible en los 10 idiomas de la suite (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) con aviso de contenido educativo en español. · [Nuevo] Pestaña DAX (Power BI) con 5 ejercicios (CALCULATE, SUMX, RELATED, FILTER, DIVIDE) e importador CSV propio en el Laboratorio. · [Nuevo] Modo Estudio guiado en el Simulacro cronometrado y notas de release automáticas desde CHANGELOG.md.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.2.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.2.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.2.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Simulacro de certificación cronometrado por área (30 preguntas · 25 min) con desglose por tema y repaso solo de errores. · [Nuevo] Laboratorio offline con 6 ejercicios de fórmulas Excel (ES/EN), 5 consultas SQL (Access) y hoja buscable de 42 atajos/fórmulas con botón Copiar. · [Nuevo] Notas personales y marcadores por pregunta guardados por área en respaldo JSON.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.1.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.1.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.1.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Respaldo local JSON (exportar/importar), repaso de errores por área (0→1→2), puntos débiles y constancia HTML personal imprimible (sin logos de Microsoft). · [Mejora] Opciones mezcladas con mulberry32 conservando índice original, 3.021 distractores reescritos a mano por tema y validador CI estricto (largo, corto y finales repetidos). · [Nuevo] Enlace para reportar errores en preguntas vía GitHub Issues, fecha de verificación de certificaciones (dic. 2026), logo PNG transparente y CSP en Tauri.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.7.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.7.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.7.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Historial de simulacros con gráfica de evolución (últimos 20) y atajos de teclado (1–4, Enter, S) en Reto, Repaso y Simulacro. · [Nuevo] 3 mini-proyectos guiados combinados (Lista de tareas, Calculadora y Filtro en vivo) con checklist automática y descarga .html. · [Nuevo] Contenido introductorio en inglés (Paso 0 y 21 módulos) al elegir English en la barra superior.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.6.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.6.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.6.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Interfaz disponible en los 10 idiomas de la suite (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) con aviso de contenido educativo en español. · [Nuevo] Inspector CSS interactivo (Flexbox, Grid y Box Model) con vista previa en vivo, Copiar CSS e Insertar en el editor. · [Nuevo] 3 nuevos retos prácticos de JavaScript en el sandbox (5 → 8: .filter, evento input y localStorage) y notas de release automáticas en CI.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.5.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.5.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.5.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Simulacro de examen cronometrado (20 preguntas · 15 min) filtrable por ruta con cierre automático, desglose y repaso de errores. · [Nuevo] 5 retos prácticos evaluados con DOMParser/iframe sandbox, 4 plantillas exportables (.html) y linter básico de accesibilidad en vivo. · [Nuevo] Notas personales y marcadores por pregunta integrados en el respaldo JSON (compatible con respaldos anteriores).</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.4.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.4.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.4.0</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Respaldo local JSON (exportar/importar progreso y borrador), repaso de errores (0→1→2), puntos débiles por tema y constancia HTML imprimible. · [Nuevo] Validación automática de preguntas en CI (scripts/validate-questions.mjs), distractores equilibrados y enlace para reportar errores vía GitHub Issues. · [Seguridad] Política CSP en Tauri, importación tolerante a IDs antiguos y aviso de SmartScreen en README.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.3.2</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.2</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.2</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Mejora] Versiones fijadas con verificación SHA-256 obligatoria para libmpv, FFmpeg y RIFE, y recorte del paquete RIFE reduciendo el instalador de 473 MB a 135 MB. · [Docs] Textos completos de licencias (LGPL/GPL/MIT), PRIVACY.md veraz enlazado desde Configuración y etiquetas «Estilo FSR / Estilo Anime4K» con atribución AMD CAS (MIT). · [Corrección] Actualización de serde y serde_json en Cargo.lock para resolver avisos de RustSec.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.0.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Evolución de OtterBI a OtterOffice con nuevo logo, iconos nativos y selector de bienvenida personalizado. · [Nuevo] Área completa de Microsoft Office (lógica, 8 módulos, 20 comandos y 310 retos diarios únicos). · [Nuevo] Área completa de Microsoft Access (lógica relacional, 8 módulos, 20 comandos SQL/funciones y 310 retos diarios únicos). · [Nuevo] Presentaciones y enlaces oficiales de Microsoft Learn para MO-110, MOS Associate, MOS Expert y MO-500.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.3.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.3.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.3.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Área «Paso 0: La lógica detrás de HTML» antes de la cuadrícula de módulos (árbol DOM, significado semántico y separación HTML/CSS/JS). · [Mejora] Actualización de versión y metadatos con firma Minisign y latest.json.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.2.1</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.1</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Mejora] Se renombró la sección «Chuleta» a «Comandos» en toda la interfaz y documentación. · [Verificado] Primera actualización comprobada de extremo a extremo desde el autoactualizador integrado.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.2.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.2.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Autoactualizador nativo firmado con Minisign, aviso no intrusivo y botón «Buscar actualizaciones». · [Nuevo] Tema oscuro y tema de descanso visual azul con contraste accesible y sin parpadeo al abrir. · [Corrección] Inclusión de serde_json y clave Minisign cifrada en el flujo de compilación automática.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.1.1</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.1</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Corrección] Soporte real de Tab (sangría de 2 espacios, multilínea) y Shift+Tab en los editores de práctica y Laboratorio sin perder el foco.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.1.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.1.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Conversión a aplicación de escritorio nativa para Windows con ventana propia, instalador NSIS y ejecutable portable.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.0.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Lanzamiento inicial con 21 módulos, 310 retos diarios, 30 avatares, barra de progreso superior y timbre Web Audio.</description>
+    </item>
+    <item>
+      <title>OtterOffice v1.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v1.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v1.0.0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Lanzamiento inicial como OtterBI: lógica de Power BI, 16 módulos PL-300 y Fabric (DP-600/DP-700), 310 retos diarios, 40 comandos DAX/M y autoactualizador firmado.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.3.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.1</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Mejora] Empaquetado automático de RIFE NCNN (rife-v4.6, rife-anime) y FFmpeg LGPL x64 dentro del instalador y paquete Store. · [Docs] Fichas de Microsoft Store actualizadas con descripciones, características y novedades.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.3.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.3.0</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Visor y editor 3D offline independiente (--viewer3d) con cámara orbital, modos de sombreado, rotación, escala e inversión de normales.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.2.3</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.3</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.3</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Mejora] Limpieza profunda de cachés de shaders (DirectX, NVIDIA, AMD) y componentes WinSxS mediante DISM. · [Nuevo] Selector de planes de energía con respaldo para restaurar el plan anterior.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.2.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.1</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Corrección] Corregido el pánico por claves duplicadas en la tabla de conexiones de red del Monitor (UI-27).</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.2.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.2.0</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Gráficas SVG en vivo (últimos 60 s) de CPU y RAM con resaltado por proceso seleccionado. · [Nuevo] Temas retro y visualizadores clásicos reactivos en OtterSwiss Audio.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.1.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.1</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Soporte ampliado a 8 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH) e instaladores personalizados con arte oficial.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.1.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.1.0</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Interpolación neuronal local RIFE NCNN (AI 2x) en OtterSwiss Player con aviso previo de uso de GPU/VRAM.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v7.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.0.0</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Doble edición compilada por separado: GitHub (con autoactualizador) y Microsoft Store (canal oficial MSIX).</description>
+    </item>
+  </channel>
+</rss>

@@ -251,49 +251,66 @@ window.OTTER_APPS = [
     tagline: "Suite de optimización, diagnóstico, 3D y multimedia",
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
-    runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + RIFE + FFmpeg)",
-    latestVersion: "v7.7.0",
-    latestDate: "2026-12-25",
-    assetName: "OtterSwiss-Setup-v7.7.0.exe",
-    assetSize: "135,55 MB (142.137.902 bytes)",
-    shortSize: "135,55 MB",
-    assetSha256: "a18c1ecbe6e4dab35425f0878948a2e2c810b90b067e64a4086cbd813988bf9c",
+    runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + VapourSynth + RIFE + FFmpeg)",
+    latestVersion: "v7.8.1",
+    latestDate: "2026-12-26",
+    assetName: "OtterSwiss-Setup-v7.8.1.exe",
+    assetSize: "156,45 MB (164.050.562 bytes)",
+    shortSize: "156,45 MB",
+    assetSha256: "b8e7bd55e76b11654d5018052965c896d46ec3693bbb47eb00d1472d3c72fc28",
     extraHashes: [
       {
-        version: "v7.7.0",
-        assetName: "OtterSwiss-Store-Setup-v7.7.0.exe",
-        sha256: "e106061edd870700b3cfb6514597c3379ea3e6700e0538530a3025aa2e689970"
+        version: "v7.8.1",
+        assetName: "OtterSwiss-Store-Setup-v7.8.1.exe",
+        sha256: "4c68c0d9a1ad747a5d0b35013f28fac05cb85900463ad607565a4c8806b93fdd"
       },
       {
-        version: "v7.7.0",
-        assetName: "OtterSwiss-Store-v7.7.0-x64.zip",
-        sha256: "a0497cfd52edda59e30d4e70d2c074c88420f50ede69a0399159f6098b0e0673"
+        version: "v7.8.1",
+        assetName: "OtterSwiss-Store-v7.8.1-x64.zip",
+        sha256: "956f85b951efa230a21fbcb2fce7bb05878d53cc10ecc1db07faf8480128fa25"
       }
     ],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.7.0",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.7.0/OtterSwiss-Setup-v7.7.0.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.8.1/OtterSwiss-Setup-v7.8.1.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
     summary:
-      "Herramienta nativa en Win32 con optimización transaccional y rollback, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite.",
+      "Herramienta nativa en Win32 con optimización transaccional y rollback, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE en vivo.",
     highlights: [
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
       "Perfiles rápidos en Herramientas (limpieza, energía, reporte) e historial/deshacer",
       "Buscador global Ctrl+K con Hub de la suite Otter (OtterSolutions, OtterHTML y OtterOffice)",
       "Menú contextual del Explorador en Program Files (HKLM) y por usuario (HKCU)",
-      "Inspector S.M.A.R.T./NVMe, visor 3D offline (.stl/.obj/.glb/.gltf) y player GPU/RIFE",
+      "OtterSwiss Player con SmoothMotion GPU, RIFE en vivo (VapourSynth) y RIFE offline (.mkv)",
       "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto WinGet listo"
     ],
     quickstart: [
       "Instala desde GitHub o Microsoft Store (funciona tanto en Program Files como por usuario).",
       "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter.",
-      "Antes de aplicar cambios del sistema, revisa el respaldo automático (backup.json) y el historial en Herramientas."
+      "En OtterSwiss Player, alterna SmoothMotion con I o elige RIFE en vivo (con opción 720p y protección HDR) desde el selector."
     ],
     changelog: [
+      {
+        version: "v7.8.1",
+        date: "2026-12-26",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1",
+        items: [
+          { type: "Corrección", text: "Watchdog de «RIFE en vivo» (ERR-32): deja de depender de estimated-vf-fps y vuelve a GPU Oversample si time-pos avanza <85 % del tiempo real × speed o frame-drop-count crece de forma sostenida durante 5 s." }
+        ]
+      },
+      {
+        version: "v7.8.0",
+        date: "2026-12-26",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.0",
+        items: [
+          { type: "Nuevo", text: "Modo «RIFE en vivo» dentro de mpv mediante VapourSynth portable (<exe>\\vs\\) con carga verificada LoadLibraryExW, opción 720p y bloqueo automático en HDR." },
+          { type: "Mejora", text: "Simplificación de SmoothMotion (fuera OtterMotion FG; GPU Oversample por defecto con display-vdrop), salida RIFE offline en .mkv con subtítulos/adjuntos y estimación real de espacio por muestra." }
+        ]
+      },
       {
         version: "v7.7.0",
         date: "2026-12-25",

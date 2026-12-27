@@ -128,24 +128,31 @@ window.OTTER_APPS_EN = {
     OtterSwiss: {
       shortDesc: "Maintenance, S.M.A.R.T., 3D & GPU Player",
       tagline: "Optimization, diagnostics, 3D and multimedia suite",
-      runtime: "Native Win32 Rust + Dioxus 0.7 (libmpv + RIFE + FFmpeg)",
+      runtime: "Native Win32 Rust + Dioxus 0.7 (libmpv + VapourSynth + RIFE + FFmpeg)",
       verificationMethod: "SHA-256 (GitHub) / Official MSIX channel (Microsoft Store)",
       summary:
-        "Native Win32 tool featuring transactional optimization with rollback, quick profiles with history, hardware and S.M.A.R.T./NVMe inspector, thermal monitor, safe cleaner, offline 3D viewer/editor, and satellite players.",
+        "Native Win32 tool featuring transactional optimization with rollback, quick profiles with history, hardware and S.M.A.R.T./NVMe inspector, thermal monitor, safe cleaner, offline 3D viewer/editor, and satellite players with live RIFE.",
       highlights: [
         "Transactional optimization with atomic backup (backup.json) and rollback",
         "Quick profiles in Tools (cleanup, power plan, report) with session history and undo",
         "Global Ctrl+K search with Otter Suite Hub (OtterSolutions, OtterHTML, and OtterOffice)",
         "Explorer context menu for both Program Files (HKLM) and per-user (HKCU) installs",
-        "S.M.A.R.T./NVMe inspector, offline 3D viewer (.stl/.obj/.glb/.gltf), and GPU/RIFE player",
+        "OtterSwiss Player with GPU SmoothMotion, live RIFE (VapourSynth), and offline RIFE (.mkv)",
         "10 languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) and WinGet manifest ready"
       ],
       quickstart: [
         "Install from GitHub or Microsoft Store (works in both Program Files and per-user installs).",
         "Press Ctrl+K to jump straight to any tool, quick profile, or Otter suite app.",
-        "Before applying system tweaks, review the automatic backup (backup.json) and history in Tools."
+        "In OtterSwiss Player, cycle SmoothMotion with I or pick Live RIFE (with 720p cap and HDR safeguard) from the selector."
       ],
       changelog: {
+        "v7.8.1": [
+          "Live RIFE watchdog fix (ERR-32): drops estimated-vf-fps and falls back to GPU Oversample if time-pos advances <85% of real time × speed or frame-drop-count rises continuously for 5 s."
+        ],
+        "v7.8.0": [
+          "Live RIFE mode inside mpv via portable VapourSynth (<exe>\\vs\\) with LoadLibraryExW verified loading, 720p cap toggle, and automatic HDR safeguard.",
+          "Simplified SmoothMotion (removed OtterMotion FG; GPU Oversample default with display-vdrop), offline RIFE MKV output preserving subtitles/attachments, and sample-based disk-space estimation."
+        ],
         "v7.7.0": [
           "“Otter Suite” card in Tools with local install detection in %LOCALAPPDATA%\Programs / Program Files plus direct local launch from Ctrl+K.",
           "JSON preferences export and import (language and theme) in Settings across all 10 languages."
