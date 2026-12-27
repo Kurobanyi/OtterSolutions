@@ -17,18 +17,23 @@ window.OTTER_APPS_EN = {
         "Local desktop app for beginners. Learning works offline; it connects only to GitHub Releases to check for Minisign-signed updates.",
       highlights: [
         "Step 0 covering the logic behind HTML plus 21 guided modules (HTML5, CSS3, and JS)",
-        "Timed mock exam (20 questions · 15 min) with topic-by-topic breakdown",
-        "Interactive CSS Inspector (Flexbox/Grid/Box Model), 8 hands-on challenges (DOM + JS), and a11y linter",
+        "Global Ctrl+K search, local study heatmap, and timed mock exam (20 questions · 15 min)",
+        "Real responsive preview (375/768/1280 px with transform scaling), CSS Inspector, 8 DOM/JS challenges, and pure .zip export",
         "310 daily challenges, mistake review (0→1→2), and weak-spot tracking by topic",
         "Per-question notes & bookmarks in local JSON backup + printable HTML completion certificate",
-        "10-language UI, automated CI question validation, and release notes from CHANGELOG"
+        "10-language UI, automated CI tests, and release notes from CHANGELOG"
       ],
       quickstart: [
         "Install the .exe and verify the SHA-256 hash for extra assurance.",
-        "Start with Step 0 and progress through HTML → CSS → JS.",
-        "Use the Lab (DOM/JS challenges, CSS Inspector, and accessibility linter) and the Mock Exam to practice."
+        "Start with Step 0 and progress through HTML → CSS → JS (or jump with Ctrl+K).",
+        "Use the Lab (responsive preview, DOM/JS challenges, CSS Inspector, .zip export) and the Mock Exam to practice."
       ],
       changelog: {
+        "v1.8.0": [
+          "Global Ctrl+K search, responsive preview (100%, 1280, 768, and 375 px), pure .zip export (HTML/CSS/JS), English challenge copy, and local study heatmap.",
+          "splitHtmlCssJs checks real <link>/<script> tags, respects HTML comments, and skips JSON-LD/module scripts; responsive preview renders real widths scaled with transform.",
+          "Automated scripts/test-split-html.mjs test suite integrated into CI."
+        ],
         "v1.7.0": [
           "Mock-exam history with evolution bar chart (last 20 attempts) and keyboard shortcuts (1–4, Enter, S) across Daily, Review, and Mock Exam.",
           "3 combined guided mini-projects (To-Do List, Calculator, and Live Search Filter) with automatic checklist and .html export.",
@@ -79,10 +84,10 @@ window.OTTER_APPS_EN = {
       runtime: "Tauri v2 + Rust (system WebView2)",
       verificationMethod: "Minisign signature (.sig) + SHA-256",
       summary:
-        "Local study guide for Office, Access, and Power BI & Fabric with 32 modules, an offline Excel/SQL/DAX lab, and 930 daily challenges. Works offline; connects to GitHub Releases only to check for Minisign-signed updates.",
+        "Local study guide for Office, Access, and Power BI & Fabric with 32 modules, an offline Excel/SQL/DAX lab with SVG charts, and 930 daily challenges. Works offline; connects to GitHub Releases only to check for Minisign-signed updates.",
       highlights: [
-        "Timed mock exam (30 questions · 25 min) with Guided Study mode",
-        "Offline lab for Excel (ES/EN), SQL (Access), DAX (Power BI), and custom CSV importer",
+        "Global Ctrl+K search, per-area study heatmap, and timed mock exam (30 questions · 25 min) with Guided Study",
+        "Offline lab for Excel 5×5 spreadsheet, SQL (Access), DAX (Power BI), RFC 4180 CSV, and SVG charts with negative values",
         "Searchable quick-reference sheet with 42 shortcuts/formulas and Copy button",
         "32 guided modules and 930 shuffled challenges with balanced distractors and CI checks",
         "Per-question notes/bookmarks, JSON backup, and printable HTML completion certificate",
@@ -90,10 +95,15 @@ window.OTTER_APPS_EN = {
       ],
       quickstart: [
         "Install the .exe and choose your starting track (Office, Access, or Power BI & Fabric).",
-        "Practice in the Lab (Excel formulas, SQL, DAX, and CSV importer) and browse the 42-shortcut cheat sheet.",
+        "Practice in the Lab (5×5 spreadsheet, SQL, DAX, CSV/SVG charts) or press Ctrl+K to jump straight to any module.",
         "Take a 30-question Mock Exam (with Guided Study mode) and save your JSON backup regularly."
       ],
       changelog: {
+        "v2.5.0": [
+          "Global Ctrl+K search, offline SVG Charts tab (bar, line, and pie), RFC 4180 CSV export, random practice datasets, and per-area study heatmap.",
+          "Strict numeric parser (parseChartNumber) handling decimal commas/dots, thousands separators, and currency; negative values plotted below a zero baseline in bars/lines (excluded with notice in pie); numeric-only default column picker.",
+          "Automated scripts/test-charts.mjs test suite integrated into CI."
+        ],
         "v2.4.0": [
           "Interactive 5×5 spreadsheet (A1:E5) in the Lab with a safe no-eval formula engine (=SUM, =AVERAGE, =IF, =COUNTIF, arithmetic, and cycle detection).",
           "Executable SQL queries on user-imported CSV tables (SELECT, WHERE, ORDER BY, LIMIT) with safely escaped results.",
@@ -135,17 +145,22 @@ window.OTTER_APPS_EN = {
       highlights: [
         "Transactional optimization with atomic backup (backup.json) and rollback",
         "Quick profiles in Tools (cleanup, power plan, report) with session history and undo",
-        "Global Ctrl+K search with Otter Suite Hub (OtterSolutions, OtterHTML, and OtterOffice)",
+        "Global Ctrl+K search with Otter Suite Hub and optional shared suite profile (OtterSuite\\prefs.json)",
         "Explorer context menu for both Program Files (HKLM) and per-user (HKCU) installs",
-        "OtterSwiss Player with GPU SmoothMotion, live RIFE (VapourSynth), and offline RIFE (.mkv)",
-        "10 languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) and WinGet manifest ready"
+        "OtterSwiss Player with audio/subtitle track pickers, + Sub, local resume, GPU SmoothMotion, Live RIFE (+ Test RIFE), and offline RIFE (.mkv)",
+        "10 languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) and WinGet manifest + submission script"
       ],
       quickstart: [
         "Install from GitHub or Microsoft Store (works in both Program Files and per-user installs).",
         "Press Ctrl+K to jump straight to any tool, quick profile, or Otter suite app.",
-        "In OtterSwiss Player, cycle SmoothMotion with I or pick Live RIFE (with 720p cap and HDR safeguard) from the selector."
+        "In OtterSwiss Player, switch audio/subtitle tracks, run Test RIFE to check 1080p vs 720p live interpolation, or cycle SmoothMotion with I."
       ],
       changelog: {
+        "v7.9.0": [
+          "Audio/subtitle track pickers (aid/sid), external + Sub loader (.srt/.ass/.vtt), and local playback resume history (player_history.json) in OtterSwiss Player.",
+          "Built-in Test RIFE benchmark (RifeAutoTest) evaluating 1080p then 720p via the real-time watchdog before recommending the best live mode.",
+          "Optional shared Otter Suite preferences profile (%LOCALAPPDATA%\\OtterSuite\\prefs.json) in Settings across all 10 languages, updated 6 translated READMEs, and scripts/submit-winget.ps1."
+        ],
         "v7.8.1": [
           "Live RIFE watchdog fix (ERR-32): drops estimated-vf-fps and falls back to GPU Oversample if time-pos advances <85% of real time × speed or frame-drop-count rises continuously for 5 s."
         ],

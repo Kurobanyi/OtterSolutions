@@ -7,24 +7,24 @@ window.OTTER_APPS = [
     logo: "/img/otterhtml.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v1.7.0",
-    latestDate: "2026-12-25",
-    assetName: "OtterHTML_1.7.0_x64-setup.exe",
-    assetSize: "2,83 MB (2.966.021 bytes)",
-    shortSize: "2,83 MB",
-    assetSha256: "637ff7d0e2ba4c991738dc405a8e75ae3931d86900f0dce4af8fe6c70d32aab1",
+    latestVersion: "v1.8.0",
+    latestDate: "2026-12-27",
+    assetName: "OtterHTML_1.8.0_x64-setup.exe",
+    assetSize: "2,84 MB (2.974.963 bytes)",
+    shortSize: "2,84 MB",
+    assetSha256: "473fe036fd742e7079cc2675250ca8d7ad005dd786641a7e759b1ef11d9d6bd3",
     extraHashes: [
       {
-        version: "v1.7.0",
+        version: "v1.8.0",
         assetName: "OtterHTML.exe",
-        sha256: "9ab5deccb56ce65271af5a85f7cbef07f1cd4f523b1b2c6433eac4cb92273c45"
+        sha256: "a7e8748d6e9d76635966f208fc7c812538a15824cf5ce41e62c0ad53c6820b0b"
       }
     ],
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterHTML",
     releasesUrl: "https://github.com/Kurobanyi/OtterHTML/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.7.0",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.7.0/OtterHTML_1.7.0_x64-setup.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterHTML/releases/download/v1.8.0/OtterHTML_1.8.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
@@ -32,18 +32,28 @@ window.OTTER_APPS = [
       "Aplicación de escritorio local para principiantes. El aprendizaje funciona sin conexión; se conecta únicamente a GitHub Releases para buscar actualizaciones firmadas con Minisign.",
     highlights: [
       "Paso 0 con la lógica detrás de HTML y 21 módulos guiados (HTML5, CSS3 y JS)",
-      "Simulacro de examen cronometrado (20 preguntas · 15 min) con desglose por tema",
-      "Inspector CSS interactivo (Flexbox/Grid/Box Model), 8 retos prácticos (DOM + JS) y linter a11y",
+      "Buscador global Ctrl+K, calendario heatmap local y simulacro cronometrado (20 preguntas · 15 min)",
+      "Vista previa responsive real (375/768/1280 px con escalado transform), Inspector CSS, 8 retos DOM/JS y exportación .zip pura",
       "310 retos diarios, repaso de errores (0→1→2) y puntos débiles por tema",
       "Notas y marcadores por pregunta en respaldo local JSON + constancia HTML imprimible",
-      "Interfaz en 10 idiomas, validación automática en CI y notas de release desde CHANGELOG"
+      "Interfaz en 10 idiomas, pruebas automatizadas en CI y notas de release desde CHANGELOG"
     ],
     quickstart: [
       "Instala el .exe y verifica el SHA-256 si quieres mayor certeza.",
-      "Empieza por el Paso 0 y avanza por HTML → CSS → JS.",
-      "Usa el Laboratorio (retos DOM/JS, Inspector CSS y linter de accesibilidad) y el Simulacro para practicar."
+      "Empieza por el Paso 0 y avanza por HTML → CSS → JS (o salta con Ctrl+K).",
+      "Usa el Laboratorio (vista previa responsive, retos DOM/JS, Inspector CSS, exportación .zip) y el Simulacro para practicar."
     ],
     changelog: [
+      {
+        version: "v1.8.0",
+        date: "2026-12-27",
+        url: "https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0",
+        items: [
+          { type: "Nuevo", text: "Buscador global Ctrl+K, vista previa responsive (100 %, 1280, 768 y 375 px), exportación .zip pura (HTML/CSS/JS), retos en inglés y calendario heatmap local." },
+          { type: "Corrección", text: "splitHtmlCssJs valida etiquetas reales <link>/<script>, respeta comentarios HTML y no extrae JSON-LD ni module; vista previa responsive renderiza anchos reales escalados con transform." },
+          { type: "Nuevo", text: "Suite de pruebas automatizadas scripts/test-split-html.mjs integrada en CI." }
+        ]
+      },
       {
         version: "v1.7.0",
         date: "2026-12-25",
@@ -146,43 +156,53 @@ window.OTTER_APPS = [
     logo: "/img/otteroffice.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Tauri v2 + Rust (WebView2 del sistema)",
-    latestVersion: "v2.4.0",
-    latestDate: "2026-12-25",
-    assetName: "OtterOffice_2.4.0_x64-setup.exe",
-    assetSize: "2,82 MB (2.957.460 bytes)",
-    shortSize: "2,82 MB",
-    assetSha256: "388da060f69699a8a3a9986a3774d70e44b8c487893e09475752ad3d6fd1f063",
+    latestVersion: "v2.5.0",
+    latestDate: "2026-12-27",
+    assetName: "OtterOffice_2.5.0_x64-setup.exe",
+    assetSize: "2,83 MB (2.967.407 bytes)",
+    shortSize: "2,83 MB",
+    assetSha256: "502477713b7dc5715e7c7c7f12aeb78c6525bc93900b140f5777dd2ee4bc8ab8",
     extraHashes: [
       {
-        version: "v2.4.0",
+        version: "v2.5.0",
         assetName: "OtterOffice.exe",
-        sha256: "8cabbbb11adeb298e32d70ee0f2aedd4f9739368181fd5495a22f124cca74dae"
+        sha256: "7136f5e012136f0c5634acd716c116c55d594b0173af6cf1cbec5378bb736fca"
       }
     ],
     verificationMethod: "Firma Minisign (.sig) + SHA-256",
     repoUrl: "https://github.com/Kurobanyi/OtterOffice",
     releasesUrl: "https://github.com/Kurobanyi/OtterOffice/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.4.0/OtterOffice_2.4.0_x64-setup.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterOffice/releases/download/v2.5.0/OtterOffice_2.5.0_x64-setup.exe",
     storeStatus: "soon",
     storeUrl: null,
     license: "MIT",
     summary:
-      "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos, laboratorio offline de Excel/SQL y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
+      "Guía de estudio local para Office, Access y Power BI & Fabric con 32 módulos, laboratorio offline de Excel/SQL/DAX con gráficos SVG y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign.",
     highlights: [
-      "Simulacro cronometrado (30 preguntas · 25 min) con modo Estudio guiado",
-      "Laboratorio offline de Excel (ES/EN), SQL (Access), DAX (Power BI) e importador CSV",
+      "Buscador global Ctrl+K, calendario heatmap por área y simulacro cronometrado (30 preguntas · 25 min) con modo Estudio guiado",
+      "Laboratorio offline: hoja 5×5, SQL (Access), DAX (Power BI), CSV RFC 4180 y gráficos SVG con negativos",
       "Hoja de referencia rápida buscable con 42 atajos/fórmulas y botón Copiar",
-      "32 módulos guiados y 930 retos mezclados con distractores equilibrados y CI",
+      "32 módulos guiados y 930 retos mezclados con distractores equilibrados y pruebas en CI",
       "Notas/marcadores por pregunta, respaldo JSON y constancia HTML imprimible",
       "Interfaz en 10 idiomas y enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (dic. 2026)"
     ],
     quickstart: [
       "Instala el .exe y elige tu área inicial (Office, Access o Power BI & Fabric).",
-      "Practica en el Laboratorio (fórmulas Excel, SQL, DAX e importador CSV) y consulta la hoja de 42 atajos.",
+      "Practica en el Laboratorio (hoja 5×5, SQL, DAX, CSV y gráficos SVG) o pulsa Ctrl+K para saltar a cualquier módulo.",
       "Haz un Simulacro de 30 preguntas (con modo Estudio guiado) y guarda tu respaldo JSON periódicamente."
     ],
     changelog: [
+      {
+        version: "v2.5.0",
+        date: "2026-12-27",
+        url: "https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0",
+        items: [
+          { type: "Nuevo", text: "Buscador global Ctrl+K, pestaña «Gráficos SVG» offline (barras, líneas y torta), exportación CSV RFC 4180, datasets aleatorios y calendario heatmap por área." },
+          { type: "Corrección", text: "Parser numérico estricto (parseChartNumber) para comas/puntos decimales, miles y moneda; barras/líneas con negativos bajo línea de cero (torta los excluye con aviso); selección de columna numérica por defecto." },
+          { type: "Nuevo", text: "Suite de pruebas automatizadas scripts/test-charts.mjs integrada en CI." }
+        ]
+      },
       {
         version: "v2.4.0",
         date: "2026-12-25",
@@ -252,29 +272,29 @@ window.OTTER_APPS = [
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + VapourSynth + RIFE + FFmpeg)",
-    latestVersion: "v7.8.1",
-    latestDate: "2026-12-26",
-    assetName: "OtterSwiss-Setup-v7.8.1.exe",
-    assetSize: "156,45 MB (164.050.562 bytes)",
-    shortSize: "156,45 MB",
-    assetSha256: "b8e7bd55e76b11654d5018052965c896d46ec3693bbb47eb00d1472d3c72fc28",
+    latestVersion: "v7.9.0",
+    latestDate: "2026-12-27",
+    assetName: "OtterSwiss-Setup-v7.9.0.exe",
+    assetSize: "156,47 MB (164.074.480 bytes)",
+    shortSize: "156,47 MB",
+    assetSha256: "25c462c9b9cb038ee55836e8c19a99af25f429ccc7106da790d0e61392e52868",
     extraHashes: [
       {
-        version: "v7.8.1",
-        assetName: "OtterSwiss-Store-Setup-v7.8.1.exe",
-        sha256: "4c68c0d9a1ad747a5d0b35013f28fac05cb85900463ad607565a4c8806b93fdd"
+        version: "v7.9.0",
+        assetName: "OtterSwiss-Store-Setup-v7.9.0.exe",
+        sha256: "bab9b38dbddaf9785f46113b096d2c42f8e854f4f43de356f405467f8f4e8ef4"
       },
       {
-        version: "v7.8.1",
-        assetName: "OtterSwiss-Store-v7.8.1-x64.zip",
-        sha256: "956f85b951efa230a21fbcb2fce7bb05878d53cc10ecc1db07faf8480128fa25"
+        version: "v7.9.0",
+        assetName: "OtterSwiss-Store-v7.9.0-x64.zip",
+        sha256: "7c22cb597b8f942f4a8a01524de28b1180ea43b9b223e7d3fb176a7234bef8b8"
       }
     ],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.8.1/OtterSwiss-Setup-v7.8.1.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.9.0/OtterSwiss-Setup-v7.9.0.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
@@ -283,17 +303,27 @@ window.OTTER_APPS = [
     highlights: [
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
       "Perfiles rápidos en Herramientas (limpieza, energía, reporte) e historial/deshacer",
-      "Buscador global Ctrl+K con Hub de la suite Otter (OtterSolutions, OtterHTML y OtterOffice)",
+      "Buscador global Ctrl+K con Hub de la suite Otter y perfil compartido opcional (OtterSuite\\prefs.json)",
       "Menú contextual del Explorador en Program Files (HKLM) y por usuario (HKCU)",
-      "OtterSwiss Player con SmoothMotion GPU, RIFE en vivo (VapourSynth) y RIFE offline (.mkv)",
-      "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto WinGet listo"
+      "OtterSwiss Player con pistas audio/subtítulos, + Sub, reanudación local, GPU SmoothMotion, RIFE en vivo (+ Test RIFE) y RIFE offline (.mkv)",
+      "10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto + script WinGet"
     ],
     quickstart: [
       "Instala desde GitHub o Microsoft Store (funciona tanto en Program Files como por usuario).",
       "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter.",
-      "En OtterSwiss Player, alterna SmoothMotion con I o elige RIFE en vivo (con opción 720p y protección HDR) desde el selector."
+      "En OtterSwiss Player, cambia pistas de audio/subtítulos, ejecuta Test RIFE para evaluar 1080p frente a 720p en vivo o alterna SmoothMotion con I."
     ],
     changelog: [
+      {
+        version: "v7.9.0",
+        date: "2026-12-27",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0",
+        items: [
+          { type: "Nuevo", text: "Selector de pistas de audio/subtítulos (aid/sid), carga de subtítulos externos (+ Sub) e historial local de reanudación (player_history.json) en OtterSwiss Player." },
+          { type: "Nuevo", text: "Auto-prueba «Test RIFE» (RifeAutoTest) integrada en el reproductor: evalúa 1080p y 720p con el watchdog real antes de recomendar el mejor modo en vivo." },
+          { type: "Nuevo", text: "Perfil compartido opcional de la suite Otter (%LOCALAPPDATA%\\OtterSuite\\prefs.json) en Configuración (10 idiomas), 6 README traducidos actualizados y script scripts/submit-winget.ps1." }
+        ]
+      },
       {
         version: "v7.8.1",
         date: "2026-12-26",

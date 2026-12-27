@@ -6,42 +6,42 @@
 - **Author / Maintainer:** Kurobanyi (https://github.com/Kurobanyi)
 - **License:** MIT (core source code of all three apps and this portal)
 - **Platform:** Windows 10 / 11 (x64)
-- **Last updated:** 2026-12-26
+- **Last updated:** 2026-12-27
 
 ## Applications
 
-### OtterHTML (`v1.7.0`)
+### OtterHTML (`v1.8.0`)
 - **Purpose:** Offline desktop app to learn HTML5, CSS3, and JavaScript from scratch.
 - **Stack:** Tauri v2 + Rust (system WebView2).
-- **Features:** Step 0 logic guide, 21 guided modules (English intro available), 310 daily challenges, spaced repetition review, weak-spot analytics, timed mock exam (20 questions / 15 min) with history chart, keyboard shortcuts (`1-4`, `Enter`, `S`), interactive CSS Inspector (Flexbox/Grid/Box Model), 8 sandbox challenges, 3 combined guided projects, live accessibility linter, 4 exportable `.html` templates, per-question notes/bookmarks, JSON backup, printable HTML certificate, 10-language UI.
-- **Installer:** `OtterHTML_1.7.0_x64-setup.exe` · 2,966,021 bytes (2.83 MB)
-- **SHA-256 (Installer):** `637ff7d0e2ba4c991738dc405a8e75ae3931d86900f0dce4af8fe6c70d32aab1`
-- **Portable:** `OtterHTML.exe` · 9,470,464 bytes · SHA-256 `9ab5deccb56ce65271af5a85f7cbef07f1cd4f523b1b2c6433eac4cb92273c45`
+- **Features:** Step 0 logic guide, 21 guided modules (English intro available), global `Ctrl+K` command palette, local study heatmap, 310 daily challenges, spaced repetition review, weak-spot analytics, timed mock exam (20 questions / 15 min) with history chart, keyboard shortcuts (`1-4`, `Enter`, `S`), interactive CSS Inspector (Flexbox/Grid/Box Model), real responsive preview (`375`/`768`/`1280` px with `transform` scaling), pure `.zip` project export (`HTML`/`CSS`/`JS`), 8 sandbox challenges, 3 combined guided projects, live accessibility linter, 4 exportable `.html` templates, per-question notes/bookmarks, JSON backup, printable HTML certificate, 10-language UI, automated CI tests.
+- **Installer:** `OtterHTML_1.8.0_x64-setup.exe` · 2,974,963 bytes (2.84 MB)
+- **SHA-256 (Installer):** `473fe036fd742e7079cc2675250ca8d7ad005dd786641a7e759b1ef11d9d6bd3`
+- **Portable:** `OtterHTML.exe` · 9,484,288 bytes · SHA-256 `a7e8748d6e9d76635966f208fc7c812538a15824cf5ce41e62c0ad53c6820b0b`
 - **Integrity:** Minisign signature (`.sig`) + SHA-256
 - **Repository:** https://github.com/Kurobanyi/OtterHTML
-- **Release:** https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.7.0
+- **Release:** https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0
 
-### OtterOffice (`v2.4.0`)
+### OtterOffice (`v2.5.0`)
 - **Purpose:** Offline desktop study guide for Microsoft Office, Access, Power BI, and Microsoft Fabric (independent project, not affiliated with or endorsed by Microsoft).
 - **Stack:** Tauri v2 + Rust (system WebView2).
-- **Features:** 32 guided modules (English translations for areas and modules), 930 daily challenges with balanced distractors and CI validation, spaced repetition by area, weak spots, timed mock exams (30 questions / 25 min) with Guided Study mode and history chart, keyboard shortcuts, offline 5×5 spreadsheet with safe no-eval formula engine, Excel/SQL/DAX lab, CSV importer with executable SQL queries, 42-entry searchable shortcut/formula sheet, JSON backup, printable personal study certificate, 10-language UI.
-- **Installer:** `OtterOffice_2.4.0_x64-setup.exe` · 2,957,460 bytes (2.82 MB)
-- **SHA-256 (Installer):** `388da060f69699a8a3a9986a3774d70e44b8c487893e09475752ad3d6fd1f063`
-- **Portable:** `OtterOffice.exe` · 9,460,224 bytes · SHA-256 `8cabbbb11adeb298e32d70ee0f2aedd4f9739368181fd5495a22f124cca74dae`
+- **Features:** 32 guided modules (English translations for areas and modules), global `Ctrl+K` command palette, per-area study heatmap, 930 daily challenges with balanced distractors and CI validation, spaced repetition by area, weak spots, timed mock exams (30 questions / 25 min) with Guided Study mode and history chart, keyboard shortcuts, offline 5×5 spreadsheet with safe no-eval formula engine, Excel/SQL/DAX lab, RFC 4180 CSV importer/exporter with executable SQL queries, offline SVG charts (bar/line with negative values below zero baseline, pie with notice, strict numeric parser), random practice datasets, 42-entry searchable shortcut/formula sheet, JSON backup, printable personal study certificate, 10-language UI, automated CI tests.
+- **Installer:** `OtterOffice_2.5.0_x64-setup.exe` · 2,967,407 bytes (2.83 MB)
+- **SHA-256 (Installer):** `502477713b7dc5715e7c7c7f12aeb78c6525bc93900b140f5777dd2ee4bc8ab8`
+- **Portable:** `OtterOffice.exe` · 9,474,048 bytes · SHA-256 `7136f5e012136f0c5634acd716c116c55d594b0173af6cf1cbec5378bb736fca`
 - **Integrity:** Minisign signature (`.sig`) + SHA-256
 - **Repository:** https://github.com/Kurobanyi/OtterOffice
-- **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.4.0
+- **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0
 
-### OtterSwiss (`v7.8.1`)
+### OtterSwiss (`v7.9.0`)
 - **Purpose:** Native Windows optimization, cleaning, diagnostics, 3D viewer/editor, and GPU/RIFE media player suite.
 - **Stack:** Native Win32 Rust + Dioxus 0.7 (`libmpv`, portable `VapourSynth R82`, `FFmpeg`, `rife-ncnn-vulkan`, `VapourSynth-RIFE-ncnn-Vulkan r9_mod_v33`).
-- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), OtterSwiss Player with GPU Oversample (`display-vdrop`), Live RIFE (VapourSynth, zero disk writes, `720p` cap, HDR safeguard, real-time `time-pos`/drop watchdog) and offline RIFE `.mkv` output, 10-language UI, JSON settings backup/import, WinGet manifest ready.
-- **GitHub Installer:** `OtterSwiss-Setup-v7.8.1.exe` · 164,050,562 bytes (156.45 MB) · SHA-256 `b8e7bd55e76b11654d5018052965c896d46ec3693bbb47eb00d1472d3c72fc28`
-- **Store Setup:** `OtterSwiss-Store-Setup-v7.8.1.exe` · 164,046,411 bytes (156.45 MB) · SHA-256 `4c68c0d9a1ad747a5d0b35013f28fac05cb85900463ad607565a4c8806b93fdd`
-- **Store ZIP:** `OtterSwiss-Store-v7.8.1-x64.zip` · 207,157,039 bytes (197.56 MB) · SHA-256 `956f85b951efa230a21fbcb2fce7bb05878d53cc10ecc1db07faf8480128fa25`
+- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), optional shared Otter Suite preferences profile (`%LOCALAPPDATA%\OtterSuite\prefs.json`), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), OtterSwiss Player with audio/subtitle track pickers, external `+ Sub`, local playback resume (`player_history.json`), GPU Oversample (`display-vdrop`), Live RIFE (VapourSynth, zero disk writes, `720p` cap, HDR safeguard, real-time `time-pos`/drop watchdog, built-in `Test RIFE` benchmark) and offline RIFE `.mkv` output, 10-language UI, JSON settings backup/import, WinGet manifest + submission script.
+- **GitHub Installer:** `OtterSwiss-Setup-v7.9.0.exe` · 164,074,480 bytes (156.47 MB) · SHA-256 `25c462c9b9cb038ee55836e8c19a99af25f429ccc7106da790d0e61392e52868`
+- **Store Setup:** `OtterSwiss-Store-Setup-v7.9.0.exe` · 164,063,626 bytes (156.46 MB) · SHA-256 `bab9b38dbddaf9785f46113b096d2c42f8e854f4f43de356f405467f8f4e8ef4`
+- **Store ZIP:** `OtterSwiss-Store-v7.9.0-x64.zip` · 207,201,220 bytes (197.60 MB) · SHA-256 `7c22cb597b8f942f4a8a01524de28b1180ea43b9b223e7d3fb176a7234bef8b8`
 - **Microsoft Store:** https://apps.microsoft.com/detail/9pnftq64v3kx
 - **Repository:** https://github.com/Kurobanyi/OtterSwiss
-- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1
+- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0
 
 ## Key Facts & Verification
 - **Dedicated App Pages:** https://ottersolutions.org/otterhtml/ · https://ottersolutions.org/otteroffice/ · https://ottersolutions.org/otterswiss/

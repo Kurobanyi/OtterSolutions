@@ -6,7 +6,31 @@
     <atom:link href="https://ottersolutions.org/releases.xml" rel="self" type="application/rss+xml" />
     <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 x64.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>OtterSwiss v7.9.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Selector de pistas de audio/subtítulos (aid/sid), carga de subtítulos externos (+ Sub) e historial local de reanudación (player_history.json) en OtterSwiss Player. · [Nuevo] Auto-prueba «Test RIFE» (RifeAutoTest) integrada en el reproductor: evalúa 1080p y 720p con el watchdog real antes de recomendar el mejor modo en vivo. · [Nuevo] Perfil compartido opcional de la suite Otter (%LOCALAPPDATA%\OtterSuite\prefs.json) en Configuración (10 idiomas), 6 README traducidos actualizados y script scripts/submit-winget.ps1.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.5.0</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Nuevo] Buscador global Ctrl+K, pestaña «Gráficos SVG» offline (barras, líneas y torta), exportación CSV RFC 4180, datasets aleatorios y calendario heatmap por área. · [Corrección] Parser numérico estricto (parseChartNumber) para comas/puntos decimales, miles y moneda; barras/líneas con negativos bajo línea de cero (torta los excluye con aviso); selección de columna numérica por defecto. · [Nuevo] Suite de pruebas automatizadas scripts/test-charts.mjs integrada en CI.</description>
+    </item>
+    <item>
+      <title>OtterHTML v1.8.0</title>
+      <link>https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterHTML</category>
+      <description>[Nuevo] Buscador global Ctrl+K, vista previa responsive (100 %, 1280, 768 y 375 px), exportación .zip pura (HTML/CSS/JS), retos en inglés y calendario heatmap local. · [Corrección] splitHtmlCssJs valida etiquetas reales &lt;link&gt;/&lt;script&gt;, respeta comentarios HTML y no extrae JSON-LD ni module; vista previa responsive renderiza anchos reales escalados con transform. · [Nuevo] Suite de pruebas automatizadas scripts/test-split-html.mjs integrada en CI.</description>
+    </item>
     <item>
       <title>OtterSwiss v7.8.1</title>
       <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1</link>

@@ -5,6 +5,7 @@ Todos los cambios notables del portal **OtterSolutions** (`ottersolutions.org`) 
 ## [Sin publicar]
 
 ### Agregado
+- **Sincronización con los nuevos lanzamientos de la suite (35 versiones totales):** publicados **OtterHTML `v1.8.0`**, **OtterOffice `v2.5.0`** y **OtterSwiss `v7.9.0`** con tamaños reales, hashes SHA-256 (instaladores, portables y paquetes Store), changelogs ES/EN, páginas dedicadas (`/otterhtml/`, `/otteroffice/`, `/otterswiss/`), feed RSS (`/releases.xml`), `sitemap.xml` y `llms.txt`.
 - **Páginas dedicadas por aplicación (`/otterhtml/`, `/otteroffice/`, `/otterswiss/`), feed RSS (`/releases.xml`), sección `#solucion-problemas` y sincronización en CI (`scripts/sync-releases.mjs`, `.github/workflows/sync-releases.yml`).**
 
 ### Corregido
