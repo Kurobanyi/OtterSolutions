@@ -6,7 +6,31 @@
     <atom:link href="https://ottersolutions.org/releases.xml" rel="self" type="application/rss+xml" />
     <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 x64.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>OtterSwiss v8.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Integrado OtterUnrar (0.2.0, Rust puro sin dependencias externas) como motor nativo para extraer archivos .rar (RAR 1.4, 1.5–4.x, 5.0/7.0 y SFX) sin compresión RAR. · [Nuevo] Reutilizada la misma mini ventana (MiniArchiveView) y flujo del archivador de .zip para .rar, incluyendo entrada en el menú contextual del Explorador y textos ES/EN.</description>
+    </item>
+    <item>
+      <title>OtterUnrar v1.0.0</title>
+      <link>https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterUnrar</category>
+      <description>[Nuevo] Primera versión estable publicada para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte completo de extracción RAR 1.4–7.0, SFX y volúmenes divididos. · [Nuevo] Motor integrado de forma nativa en OtterSwiss v8.0.0 para extraer archivos .rar con la misma ventana de .zip.</description>
+    </item>
+    <item>
+      <title>OtterUnrar v0.2.0</title>
+      <link>https://github.com/Kurobanyi/OtterUnrar/releases/tag/v0.2.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterUnrar/releases/tag/v0.2.0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterUnrar</category>
+      <description>[Nuevo] Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y optimización de BLAKE2sp y AES portable.</description>
+    </item>
     <item>
       <title>OtterSwiss v7.9.0</title>
       <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0</link>

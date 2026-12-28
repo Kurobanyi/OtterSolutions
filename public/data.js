@@ -267,40 +267,30 @@ window.OTTER_APPS = [
   {
     id: "OtterSwiss",
     name: "OtterSwiss",
-    shortDesc: "Mantenimiento, S.M.A.R.T., 3D y Player GPU",
-    tagline: "Suite de optimización, diagnóstico, 3D y multimedia",
+    shortDesc: "Mantenimiento, S.M.A.R.T., 3D, RAR y Player GPU",
+    tagline: "Suite de optimización, diagnóstico, archivos, 3D y multimedia",
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
-    runtime: "Rust nativo Win32 + Dioxus 0.7 (libmpv + VapourSynth + RIFE + FFmpeg)",
-    latestVersion: "v7.9.0",
-    latestDate: "2026-12-27",
-    assetName: "OtterSwiss-Setup-v7.9.0.exe",
-    assetSize: "156,47 MB (164.074.480 bytes)",
-    shortSize: "156,47 MB",
-    assetSha256: "25c462c9b9cb038ee55836e8c19a99af25f429ccc7106da790d0e61392e52868",
-    extraHashes: [
-      {
-        version: "v7.9.0",
-        assetName: "OtterSwiss-Store-Setup-v7.9.0.exe",
-        sha256: "bab9b38dbddaf9785f46113b096d2c42f8e854f4f43de356f405467f8f4e8ef4"
-      },
-      {
-        version: "v7.9.0",
-        assetName: "OtterSwiss-Store-v7.9.0-x64.zip",
-        sha256: "7c22cb597b8f942f4a8a01524de28b1180ea43b9b223e7d3fb176a7234bef8b8"
-      }
-    ],
+    runtime: "Rust nativo Win32 + Dioxus 0.7 (OtterUnrar + libmpv + VapourSynth + RIFE + FFmpeg)",
+    latestVersion: "v8.0.0",
+    latestDate: "2026-12-28",
+    assetName: "OtterSwiss-Setup-v8.0.0.exe",
+    assetSize: "Pendiente de publicación en GitHub Actions",
+    shortSize: "—",
+    assetSha256: "Pendiente (se sincroniza al terminar el workflow release v8.0.0)",
+    extraHashes: [],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v7.9.0/OtterSwiss-Setup-v7.9.0.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v8.0.0/OtterSwiss-Setup-v8.0.0.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
     summary:
-      "Herramienta nativa en Win32 con optimización transaccional y rollback, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE en vivo.",
+      "Herramienta nativa en Win32 con optimización transaccional y rollback, extracción nativa de archivos .rar mediante OtterUnrar (reutilizando la ventana de .zip), perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE en vivo.",
     highlights: [
+      "Extracción nativa de archivos .rar (RAR 1.4–7.0 y SFX) vía OtterUnrar en la misma ventana que .zip",
       "Optimización transaccional con respaldo atómico (backup.json) y rollback",
       "Perfiles rápidos en Herramientas (limpieza, energía, reporte) e historial/deshacer",
       "Buscador global Ctrl+K con Hub de la suite Otter y perfil compartido opcional (OtterSuite\\prefs.json)",
@@ -310,10 +300,19 @@ window.OTTER_APPS = [
     ],
     quickstart: [
       "Instala desde GitHub o Microsoft Store (funciona tanto en Program Files como por usuario).",
-      "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter.",
-      "En OtterSwiss Player, cambia pistas de audio/subtítulos, ejecuta Test RIFE para evaluar 1080p frente a 720p en vivo o alterna SmoothMotion con I."
+      "Usa el menú contextual «Extraer aquí con OtterSwiss» en archivos .zip o .rar para abrir la misma mini ventana de extracción.",
+      "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter."
     ],
     changelog: [
+      {
+        version: "v8.0.0",
+        date: "2026-12-28",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0",
+        items: [
+          { type: "Nuevo", text: "Integrado OtterUnrar (0.2.0, Rust puro sin dependencias externas) como motor nativo para extraer archivos .rar (RAR 1.4, 1.5–4.x, 5.0/7.0 y SFX) sin compresión RAR." },
+          { type: "Nuevo", text: "Reutilizada la misma mini ventana (MiniArchiveView) y flujo del archivador de .zip para .rar, incluyendo entrada en el menú contextual del Explorador y textos ES/EN." }
+        ]
+      },
       {
         version: "v7.9.0",
         date: "2026-12-27",
@@ -462,6 +461,84 @@ window.OTTER_APPS = [
         url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.0.0",
         items: [
           { type: "Nuevo", text: "Doble edición compilada por separado: GitHub (con autoactualizador) y Microsoft Store (canal oficial MSIX)." }
+        ]
+      }
+    ]
+  },
+  {
+    id: "OtterUnrar",
+    name: "OtterUnrar",
+    shortDesc: "Descompresor RAR 1.4–7.0 nativo en Rust puro",
+    tagline: "Port en Rust puro de UnRAR 7.2.4 (solo lectura y descompresión)",
+    logo: "/img/ottersolutions.png",
+    platform: "Windows / Linux / macOS (x64 y ARM64)",
+    runtime: "Rust nativo (CLI multiplataforma y motor embebido en OtterSwiss v8.0+)",
+    latestVersion: "v1.0.0",
+    latestDate: "2026-12-28",
+    assetName: "OtterUnrar-Windows-X64.zip",
+    assetSize: "0,44 MB (462.314 bytes)",
+    shortSize: "0,44 MB",
+    assetSha256: "c8b003d4b5cade738b4f4b913335d376ec23a317879e3de4798d0d0a4606c1d1",
+    extraHashes: [
+      {
+        version: "v1.0.0",
+        assetName: "OtterUnrar-Linux-X64.zip",
+        sha256: "8122f6b385ba473468965a16dfed09a2f2843d24a8ae4c9baddddc5ccce3c027"
+      },
+      {
+        version: "v1.0.0",
+        assetName: "OtterUnrar-Linux-ARM64.zip",
+        sha256: "a3533c9b50a468cde561d26f944e357e6bea3c5b372c6b26eb2ed51eb14ca55f"
+      },
+      {
+        version: "v1.0.0",
+        assetName: "OtterUnrar-macOS-X64.zip",
+        sha256: "ee15706b5d2d797d204db33ecc5c5fd3f51b5a583a3d5d8f323076d2ccd2e306"
+      },
+      {
+        version: "v1.0.0",
+        assetName: "OtterUnrar-macOS-ARM64.zip",
+        sha256: "1c5f90371a4bd6525625646170e8590ad8f4dfc19889227681919c8bef9e0fea"
+      }
+    ],
+    verificationMethod: "SHA-256 (GitHub Releases)",
+    repoUrl: "https://github.com/Kurobanyi/OtterUnrar",
+    releasesUrl: "https://github.com/Kurobanyi/OtterUnrar/releases",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterUnrar/releases/download/v1.0.0/OtterUnrar-Windows-X64.zip",
+    storeStatus: "none",
+    storeUrl: null,
+    license: "UnRAR (solo lectura/descompresión)",
+    summary:
+      "Port en Rust puro del descompresor UnRAR 7.2.4 enfocado únicamente en lectura, verificación y extracción de archivos RAR (sin compresión RAR). Disponible como CLI multiplataforma y embebido de forma nativa en OtterSwiss v8.0.0+.",
+    highlights: [
+      "Compatibilidad con RAR 1.4, 1.5–4.x, 5.0/7.0, archivos sólidos, multivolumen y SFX",
+      "Descompresores LZ/Huffman, PPMd seguro sin unsafe y filtros VM estándar RAR3",
+      "Verificación CRC-32 y BLAKE2sp (serial y paralelo) y soporte de cifrado (-p / -hp)",
+      "Protección contra path traversal, enlaces inseguros y límites de recursos",
+      "Binarios ligeros (~0,5 MB) para Windows x64, Linux x64/ARM64 y macOS x64/ARM64"
+    ],
+    quickstart: [
+      "Descarga el paquete ZIP para tu plataforma y verifica su SHA-256 si lo deseas.",
+      "Ejecuta `OtterUnrar l archivo.rar` para listar, `t` para verificar o `x archivo.rar destino/` para extraer.",
+      "En Windows también viene integrado de forma nativa dentro de OtterSwiss v8.0.0+."
+    ],
+    changelog: [
+      {
+        version: "v1.0.0",
+        date: "2026-12-28",
+        url: "https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0",
+        items: [
+          { type: "Nuevo", text: "Primera versión estable publicada para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte completo de extracción RAR 1.4–7.0, SFX y volúmenes divididos." },
+          { type: "Nuevo", text: "Motor integrado de forma nativa en OtterSwiss v8.0.0 para extraer archivos .rar con la misma ventana de .zip." }
+        ]
+      },
+      {
+        version: "v0.2.0",
+        date: "2026-12-28",
+        url: "https://github.com/Kurobanyi/OtterUnrar/releases/tag/v0.2.0",
+        items: [
+          { type: "Nuevo", text: "Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y optimización de BLAKE2sp y AES portable." }
         ]
       }
     ]
