@@ -275,10 +275,21 @@ window.OTTER_APPS = [
     latestVersion: "v8.0.0",
     latestDate: "2026-12-28",
     assetName: "OtterSwiss-Setup-v8.0.0.exe",
-    assetSize: "Pendiente de publicación en GitHub Actions",
-    shortSize: "—",
-    assetSha256: "Pendiente (se sincroniza al terminar el workflow release v8.0.0)",
-    extraHashes: [],
+    assetSize: "156,55 MB (164.149.329 bytes)",
+    shortSize: "156,55 MB",
+    assetSha256: "f5a2a0fbfab7d86e3ff0e2030c494f83986f58bbc6508e19c5d53461eeade612",
+    extraHashes: [
+      {
+        version: "v8.0.0",
+        assetName: "OtterSwiss-Store-Setup-v8.0.0.exe",
+        sha256: "cdd93633b8c57651a13b1d3d1c5822824b3a67c9d033d40e9520493a2af14b1c"
+      },
+      {
+        version: "v8.0.0",
+        assetName: "OtterSwiss-Store-v8.0.0-x64.zip",
+        sha256: "a4da56f04c3f236d53deb9a157b7876a4442719a422c832904ab2ce261611293"
+      }
+    ],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
