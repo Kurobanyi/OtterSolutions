@@ -157,6 +157,9 @@ window.OTTER_APPS_EN = {
         "Press Ctrl+K to jump straight to any tool, quick profile, or Otter suite app."
       ],
       changelog: {
+        "v8.0.1": [
+          "Explorer context menu for .rar and other archives (.zip, .rar, .7z, .tar, .tar.gz, .tgz): registered by default in the Inno Setup installer (archivemenu task) and fixed is_installed_in_hive to detect outdated menus after upgrading from v7.x."
+        ],
         "v8.0.0": [
           "Integrated OtterUnrar (0.2.0, pure Rust with zero external dependencies) natively to extract .rar archives (RAR 1.4, 1.5–4.x, 5.0/7.0, and SFX) without RAR compression.",
           "Reused the existing .zip mini extraction window (MiniArchiveView) and archiver workflow for .rar, including Explorer context menu integration and ES/EN strings."

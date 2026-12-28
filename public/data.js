@@ -272,29 +272,29 @@ window.OTTER_APPS = [
     logo: "/img/otterswiss.png?v=12",
     platform: "Windows 10 / 11 (x64)",
     runtime: "Rust nativo Win32 + Dioxus 0.7 (OtterUnrar + libmpv + VapourSynth + RIFE + FFmpeg)",
-    latestVersion: "v8.0.0",
+    latestVersion: "v8.0.1",
     latestDate: "2026-12-28",
-    assetName: "OtterSwiss-Setup-v8.0.0.exe",
-    assetSize: "156,55 MB (164.149.329 bytes)",
-    shortSize: "156,55 MB",
-    assetSha256: "f5a2a0fbfab7d86e3ff0e2030c494f83986f58bbc6508e19c5d53461eeade612",
+    assetName: "OtterSwiss-Setup-v8.0.1.exe",
+    assetSize: "156,56 MB (164.165.241 bytes)",
+    shortSize: "156,56 MB",
+    assetSha256: "b68ea79a69958a0bd78158a0fd9840886c0fe76e7a41a536733f4b0d49da875e",
     extraHashes: [
       {
-        version: "v8.0.0",
-        assetName: "OtterSwiss-Store-Setup-v8.0.0.exe",
-        sha256: "cdd93633b8c57651a13b1d3d1c5822824b3a67c9d033d40e9520493a2af14b1c"
+        version: "v8.0.1",
+        assetName: "OtterSwiss-Store-Setup-v8.0.1.exe",
+        sha256: "0af2e74bfec5c414d01e3a31b732a397c24028474a05480c3890d52e5345f181"
       },
       {
-        version: "v8.0.0",
-        assetName: "OtterSwiss-Store-v8.0.0-x64.zip",
-        sha256: "a4da56f04c3f236d53deb9a157b7876a4442719a422c832904ab2ce261611293"
+        version: "v8.0.1",
+        assetName: "OtterSwiss-Store-v8.0.1-x64.zip",
+        sha256: "681e5d5a697b50750c89ed34406e0059ca80d628cb673865ae886455170fa779"
       }
     ],
     verificationMethod: "SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)",
     repoUrl: "https://github.com/Kurobanyi/OtterSwiss",
     releasesUrl: "https://github.com/Kurobanyi/OtterSwiss/releases",
-    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0",
-    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v8.0.0/OtterSwiss-Setup-v8.0.0.exe",
+    latestReleaseUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.1",
+    latestDownloadUrl: "https://github.com/Kurobanyi/OtterSwiss/releases/download/v8.0.1/OtterSwiss-Setup-v8.0.1.exe",
     storeStatus: "available",
     storeUrl: "https://apps.microsoft.com/detail/9pnftq64v3kx",
     license: "MIT",
@@ -315,6 +315,14 @@ window.OTTER_APPS = [
       "Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter."
     ],
     changelog: [
+      {
+        version: "v8.0.1",
+        date: "2026-12-28",
+        url: "https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.1",
+        items: [
+          { type: "Corrección", text: "Menú contextual para .rar y demás comprimidos (.zip, .rar, .7z, .tar, .tar.gz, .tgz): agregado al instalador Inno Setup (tarea archivemenu activa por defecto) y corregido is_installed_in_hive para detectar menús desactualizados al migrar desde v7.x." }
+        ]
+      },
       {
         version: "v8.0.0",
         date: "2026-12-28",

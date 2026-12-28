@@ -8,6 +8,14 @@
     <language>es</language>
     <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
+      <title>OtterSwiss v8.0.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.1</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Corrección] Menú contextual para .rar y demás comprimidos (.zip, .rar, .7z, .tar, .tar.gz, .tgz): agregado al instalador Inno Setup (tarea archivemenu activa por defecto) y corregido is_installed_in_hive para detectar menús desactualizados al migrar desde v7.x.</description>
+    </item>
+    <item>
       <title>OtterSwiss v8.0.0</title>
       <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0</link>
       <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0</guid>
