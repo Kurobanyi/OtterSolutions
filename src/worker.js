@@ -1,4 +1,4 @@
-const REPOS = ["OtterHTML", "OtterOffice", "OtterSwiss"];
+const REPOS = ["OtterHTML", "OtterOffice", "OtterSwiss", "OtterUnrar"];
 const CACHE_TTL_SECONDS = 600;
 
 const SECURITY_HEADERS = {
@@ -74,21 +74,24 @@ function pickPrimaryInstaller(assets, repo) {
       /setup.*\.exe$/i.test(a.name) &&
       !/store-setup/i.test(a.name)
   );
-  const exe =
+  const primary =
     setup ||
-    assets.find((a) => a && typeof a.name === "string" && /\.exe$/i.test(a.name));
-  if (!exe) return null;
+    assets.find((a) => a && typeof a.name === "string" && /\.exe$/i.test(a.name)) ||
+    assets.find(
+      (a) => a && typeof a.name === "string" && /windows-x64.*\.(tar\.gz|zip)$/i.test(a.name)
+    );
+  if (!primary) return null;
 
-  const sha256 = extractSha256(exe.digest);
+  const sha256 = extractSha256(primary.digest);
   const url =
-    typeof exe.browser_download_url === "string" &&
-    exe.browser_download_url.startsWith(`https://github.com/Kurobanyi/${repo}/releases/download/`)
-      ? exe.browser_download_url
+    typeof primary.browser_download_url === "string" &&
+    primary.browser_download_url.startsWith(`https://github.com/Kurobanyi/${repo}/releases/download/`)
+      ? primary.browser_download_url
       : "";
 
   return {
-    assetName: exe.name.slice(0, 80),
-    assetSize: formatSizeEs(exe.size),
+    assetName: primary.name.slice(0, 80),
+    assetSize: formatSizeEs(primary.size),
     assetSha256: sha256,
     digest: sha256 ? `sha256:${sha256}` : "",
     downloadUrl: url,

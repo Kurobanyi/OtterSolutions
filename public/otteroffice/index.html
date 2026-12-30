@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
     <title>OtterOffice v2.5.1 — Descarga oficial | OtterSolutions</title>
-    <meta name="description" content="OtterOffice v2.5.1 para Windows 10/11 x64 (MIT): Guía de estudio local para Office, Access y Power BI &amp; Fabric con 32 módulos, laboratorio offline de Excel/SQL/DAX con gráficos SVG y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign." />
+    <meta name="description" content="OtterOffice v2.5.1 (Windows 10 / 11 (x64), licencia MIT): Guía de estudio local para Office, Access y Power BI &amp; Fabric con 32 módulos, laboratorio offline de Excel/SQL/DAX con gráficos SVG y 930 retos diarios. Funciona sin internet para estudiar; se conecta a GitHub Releases solo para buscar actualizaciones firmadas con Minisign." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://ottersolutions.org/otteroffice/" />
     <link rel="alternate" type="application/rss+xml" title="OtterSolutions Releases" href="https://ottersolutions.org/releases.xml" />
@@ -23,7 +23,7 @@
   "@type": "SoftwareApplication",
   "name": "OtterOffice",
   "applicationCategory": "EducationalApplication",
-  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "operatingSystem": "Windows 10 / 11 (x64)",
   "softwareVersion": "2.5.1",
   "fileSize": "2.85 MB",
   "license": "https://opensource.org/licenses/MIT",
@@ -59,6 +59,7 @@
           <a class="nav-link" href="/otterhtml/">OtterHTML</a>
           <a class="nav-link" href="/otteroffice/">OtterOffice</a>
           <a class="nav-link" href="/otterswiss/">OtterSwiss</a>
+          <a class="nav-link" href="/otterunrar/">OtterUnrar</a>
           <a class="nav-link" href="/#verificar">Verificar SHA-256</a>
           <a class="nav-link" href="/releases.xml">RSS</a>
         </nav>
@@ -74,7 +75,7 @@
               <div>
                 <div class="dossier-ver"><a href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.1" target="_blank" rel="noopener noreferrer">v2.5.1</a></div>
                 <div class="dossier-date">2026-12-29</div>
-                <div class="dossier-license">Licencia MIT · x64</div>
+                <div class="dossier-license">Licencia MIT</div>
               </div>
             </div>
             <div class="dossier-body">
@@ -107,7 +108,7 @@
                 <li>Laboratorio offline: hoja 5×5, SQL (Access), DAX (Power BI), CSV RFC 4180 y gráficos SVG con negativos</li>
                 <li>Hoja de referencia rápida buscable con 42 atajos/fórmulas y botón Copiar</li>
                 <li>32 módulos guiados y 930 retos mezclados con distractores equilibrados y pruebas en CI</li>
-                <li>Notas/marcadores por pregunta, respaldo JSON y constancia HTML imprimible</li>
+                <li>Diálogos nativos de Windows para exportar/importar progreso JSON + constancia HTML imprimible</li>
                 <li>Interfaz en 10 idiomas y enlaces oficiales MOS, PL-900, PL-300, DP-600 y DP-700 (dic. 2026)</li>
               </ul>
               <div class="dossier-actions">
@@ -136,6 +137,14 @@
             <p>Historial reciente con enlace directo a GitHub Releases y feed <a href="/releases.xml">RSS</a>.</p>
           </div>
           <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-head">
+                <div class="timeline-title"><strong>OtterOffice</strong> <span class="ver-badge">v2.5.1</span></div>
+                <time class="timeline-date" datetime="2026-12-29">2026-12-29</time>
+              </div>
+              <ul class="timeline-changes"><li><strong>Corrección:</strong> Diálogos nativos de Windows (SaveFileDialog / OpenFileDialog) para exportar e importar progreso JSON hasta 10 MB en Tauri v2, conservando fallback en navegador.</li><li><strong>Corrección:</strong> Apertura nativa segura de enlaces oficiales de certificaciones (learn.microsoft.com) y reportes en GitHub Issues mediante open_external_url.</li></ul>
+              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.1" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
+            </article>
             <article class="timeline-item">
               <div class="timeline-head">
                 <div class="timeline-title"><strong>OtterOffice</strong> <span class="ver-badge">v2.5.0</span></div>
@@ -168,14 +177,6 @@
               <ul class="timeline-changes"><li><strong>Nuevo:</strong> Simulacro de certificación cronometrado por área (30 preguntas · 25 min) con desglose por tema y repaso solo de errores.</li><li><strong>Nuevo:</strong> Laboratorio offline con 6 ejercicios de fórmulas Excel (ES/EN), 5 consultas SQL (Access) y hoja buscable de 42 atajos/fórmulas con botón Copiar.</li><li><strong>Nuevo:</strong> Notas personales y marcadores por pregunta guardados por área en respaldo JSON.</li></ul>
               <a class="timeline-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.2.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
             </article>
-            <article class="timeline-item">
-              <div class="timeline-head">
-                <div class="timeline-title"><strong>OtterOffice</strong> <span class="ver-badge">v2.1.0</span></div>
-                <time class="timeline-date" datetime="2026-12-25">2026-12-25</time>
-              </div>
-              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Respaldo local JSON (exportar/importar), repaso de errores por área (0→1→2), puntos débiles y constancia HTML personal imprimible (sin logos de Microsoft).</li><li><strong>Mejora:</strong> Opciones mezcladas con mulberry32 conservando índice original, 3.021 distractores reescritos a mano por tema y validador CI estricto (largo, corto y finales repetidos).</li><li><strong>Nuevo:</strong> Enlace para reportar errores en preguntas vía GitHub Issues, fecha de verificación de certificaciones (dic. 2026), logo PNG transparente y CSP en Tauri.</li></ul>
-              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
-            </article>
           </div>
         </div>
       </section>
@@ -187,7 +188,7 @@
           <img src="/img/ottersolutions.png?v=12" alt="" width="26" height="26" class="brand-mark" />
           <div>
             <div class="footer-name">OtterSolutions</div>
-            <div class="footer-note">Código abierto bajo licencia MIT · No afiliado con Microsoft</div>
+            <div class="footer-note">Código abierto · No afiliado con Microsoft</div>
           </div>
         </div>
         <div class="footer-links">
@@ -195,6 +196,7 @@
           <a href="/otterhtml/">OtterHTML</a>
           <a href="/otteroffice/">OtterOffice</a>
           <a href="/otterswiss/">OtterSwiss</a>
+          <a href="/otterunrar/">OtterUnrar</a>
           <a href="/releases.xml">RSS</a>
         </div>
       </div>

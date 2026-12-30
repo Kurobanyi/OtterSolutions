@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
-    <title>OtterUnrar v1.0.0 — Descarga oficial | OtterSolutions</title>
-    <meta name="description" content="OtterUnrar v1.0.0 para Windows 10/11 x64 (MIT): Port en Rust puro del descompresor UnRAR 7.2.4 enfocado únicamente en lectura, verificación y extracción de archivos RAR (sin compresión RAR). Disponible como CLI multiplataforma y embebido de forma nativa en OtterSwiss v8.0.0+." />
+    <title>OtterUnrar v1.1.0 — Descarga oficial | OtterSolutions</title>
+    <meta name="description" content="OtterUnrar v1.1.0 (Windows / Linux / macOS (x64 y ARM64), licencia UnRAR (solo lectura/descompresión)): Port en Rust del descompresor UnRAR 7.2.4 enfocado únicamente en lectura, verificación y extracción de archivos RAR (sin compresión RAR), con aceleración SIMD/criptográfica opcional (AES-NI/ARMv8, CRC32, SHA-2 y BLAKE2sp). Disponible como CLI multiplataforma y embebido de forma nativa en OtterSwiss v8.0+." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://ottersolutions.org/otterunrar/" />
     <link rel="alternate" type="application/rss+xml" title="OtterSolutions Releases" href="https://ottersolutions.org/releases.xml" />
-    <meta property="og:title" content="OtterUnrar v1.0.0 | OtterSolutions" />
+    <meta property="og:title" content="OtterUnrar v1.1.0 | OtterSolutions" />
     <meta property="og:description" content="Port en Rust puro de UnRAR 7.2.4 (solo lectura y descompresión) · 0,44 MB · SHA-256 verificado." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ottersolutions.org/otterunrar/" />
-    <meta property="og:image" content="https://ottersolutions.org/img/ottersolutions.png" />
+    <meta property="og:image" content="https://ottersolutions.org/img/otterunrar.png?v=12" />
     <link rel="icon" type="image/png" href="/img/ottersolutions-64.png?v=12" />
     <link rel="stylesheet" href="/styles.css?v=17" />
     <script src="/theme-init.js?v=12"></script>
@@ -22,14 +22,14 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "OtterUnrar",
-  "applicationCategory": "EducationalApplication",
-  "operatingSystem": "Windows 10, Windows 11 (x64)",
-  "softwareVersion": "1.0.0",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows / Linux / macOS (x64 y ARM64)",
+  "softwareVersion": "1.1.0",
   "fileSize": "0.44 MB",
-  "license": "https://opensource.org/licenses/MIT",
+  "license": "https://github.com/Kurobanyi/OtterUnrar/blob/main/LICENSE",
   "url": "https://ottersolutions.org/otterunrar/",
-  "downloadUrl": "https://github.com/Kurobanyi/OtterUnrar/releases/download/v1.0.0/OtterUnrar-Windows-X64.zip",
-  "releaseNotes": "https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0",
+  "downloadUrl": "https://github.com/Kurobanyi/OtterUnrar/releases/download/v1.1.0/OtterUnrar-Windows-X64.tar.gz",
+  "releaseNotes": "https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0",
   "codeRepository": "https://github.com/Kurobanyi/OtterUnrar",
   "offers": {
     "@type": "Offer",
@@ -59,6 +59,7 @@
           <a class="nav-link" href="/otterhtml/">OtterHTML</a>
           <a class="nav-link" href="/otteroffice/">OtterOffice</a>
           <a class="nav-link" href="/otterswiss/">OtterSwiss</a>
+          <a class="nav-link" href="/otterunrar/">OtterUnrar</a>
           <a class="nav-link" href="/#verificar">Verificar SHA-256</a>
           <a class="nav-link" href="/releases.xml">RSS</a>
         </nav>
@@ -70,11 +71,11 @@
         <div class="container">
           <article class="app-dossier">
             <div class="dossier-rail">
-              <img class="dossier-logo" src="/img/ottersolutions.png" alt="Logo de OtterUnrar" width="116" height="116" />
+              <img class="dossier-logo" src="/img/otterunrar.png?v=12" alt="Logo de OtterUnrar" width="116" height="116" />
               <div>
-                <div class="dossier-ver"><a href="https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">v1.0.0</a></div>
-                <div class="dossier-date">2026-12-28</div>
-                <div class="dossier-license">Licencia UnRAR (solo lectura/descompresión) · x64</div>
+                <div class="dossier-ver"><a href="https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">v1.1.0</a></div>
+                <div class="dossier-date">2026-12-30</div>
+                <div class="dossier-license">Licencia UnRAR (solo lectura/descompresión)</div>
               </div>
             </div>
             <div class="dossier-body">
@@ -82,20 +83,20 @@
                 <h1>OtterUnrar</h1>
                 <span class="dossier-tagline">Port en Rust puro de UnRAR 7.2.4 (solo lectura y descompresión)</span>
               </div>
-              <p class="dossier-summary">Port en Rust puro del descompresor UnRAR 7.2.4 enfocado únicamente en lectura, verificación y extracción de archivos RAR (sin compresión RAR). Disponible como CLI multiplataforma y embebido de forma nativa en OtterSwiss v8.0.0+.</p>
+              <p class="dossier-summary">Port en Rust del descompresor UnRAR 7.2.4 enfocado únicamente en lectura, verificación y extracción de archivos RAR (sin compresión RAR), con aceleración SIMD/criptográfica opcional (AES-NI/ARMv8, CRC32, SHA-2 y BLAKE2sp). Disponible como CLI multiplataforma y embebido de forma nativa en OtterSwiss v8.0+.</p>
               <table class="spec-table" aria-label="Especificaciones técnicas de OtterUnrar">
                 <tbody>
-                  <tr><th>Motor / Plataforma</th><td>Rust nativo (CLI multiplataforma y motor embebido en OtterSwiss v8.0+) · Windows / Linux / macOS (x64 y ARM64)</td></tr>
-                  <tr><th>Instalador</th><td><code>OtterUnrar-Windows-X64.zip</code> · 0,44 MB (462.314 bytes)</td></tr>
-                  <tr><th>Integridad</th><td>SHA-256 (GitHub Releases)</td></tr>
+                  <tr><th>Motor / Plataforma</th><td>Rust nativo con aceleración SIMD/AES (CLI multiplataforma y motor en OtterSwiss v8.0+) · Windows / Linux / macOS (x64 y ARM64)</td></tr>
+                  <tr><th>Paquete principal</th><td><code>OtterUnrar-Windows-X64.tar.gz</code> · 0,44 MB (466.049 bytes)</td></tr>
+                  <tr><th>Integridad</th><td>SHA-256 + SHA256SUMS (GitHub Releases)</td></tr>
                   <tr>
                     <th>SHA-256</th>
                     <td>
                       <div class="hash-cell">
-                        <code class="integrity-hash">c8b003d4b5cade738b4f4b913335d376ec23a317879e3de4798d0d0a4606c1d1</code>
+                        <code class="integrity-hash">ce7ce85b9a5e4724b7348b6bb8126d0eb4a4e93d93b758db18e2a83452ccce34</code>
                         <div class="hash-actions">
-                          <button type="button" class="btn-copy-hash" data-copy-hash="c8b003d4b5cade738b4f4b913335d376ec23a317879e3de4798d0d0a4606c1d1" aria-live="polite">Copiar SHA-256</button>
-                          <button type="button" class="btn-copy-cmd" data-copy-cmd="Get-FileHash .\OtterUnrar-Windows-X64.zip -Algorithm SHA256" aria-live="polite">Copiar Get-FileHash</button>
+                          <button type="button" class="btn-copy-hash" data-copy-hash="ce7ce85b9a5e4724b7348b6bb8126d0eb4a4e93d93b758db18e2a83452ccce34" aria-live="polite">Copiar SHA-256</button>
+                          <button type="button" class="btn-copy-cmd" data-copy-cmd="Get-FileHash .\OtterUnrar-Windows-X64.tar.gz -Algorithm SHA256" aria-live="polite">Copiar Get-FileHash</button>
                         </div>
                       </div>
                     </td>
@@ -104,13 +105,13 @@
               </table>
               <ul class="dossier-features">
                 <li>Compatibilidad con RAR 1.4, 1.5–4.x, 5.0/7.0, archivos sólidos, multivolumen y SFX</li>
-                <li>Descompresores LZ/Huffman, PPMd seguro sin unsafe y filtros VM estándar RAR3</li>
-                <li>Verificación CRC-32 y BLAKE2sp (serial y paralelo) y soporte de cifrado (-p / -hp)</li>
-                <li>Protección contra path traversal, enlaces inseguros y límites de recursos</li>
+                <li>Aceleración SIMD y criptográfica (AES, CBC, CRC32, SHA-2 y BLAKE2sp) más modo portable sin dependencias</li>
+                <li>Descompresores LZ/Huffman, PPMd seguro sin unsafe, filtros VM RAR3 y cifrado (-p / -hp)</li>
+                <li>Protección contra path traversal, enlaces inseguros y límites estrictos de memoria/disco</li>
                 <li>Binarios ligeros (~0,5 MB) para Windows x64, Linux x64/ARM64 y macOS x64/ARM64</li>
               </ul>
               <div class="dossier-actions">
-                <a class="btn btn-md btn-primary" href="https://github.com/Kurobanyi/OtterUnrar/releases/download/v1.0.0/OtterUnrar-Windows-X64.zip" target="_blank" rel="noopener noreferrer">Descargar instalador</a>
+                <a class="btn btn-md btn-primary" href="https://github.com/Kurobanyi/OtterUnrar/releases/download/v1.1.0/OtterUnrar-Windows-X64.tar.gz" target="_blank" rel="noopener noreferrer">Descargar paquete</a>
 
                 <a class="btn btn-md btn-outline" href="https://github.com/Kurobanyi/OtterUnrar" target="_blank" rel="noopener noreferrer">Ver código en GitHub</a>
                 <a class="btn btn-md btn-outline" href="/#verificar">Verificar archivo</a>
@@ -118,9 +119,9 @@
               <details class="quickstart-guide" open>
                 <summary>Guía corta de primer uso</summary>
                 <ol>
-                <li>Descarga el paquete ZIP para tu plataforma y verifica su SHA-256 si lo deseas.</li>
-                <li>Ejecuta `OtterUnrar l archivo.rar` para listar, `t` para verificar o `x archivo.rar destino/` para extraer.</li>
-                <li>En Windows también viene integrado de forma nativa dentro de OtterSwiss v8.0.0+.</li>
+                <li>Descarga el paquete .tar.gz para tu plataforma y verifica su SHA-256 frente a SHA256SUMS.</li>
+                <li>Ejecuta `OtterUnrar l archivo.rar` para listar, `t -mt4` para verificar en paralelo o `x archivo.rar destino/` para extraer.</li>
+                <li>En Windows también viene integrado de forma nativa dentro de OtterSwiss v8.2.0+.</li>
                 </ol>
               </details>
             </div>
@@ -137,10 +138,18 @@
           <div class="timeline">
             <article class="timeline-item">
               <div class="timeline-head">
+                <div class="timeline-title"><strong>OtterUnrar</strong> <span class="ver-badge">v1.1.0</span></div>
+                <time class="timeline-date" datetime="2026-12-30">2026-12-30</time>
+              </div>
+              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Publicación de los 5 binarios oficiales (Windows x64, Linux x64/ARM64 y macOS x64/ARM64) con archivo SHA256SUMS verificado, logo oficial e historial CHANGELOG.md unificado.</li><li><strong>Docs:</strong> Añadida atribución explícita Apache-2.0 para rars-crypto en THIRD-PARTY-NOTICES.txt junto con avisos completos de dependencias aceleradas.</li></ul>
+              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-head">
                 <div class="timeline-title"><strong>OtterUnrar</strong> <span class="ver-badge">v1.0.0</span></div>
                 <time class="timeline-date" datetime="2026-12-28">2026-12-28</time>
               </div>
-              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Primera versión estable publicada para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte completo de extracción RAR 1.4–7.0, SFX y volúmenes divididos.</li><li><strong>Nuevo:</strong> Motor integrado de forma nativa en OtterSwiss v8.0.0 para extraer archivos .rar con la misma ventana de .zip.</li></ul>
+              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Primera versión estable para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte de extracción RAR 1.4–7.0, SFX, entradas de tamaño desconocido, nombres UTF-16 RAR3 y volúmenes divididos.</li><li><strong>Nuevo:</strong> Motor integrado de forma nativa en OtterSwiss v8.0+ para extraer archivos .rar con la misma ventana de .zip.</li></ul>
               <a class="timeline-link" href="https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
             </article>
             <article class="timeline-item">
@@ -148,7 +157,7 @@
                 <div class="timeline-title"><strong>OtterUnrar</strong> <span class="ver-badge">v0.2.0</span></div>
                 <time class="timeline-date" datetime="2026-12-28">2026-12-28</time>
               </div>
-              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y optimización de BLAKE2sp y AES portable.</li></ul>
+              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y aceleración opcional SIMD/AES.</li></ul>
               <a class="timeline-link" href="https://github.com/Kurobanyi/OtterUnrar/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
             </article>
           </div>
@@ -162,7 +171,7 @@
           <img src="/img/ottersolutions.png?v=12" alt="" width="26" height="26" class="brand-mark" />
           <div>
             <div class="footer-name">OtterSolutions</div>
-            <div class="footer-note">Código abierto bajo licencia MIT · No afiliado con Microsoft</div>
+            <div class="footer-note">Código abierto · No afiliado con Microsoft</div>
           </div>
         </div>
         <div class="footer-links">
@@ -170,6 +179,7 @@
           <a href="/otterhtml/">OtterHTML</a>
           <a href="/otteroffice/">OtterOffice</a>
           <a href="/otterswiss/">OtterSwiss</a>
+          <a href="/otterunrar/">OtterUnrar</a>
           <a href="/releases.xml">RSS</a>
         </div>
       </div>

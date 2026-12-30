@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
     <title>OtterSwiss v8.2.0 — Descarga oficial | OtterSolutions</title>
-    <meta name="description" content="OtterSwiss v8.2.0 para Windows 10/11 x64 (MIT): Herramienta nativa en Win32 con optimización transaccional y rollback, extracción nativa de archivos .rar mediante OtterUnrar (reutilizando la ventana de .zip), perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE en vivo." />
+    <meta name="description" content="OtterSwiss v8.2.0 (Windows 10 / 11 (x64), licencia MIT): Herramienta nativa en Win32 con optimización transaccional y rollback, extracción paralela y cifrada (-p / -hp) de archivos .rar mediante OtterUnrar con aceleración SIMD/AES, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE 4.17 Lite + FSR Vulkan en vivo." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://ottersolutions.org/otterswiss/" />
     <link rel="alternate" type="application/rss+xml" title="OtterSolutions Releases" href="https://ottersolutions.org/releases.xml" />
@@ -23,7 +23,7 @@
   "@type": "SoftwareApplication",
   "name": "OtterSwiss",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "operatingSystem": "Windows 10 / 11 (x64)",
   "softwareVersion": "8.2.0",
   "fileSize": "153.80 MB",
   "license": "https://opensource.org/licenses/MIT",
@@ -59,6 +59,7 @@
           <a class="nav-link" href="/otterhtml/">OtterHTML</a>
           <a class="nav-link" href="/otteroffice/">OtterOffice</a>
           <a class="nav-link" href="/otterswiss/">OtterSwiss</a>
+          <a class="nav-link" href="/otterunrar/">OtterUnrar</a>
           <a class="nav-link" href="/#verificar">Verificar SHA-256</a>
           <a class="nav-link" href="/releases.xml">RSS</a>
         </nav>
@@ -74,7 +75,7 @@
               <div>
                 <div class="dossier-ver"><a href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.2.0" target="_blank" rel="noopener noreferrer">v8.2.0</a></div>
                 <div class="dossier-date">2026-12-30</div>
-                <div class="dossier-license">Licencia MIT · x64</div>
+                <div class="dossier-license">Licencia MIT</div>
               </div>
             </div>
             <div class="dossier-body">
@@ -82,10 +83,10 @@
                 <h1>OtterSwiss</h1>
                 <span class="dossier-tagline">Suite de optimización, diagnóstico, archivos, 3D y multimedia</span>
               </div>
-              <p class="dossier-summary">Herramienta nativa en Win32 con optimización transaccional y rollback, extracción nativa de archivos .rar mediante OtterUnrar (reutilizando la ventana de .zip), perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE en vivo.</p>
+              <p class="dossier-summary">Herramienta nativa en Win32 con optimización transaccional y rollback, extracción paralela y cifrada (-p / -hp) de archivos .rar mediante OtterUnrar con aceleración SIMD/AES, perfiles rápidos con historial, inspector de hardware y S.M.A.R.T./NVMe, monitor térmico, limpiador seguro, visor/editor 3D offline y reproductores satélite con RIFE 4.17 Lite + FSR Vulkan en vivo.</p>
               <table class="spec-table" aria-label="Especificaciones técnicas de OtterSwiss">
                 <tbody>
-                  <tr><th>Motor / Plataforma</th><td>Rust nativo Win32 + Dioxus 0.7 (OtterUnrar + libmpv + VapourSynth + RIFE + FFmpeg) · Windows 10 / 11 (x64)</td></tr>
+                  <tr><th>Motor / Plataforma</th><td>Rust nativo Win32 + Dioxus 0.7 (OtterUnrar SIMD + libmpv + VapourSynth + RIFE + FFmpeg) · Windows 10 / 11 (x64)</td></tr>
                   <tr><th>Instalador</th><td><code>OtterSwiss-Setup-v8.2.0.exe</code> · 153,80 MB (161.268.921 bytes)</td></tr>
                   <tr><th>Integridad</th><td>SHA-256 (GitHub) / Canal oficial MSIX (Microsoft Store)</td></tr>
                   <tr>
@@ -103,12 +104,12 @@
                 </tbody>
               </table>
               <ul class="dossier-features">
-                <li>Extracción nativa de archivos .rar (RAR 1.4–7.0 y SFX) vía OtterUnrar en la misma ventana que .zip</li>
+                <li>Extracción nativa .rar paralela (hasta 8 hilos, SIMD/AES y soporte de contraseña -p / -hp) vía OtterUnrar</li>
                 <li>Optimización transaccional con respaldo atómico (backup.json) y rollback</li>
                 <li>Perfiles rápidos en Herramientas (limpieza, energía, reporte) e historial/deshacer</li>
                 <li>Buscador global Ctrl+K con Hub de la suite Otter y perfil compartido opcional (OtterSuite\prefs.json)</li>
                 <li>Menú contextual del Explorador en Program Files (HKLM) y por usuario (HKCU)</li>
-                <li>OtterSwiss Player con pistas audio/subtítulos, + Sub, reanudación local, GPU SmoothMotion, RIFE en vivo (+ Test RIFE) y RIFE offline (.mkv)</li>
+                <li>OtterSwiss Player con RIFE 4.17 Lite + FSR Vulkan en vivo (810p → 60 FPS), GPU Oversample y RIFE offline (.mkv)</li>
                 <li>10 idiomas (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) y manifiesto + script WinGet</li>
               </ul>
               <div class="dossier-actions">
@@ -121,7 +122,7 @@
                 <summary>Guía corta de primer uso</summary>
                 <ol>
                 <li>Instala desde GitHub o Microsoft Store (funciona tanto en Program Files como por usuario).</li>
-                <li>Usa el menú contextual «Extraer aquí con OtterSwiss» en archivos .zip o .rar para abrir la misma mini ventana de extracción.</li>
+                <li>Usa «Extraer aquí con OtterSwiss» en archivos .zip o .rar (incluidos RAR con contraseña o -hp) para abrir la mini ventana de extracción.</li>
                 <li>Pulsa Ctrl+K para saltar rápido a cualquier herramienta, perfil rápido o app de la suite Otter.</li>
                 </ol>
               </details>
@@ -139,6 +140,30 @@
           <div class="timeline">
             <article class="timeline-item">
               <div class="timeline-head">
+                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v8.2.0</span></div>
+                <time class="timeline-date" datetime="2026-12-30">2026-12-30</time>
+              </div>
+              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Soporte completo de contraseña para archivos RAR (incluidas cabeceras cifradas -hp y detección de CRC en RAR 3/4) con diálogo ES/EN en Archiver y MiniArchive sin guardar claves.</li><li><strong>Mejora:</strong> Motor OtterUnrar actualizado a v1.0.0 con aceleración SIMD/AES (aes, cbc, crc32fast, sha2, blake2s_simd a opt-level = 3) y eliminación de sync_all() por archivo manteniendo staging atómico (100× más rápido en miles de archivos pequeños).</li><li><strong>Docs:</strong> Atribución Apache-2.0 para rars-crypto y avisos completos de las nuevas dependencias criptográficas en THIRD_PARTY_NOTICES.md.</li></ul>
+              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.2.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-head">
+                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v8.1.1</span></div>
+                <time class="timeline-date" datetime="2026-12-29">2026-12-29</time>
+              </div>
+              <ul class="timeline-changes"><li><strong>Mejora:</strong> Extracción y verificación RAR en paralelo con hasta 8 trabajadores respetando presupuesto de memoria, cuota global y orden de cadenas sólidas.</li></ul>
+              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.1" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-head">
+                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v8.1.0</span></div>
+                <time class="timeline-date" datetime="2026-12-28">2026-12-28</time>
+              </div>
+              <ul class="timeline-changes"><li><strong>Nuevo:</strong> RIFE 4.17 Lite con inferencia adaptativa 810p → 60 FPS para fuentes CFR y opción experimental FSR Vulkan (EASU + RCAS sobre VkMat nativo) en OtterSwiss Player.</li></ul>
+              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-head">
                 <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v8.0.1</span></div>
                 <time class="timeline-date" datetime="2026-12-28">2026-12-28</time>
               </div>
@@ -153,30 +178,6 @@
               <ul class="timeline-changes"><li><strong>Nuevo:</strong> Integrado OtterUnrar (0.2.0, Rust puro sin dependencias externas) como motor nativo para extraer archivos .rar (RAR 1.4, 1.5–4.x, 5.0/7.0 y SFX) sin compresión RAR.</li><li><strong>Nuevo:</strong> Reutilizada la misma mini ventana (MiniArchiveView) y flujo del archivador de .zip para .rar, incluyendo entrada en el menú contextual del Explorador y textos ES/EN.</li></ul>
               <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
             </article>
-            <article class="timeline-item">
-              <div class="timeline-head">
-                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v7.9.0</span></div>
-                <time class="timeline-date" datetime="2026-12-27">2026-12-27</time>
-              </div>
-              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Selector de pistas de audio/subtítulos (aid/sid), carga de subtítulos externos (+ Sub) e historial local de reanudación (player_history.json) en OtterSwiss Player.</li><li><strong>Nuevo:</strong> Auto-prueba «Test RIFE» (RifeAutoTest) integrada en el reproductor: evalúa 1080p y 720p con el watchdog real antes de recomendar el mejor modo en vivo.</li><li><strong>Nuevo:</strong> Perfil compartido opcional de la suite Otter (%LOCALAPPDATA%\OtterSuite\prefs.json) en Configuración (10 idiomas), 6 README traducidos actualizados y script scripts/submit-winget.ps1.</li></ul>
-              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-head">
-                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v7.8.1</span></div>
-                <time class="timeline-date" datetime="2026-12-26">2026-12-26</time>
-              </div>
-              <ul class="timeline-changes"><li><strong>Corrección:</strong> Watchdog de «RIFE en vivo» (ERR-32): deja de depender de estimated-vf-fps y vuelve a GPU Oversample si time-pos avanza &lt;85 % del tiempo real × speed o frame-drop-count crece de forma sostenida durante 5 s.</li></ul>
-              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.1" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-head">
-                <div class="timeline-title"><strong>OtterSwiss</strong> <span class="ver-badge">v7.8.0</span></div>
-                <time class="timeline-date" datetime="2026-12-26">2026-12-26</time>
-              </div>
-              <ul class="timeline-changes"><li><strong>Nuevo:</strong> Modo «RIFE en vivo» dentro de mpv mediante VapourSynth portable (&lt;exe&gt;\vs\) con carga verificada LoadLibraryExW, opción 720p y bloqueo automático en HDR.</li><li><strong>Mejora:</strong> Simplificación de SmoothMotion (fuera OtterMotion FG; GPU Oversample por defecto con display-vdrop), salida RIFE offline en .mkv con subtítulos/adjuntos y estimación real de espacio por muestra.</li></ul>
-              <a class="timeline-link" href="https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.8.0" target="_blank" rel="noopener noreferrer">Ver lanzamiento en GitHub →</a>
-            </article>
           </div>
         </div>
       </section>
@@ -188,7 +189,7 @@
           <img src="/img/ottersolutions.png?v=12" alt="" width="26" height="26" class="brand-mark" />
           <div>
             <div class="footer-name">OtterSolutions</div>
-            <div class="footer-note">Código abierto bajo licencia MIT · No afiliado con Microsoft</div>
+            <div class="footer-note">Código abierto · No afiliado con Microsoft</div>
           </div>
         </div>
         <div class="footer-links">
@@ -196,6 +197,7 @@
           <a href="/otterhtml/">OtterHTML</a>
           <a href="/otteroffice/">OtterOffice</a>
           <a href="/otterswiss/">OtterSwiss</a>
+          <a href="/otterunrar/">OtterUnrar</a>
           <a href="/releases.xml">RSS</a>
         </div>
       </div>

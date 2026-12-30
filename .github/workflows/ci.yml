@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validar sintaxis, datos, i18n y CSP
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Comprobar sintaxis JS / MJS
+        run: |
+          node --check public/data.js
+          node --check public/data-en.js
+          node --check public/i18n.js
+          node --check public/app.js
+          node --check public/app-page.js
+          node --check public/tools.js
+          node --check public/theme-init.js
+          node --check src/worker.js
+          node --check functions/api/releases.js
+          node --check scripts/sync-releases.mjs
+          node --check scripts/validate-portal.mjs
+      - name: Verificar generación determinista y cumplimiento CSP
+        run: |
+          node scripts/sync-releases.mjs
+          node scripts/validate-portal.mjs
+          git diff --exit-code public/

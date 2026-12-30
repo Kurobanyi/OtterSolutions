@@ -99,6 +99,10 @@ window.OTTER_APPS_EN = {
         "Take a 30-question Mock Exam (with Guided Study mode) and save your JSON backup regularly."
       ],
       changelog: {
+        "v2.5.1": [
+          "Native Windows file dialogs (SaveFileDialog / OpenFileDialog) for exporting and importing JSON progress backups up to 10 MB in Tauri v2, keeping browser fallback.",
+          "Safe native opening of official certification links (learn.microsoft.com) and GitHub Issues reports via open_external_url."
+        ],
         "v2.5.0": [
           "Global Ctrl+K search, offline SVG Charts tab (bar, line, and pie), RFC 4180 CSV export, random practice datasets, and per-area study heatmap.",
           "Strict numeric parser (parseChartNumber) handling decimal commas/dots, thousands separators, and currency; negative values plotted below a zero baseline in bars/lines (excluded with notice in pie); numeric-only default column picker.",
@@ -136,27 +140,38 @@ window.OTTER_APPS_EN = {
       }
     },
     OtterSwiss: {
-      shortDesc: "Maintenance, S.M.A.R.T., 3D & GPU Player",
+      shortDesc: "Maintenance, S.M.A.R.T., 3D, encrypted RAR & GPU Player",
       tagline: "Optimization, diagnostics, archives, 3D and multimedia suite",
-      runtime: "Native Win32 Rust + Dioxus 0.7 (OtterUnrar + libmpv + VapourSynth + RIFE + FFmpeg)",
+      runtime: "Native Win32 Rust + Dioxus 0.7 (OtterUnrar SIMD + libmpv + VapourSynth + RIFE + FFmpeg)",
       verificationMethod: "SHA-256 (GitHub) / Official MSIX channel (Microsoft Store)",
       summary:
-        "Native Win32 tool featuring transactional optimization with rollback, native .rar extraction via OtterUnrar (reusing the .zip window), quick profiles with history, hardware and S.M.A.R.T./NVMe inspector, thermal monitor, safe cleaner, offline 3D viewer/editor, and satellite players with live RIFE.",
+        "Native Win32 tool featuring transactional optimization with rollback, parallel and password-protected (-p / -hp) .rar extraction via SIMD-accelerated OtterUnrar, quick profiles with history, hardware and S.M.A.R.T./NVMe inspector, thermal monitor, safe cleaner, offline 3D viewer/editor, and satellite players with live RIFE 4.17 Lite + FSR Vulkan.",
       highlights: [
-        "Native .rar extraction (RAR 1.4–7.0 & SFX) via OtterUnrar in the same window as .zip",
+        "Parallel native .rar extraction (up to 8 threads, SIMD/AES & -p / -hp password prompts) via OtterUnrar",
         "Transactional optimization with atomic backup (backup.json) and rollback",
         "Quick profiles in Tools (cleanup, power plan, report) with session history and undo",
         "Global Ctrl+K search with Otter Suite Hub and optional shared suite profile (OtterSuite\\prefs.json)",
         "Explorer context menu for both Program Files (HKLM) and per-user (HKCU) installs",
-        "OtterSwiss Player with audio/subtitle track pickers, + Sub, local resume, GPU SmoothMotion, Live RIFE (+ Test RIFE), and offline RIFE (.mkv)",
+        "OtterSwiss Player with live RIFE 4.17 Lite + FSR Vulkan (810p → 60 FPS), GPU Oversample, and offline RIFE (.mkv)",
         "10 languages (ES, EN, PT, FR, DE, IT, JA, ZH, LT, HI) and WinGet manifest + submission script"
       ],
       quickstart: [
         "Install from GitHub or Microsoft Store (works in both Program Files and per-user installs).",
-        "Use the “Extract here with OtterSwiss” right-click action on .zip or .rar files to open the same compact extraction window.",
+        "Use “Extract here with OtterSwiss” on .zip or .rar files (including password-protected or -hp RARs) to open the compact extraction window.",
         "Press Ctrl+K to jump straight to any tool, quick profile, or Otter suite app."
       ],
       changelog: {
+        "v8.2.0": [
+          "Full password support for RAR archives (including -hp encrypted headers and RAR 3/4 CRC detection) with ES/EN password prompts in Archiver and MiniArchive without persisting secrets.",
+          "Updated OtterUnrar engine to v1.0.0 with SIMD/AES acceleration (aes, cbc, crc32fast, sha2, blake2s_simd at opt-level = 3) and removed per-file sync_all() while keeping atomic staging (100× faster on thousands of small files).",
+          "Added Apache-2.0 attribution for rars-crypto and full third-party notices for accelerated crypto dependencies."
+        ],
+        "v8.1.1": [
+          "Parallel RAR extraction and verification with up to 8 workers within memory budget, enforcing global quota and solid-chain dictionary order."
+        ],
+        "v8.1.0": [
+          "RIFE 4.17 Lite with adaptive 810p → 60 FPS live inference for CFR sources plus experimental native FSR Vulkan (EASU + RCAS on VkMat) in OtterSwiss Player."
+        ],
         "v8.0.1": [
           "Explorer context menu for .rar and other archives (.zip, .rar, .7z, .tar, .tar.gz, .tgz): registered by default in the Inno Setup installer (archivemenu task) and fixed is_installed_in_hive to detect outdated menus after upgrading from v7.x."
         ],
@@ -232,32 +247,36 @@ window.OTTER_APPS_EN = {
       }
     },
     OtterUnrar: {
-      shortDesc: "Native RAR 1.4–7.0 extractor in pure Rust",
+      shortDesc: "Native RAR 1.4–7.0 extractor in Rust with SIMD/AES",
       tagline: "Pure-Rust port of UnRAR 7.2.4 (read and extract only)",
-      runtime: "Native Rust (cross-platform CLI & built-in engine in OtterSwiss v8.0+)",
-      verificationMethod: "SHA-256 (GitHub Releases)",
+      runtime: "Native Rust with SIMD/AES acceleration (cross-platform CLI & engine in OtterSwiss v8.0+)",
+      verificationMethod: "SHA-256 + SHA256SUMS (GitHub Releases)",
       license: "UnRAR (read/extract only)",
       summary:
-        "Pure-Rust port of UnRAR 7.2.4 focused strictly on reading, verifying, and extracting RAR archives (no RAR compression). Available as a cross-platform CLI and embedded natively inside OtterSwiss v8.0.0+.",
+        "Rust port of UnRAR 7.2.4 focused strictly on reading, verifying, and extracting RAR archives (no RAR compression), with optional SIMD/crypto acceleration (AES-NI/ARMv8, CRC32, SHA-2, and BLAKE2sp). Available as a cross-platform CLI and embedded natively inside OtterSwiss v8.0+.",
       highlights: [
         "Supports RAR 1.4, 1.5–4.x, 5.0/7.0, solid archives, split volumes, and SFX",
-        "LZ/Huffman decoders, safe PPMd without unsafe code, and standard RAR3 VM filters",
-        "CRC-32 and BLAKE2sp verification (serial & parallel) plus encrypted archive support (-p / -hp)",
-        "Path traversal protection, safe link handling, and resource limits",
+        "SIMD & crypto acceleration (AES, CBC, CRC32, SHA-2, BLAKE2sp) plus zero-dep portable mode",
+        "LZ/Huffman decoders, safe PPMd without unsafe code, RAR3 VM filters, and -p / -hp encryption",
+        "Path traversal protection, safe link handling, and strict memory/disk resource limits",
         "Lightweight binaries (~0.5 MB) for Windows x64, Linux x64/ARM64, and macOS x64/ARM64"
       ],
       quickstart: [
-        "Download the ZIP archive for your platform and verify its SHA-256 hash if desired.",
-        "Run `OtterUnrar l archive.rar` to list, `t` to test, or `x archive.rar dest/` to extract.",
-        "On Windows it is also built right into OtterSwiss v8.0.0+."
+        "Download the .tar.gz package for your platform and verify its SHA-256 against SHA256SUMS.",
+        "Run `OtterUnrar l archive.rar` to list, `t -mt4` to test in parallel, or `x archive.rar dest/` to extract.",
+        "On Windows it is also built right into OtterSwiss v8.2.0+."
       ],
       changelog: {
+        "v1.1.0": [
+          "Published all 5 official platform binaries (Windows x64, Linux x64/ARM64, and macOS x64/ARM64) with verified SHA256SUMS, official artwork, and unified CHANGELOG.md.",
+          "Added explicit Apache-2.0 attribution for rars-crypto in THIRD-PARTY-NOTICES.txt alongside full notices for accelerated dependencies."
+        ],
         "v1.0.0": [
-          "First stable release for Windows x64, Linux x64/ARM64, and macOS x64/ARM64 with full RAR 1.4–7.0, SFX, and split-volume extraction support.",
-          "Embedded natively inside OtterSwiss v8.0.0 to extract .rar files using the same window as .zip."
+          "First stable release for Windows x64, Linux x64/ARM64, and macOS x64/ARM64 with full RAR 1.4–7.0, SFX, unknown-size RAR5 entries, RAR3 UTF-16 names, and split-volume extraction support.",
+          "Embedded natively inside OtterSwiss v8.0+ to extract .rar files using the same window as .zip."
         ],
         "v0.2.0": [
-          "Parallel extraction, RAR 3/4 & RAR5 encryption (-p/-hp), RAR3 VM filters, SFX/link reading, and portable AES / BLAKE2sp optimizations."
+          "Parallel extraction, RAR 3/4 & RAR5 encryption (-p/-hp), RAR3 VM filters, SFX/link reading, and optional SIMD/AES acceleration."
         ]
       }
     }

@@ -1,12 +1,12 @@
 # OtterSolutions
 
-> Official portal for OtterSolutions: three free, open-source (MIT) Windows 10/11 (x64) desktop applications built with Rust, Tauri v2, and Dioxus — local-first, zero telemetry, verified with Minisign signatures and SHA-256 hashes.
+> Official portal for OtterSolutions: four free, open-source tools built with Rust, Tauri v2, and Dioxus — local-first, zero telemetry, verified with Minisign signatures and SHA-256 hashes.
 
 - **Official Website:** https://ottersolutions.org/
 - **Author / Maintainer:** Kurobanyi (https://github.com/Kurobanyi)
-- **License:** MIT (core source code of all three apps and this portal)
-- **Platform:** Windows 10 / 11 (x64)
-- **Last updated:** 2026-12-27
+- **Licenses:** MIT (OtterHTML, OtterOffice, OtterSwiss, and this portal) · UnRAR read/extract-only license (OtterUnrar)
+- **Platforms:** Windows 10 / 11 (x64) for desktop apps · Windows / Linux / macOS (x64 & ARM64) for OtterUnrar CLI
+- **Last updated:** 2026-12-30
 
 ## Applications
 
@@ -21,36 +21,47 @@
 - **Repository:** https://github.com/Kurobanyi/OtterHTML
 - **Release:** https://github.com/Kurobanyi/OtterHTML/releases/tag/v1.8.0
 
-### OtterOffice (`v2.5.0`)
+### OtterOffice (`v2.5.1`)
 - **Purpose:** Offline desktop study guide for Microsoft Office, Access, Power BI, and Microsoft Fabric (independent project, not affiliated with or endorsed by Microsoft).
 - **Stack:** Tauri v2 + Rust (system WebView2).
-- **Features:** 32 guided modules (English translations for areas and modules), global `Ctrl+K` command palette, per-area study heatmap, 930 daily challenges with balanced distractors and CI validation, spaced repetition by area, weak spots, timed mock exams (30 questions / 25 min) with Guided Study mode and history chart, keyboard shortcuts, offline 5×5 spreadsheet with safe no-eval formula engine, Excel/SQL/DAX lab, RFC 4180 CSV importer/exporter with executable SQL queries, offline SVG charts (bar/line with negative values below zero baseline, pie with notice, strict numeric parser), random practice datasets, 42-entry searchable shortcut/formula sheet, JSON backup, printable personal study certificate, 10-language UI, automated CI tests.
-- **Installer:** `OtterOffice_2.5.0_x64-setup.exe` · 2,967,407 bytes (2.83 MB)
-- **SHA-256 (Installer):** `502477713b7dc5715e7c7c7f12aeb78c6525bc93900b140f5777dd2ee4bc8ab8`
-- **Portable:** `OtterOffice.exe` · 9,474,048 bytes · SHA-256 `7136f5e012136f0c5634acd716c116c55d594b0173af6cf1cbec5378bb736fca`
+- **Features:** 32 guided modules (English translations for areas and modules), global `Ctrl+K` command palette, per-area study heatmap, 930 daily challenges with balanced distractors and CI validation, spaced repetition by area, weak spots, timed mock exams (30 questions / 25 min) with Guided Study mode and history chart, keyboard shortcuts, offline 5×5 spreadsheet with safe no-eval formula engine, Excel/SQL/DAX lab, RFC 4180 CSV importer/exporter with executable SQL queries, offline SVG charts (bar/line with negative values below zero baseline, pie with notice, strict numeric parser), random practice datasets, 42-entry searchable shortcut/formula sheet, native Windows JSON progress export/import dialogs and safe external certification links, printable personal study certificate, 10-language UI, automated CI tests.
+- **Installer:** `OtterOffice_2.5.1_x64-setup.exe` · 2,986,054 bytes (2.85 MB)
+- **SHA-256 (Installer):** `2cf8b429cf4bd04c9c268e147b807df29b1db930ffd983c88c4eec60f01dcaae`
+- **Portable:** `OtterOffice.exe` · 9,536,512 bytes · SHA-256 `69ecafdbe94424e7ad170aeef3be843abd0f9e581ebf9b8abcfcb3c1462d5b54`
 - **Integrity:** Minisign signature (`.sig`) + SHA-256
 - **Repository:** https://github.com/Kurobanyi/OtterOffice
-- **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.0
+- **Release:** https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.1
 
-### OtterSwiss (`v7.9.0`)
-- **Purpose:** Native Windows optimization, cleaning, diagnostics, 3D viewer/editor, and GPU/RIFE media player suite.
-- **Stack:** Native Win32 Rust + Dioxus 0.7 (`libmpv`, portable `VapourSynth R82`, `FFmpeg`, `rife-ncnn-vulkan`, `VapourSynth-RIFE-ncnn-Vulkan r9_mod_v33`).
-- **Features:** Transactional optimization with atomic `backup.json` and rollback, Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub (local install detection for OtterHTML/OtterOffice), optional shared Otter Suite preferences profile (`%LOCALAPPDATA%\OtterSuite\prefs.json`), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), OtterSwiss Player with audio/subtitle track pickers, external `+ Sub`, local playback resume (`player_history.json`), GPU Oversample (`display-vdrop`), Live RIFE (VapourSynth, zero disk writes, `720p` cap, HDR safeguard, real-time `time-pos`/drop watchdog, built-in `Test RIFE` benchmark) and offline RIFE `.mkv` output, 10-language UI, JSON settings backup/import, WinGet manifest + submission script.
-- **GitHub Installer:** `OtterSwiss-Setup-v7.9.0.exe` · 164,074,480 bytes (156.47 MB) · SHA-256 `25c462c9b9cb038ee55836e8c19a99af25f429ccc7106da790d0e61392e52868`
-- **Store Setup:** `OtterSwiss-Store-Setup-v7.9.0.exe` · 164,063,626 bytes (156.46 MB) · SHA-256 `bab9b38dbddaf9785f46113b096d2c42f8e854f4f43de356f405467f8f4e8ef4`
-- **Store ZIP:** `OtterSwiss-Store-v7.9.0-x64.zip` · 207,201,220 bytes (197.60 MB) · SHA-256 `7c22cb597b8f942f4a8a01524de28b1180ea43b9b223e7d3fb176a7234bef8b8`
+### OtterSwiss (`v8.2.0`)
+- **Purpose:** Native Windows optimization, cleaning, diagnostics, archive manager (`.zip`, `.rar`, `.7z`, `.tar.gz`), 3D viewer/editor, and GPU/RIFE media player suite.
+- **Stack:** Native Win32 Rust + Dioxus 0.7 (`OtterUnrar` SIMD/AES, `libmpv`, portable `VapourSynth R82`, `FFmpeg`, `rife-ncnn-vulkan`, `RIFE 4.17 Lite` + native `FSR Vulkan`).
+- **Features:** Transactional optimization with atomic `backup.json` and rollback, parallel and password-protected (`-p` / `-hp`) native `.rar` extraction via `OtterUnrar` (up to 8 workers, SIMD/AES acceleration, atomic staging), Quick Profiles and session history in Tools, global `Ctrl+K` command palette with Otter Suite Hub, optional shared Otter Suite preferences profile (`%LOCALAPPDATA%\OtterSuite\prefs.json`), Explorer context menu for both Program Files (HKLM) and per-user installs (HKCU), S.M.A.R.T./NVMe & hardware inspector, thermal monitor, offline 3D viewer (`.stl`, `.obj`, `.glb`, `.gltf`), OtterSwiss Player with audio/subtitle track pickers, external `+ Sub`, local playback resume (`player_history.json`), GPU Oversample (`display-vdrop`), Live RIFE 4.17 Lite (`810p → 60 FPS`, native `FSR Vulkan` EASU/RCAS, `720p` cap, HDR safeguard, real-time `time-pos`/drop watchdog, built-in `Test RIFE` benchmark) and offline RIFE `.mkv` output, 10-language UI, JSON settings backup/import, WinGet manifest + submission script.
+- **GitHub Installer:** `OtterSwiss-Setup-v8.2.0.exe` · 161,268,921 bytes (153.80 MB) · SHA-256 `0bb06475c7b3bfa1fbbf7d5b8360be881f28d931b99598a04b93ea7ebb29e819`
+- **Store Setup:** `OtterSwiss-Store-Setup-v8.2.0.exe` · 161,270,570 bytes (153.80 MB) · SHA-256 `34d17a3420666dadb5afd59c1a2afb5daaee7cb42ad348e038cda404dd23a62b`
+- **Store ZIP:** `OtterSwiss-Store-v8.2.0-x64.zip` · 204,406,735 bytes (194.94 MB) · SHA-256 `76d1236138552af12b52d43caccf5ae46772e962339a6f37fa1c830e0af729ed`
 - **Microsoft Store:** https://apps.microsoft.com/detail/9pnftq64v3kx
 - **Repository:** https://github.com/Kurobanyi/OtterSwiss
-- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v7.9.0
+- **Release:** https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.2.0
+
+### OtterUnrar (`v1.1.0`)
+- **Purpose:** Cross-platform native Rust port of UnRAR 7.2.4 strictly for reading, testing, and extracting RAR archives (RAR 1.4, 1.5–4.x, 5.0/7.0, solid, multi-volume, SFX, `-p` / `-hp` encrypted), also embedded inside OtterSwiss v8.0+.
+- **Stack:** Pure Rust with optional SIMD & crypto acceleration (`aes`, `cbc`, `crc32fast`, `sha2`, `blake2s_simd`) plus zero-dependency portable mode.
+- **Windows x64 Package:** `OtterUnrar-Windows-X64.tar.gz` · 466,049 bytes (0.44 MB) · SHA-256 `ce7ce85b9a5e4724b7348b6bb8126d0eb4a4e93d93b758db18e2a83452ccce34`
+- **Linux x64 Package:** `OtterUnrar-Linux-X64.tar.gz` · 537,481 bytes · SHA-256 `8947060b0c94417637b62fe17b0707ffc2030d3035a97548a0e8250ee4e80089`
+- **Linux ARM64 Package:** `OtterUnrar-Linux-ARM64.tar.gz` · 514,327 bytes · SHA-256 `e1d51c06b8b2fb68c814ff8ff56aabc7aec9f1926cfb9ed4b968b71723773182`
+- **macOS x64 Package:** `OtterUnrar-macOS-X64.tar.gz` · 515,938 bytes · SHA-256 `2c5d749a53cda6cdcd1b4ab533ca0e3a55de5420ec36a46c0d89b801f4314402`
+- **macOS ARM64 Package:** `OtterUnrar-macOS-ARM64.tar.gz` · 470,549 bytes · SHA-256 `d688bde2b883b7ff712f34788c93c13fc0f9658a07e49cff9605d9d0b44d7095`
+- **Repository:** https://github.com/Kurobanyi/OtterUnrar
+- **Release:** https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0
 
 ## Key Facts & Verification
-- **Dedicated App Pages:** https://ottersolutions.org/otterhtml/ · https://ottersolutions.org/otteroffice/ · https://ottersolutions.org/otterswiss/
+- **Dedicated App Pages:** https://ottersolutions.org/otterhtml/ · https://ottersolutions.org/otteroffice/ · https://ottersolutions.org/otterswiss/ · https://ottersolutions.org/otterunrar/
 - **Releases RSS Feed:** https://ottersolutions.org/releases.xml
 - **Troubleshooting Guide:** https://ottersolutions.org/#solucion-problemas
 - **Browser SHA-256 verifier:** https://ottersolutions.org/#verificar (uses Web Crypto API `crypto.subtle.digest('SHA-256')` locally; files are never uploaded).
 - **Local JSON backup viewer:** https://ottersolutions.org/#verificar (inspects OtterHTML/OtterOffice progress JSON locally with print support).
 - **Privacy Policy (OtterSwiss):** https://github.com/Kurobanyi/OtterSwiss/blob/main/PRIVACY.md
-- **Third-Party Notices (OtterSwiss):** https://github.com/Kurobanyi/OtterSwiss/blob/main/THIRD_PARTY_NOTICES.md
+- **Third-Party Notices (OtterSwiss & OtterUnrar):** https://github.com/Kurobanyi/OtterSwiss/blob/main/THIRD_PARTY_NOTICES.md · https://github.com/Kurobanyi/OtterUnrar/blob/main/THIRD-PARTY-NOTICES.txt
 - **Portal Source & Security Policy:** https://github.com/Kurobanyi/OtterSolutions
 - **Support / Bug Reports:** GitHub Issues on each repository.
-- **Trademark Notice:** OtterSolutions, OtterHTML, OtterOffice, and OtterSwiss are independent open-source projects not affiliated with, sponsored by, or endorsed by Microsoft Corporation.
+- **Trademark Notice:** OtterSolutions, OtterHTML, OtterOffice, OtterSwiss, and OtterUnrar are independent open-source projects not affiliated with, sponsored by, or endorsed by Microsoft Corporation or RARLAB.

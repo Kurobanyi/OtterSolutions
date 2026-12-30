@@ -13,7 +13,8 @@
   const APP_KEY_SUFFIX = {
     OtterHTML: "html",
     OtterOffice: "office",
-    OtterSwiss: "swiss"
+    OtterSwiss: "swiss",
+    OtterUnrar: "unrar"
   };
 
   const MS_STORE_SVG =
@@ -89,6 +90,7 @@
         app.summary,
       runtime: (enApp && enApp.runtime) || app.runtime,
       verificationMethod: (enApp && enApp.verificationMethod) || app.verificationMethod,
+      license: (enApp && enApp.license) || app.license,
       highlights: (enApp && Array.isArray(enApp.highlights) && enApp.highlights) || app.highlights,
       quickstart: (enApp && Array.isArray(enApp.quickstart) && enApp.quickstart) || app.quickstart
     };
@@ -162,6 +164,7 @@
   }
 
   function storeControlHtml(app) {
+    if (app.storeStatus === "none") return "";
     if (app.storeStatus === "available" && app.storeUrl) {
       const href = escapeHtml(safeUrl(app.storeUrl, ["apps.microsoft.com"]));
       return `
@@ -276,6 +279,13 @@
               .map((step) => `<li>${escapeHtml(step)}</li>`)
               .join("")}</ol></details>`
           : "";
+      const licenseLabel =
+        app.id === "OtterUnrar" ? (app.license || "UnRAR") : t("spec_license");
+      const isExeAsset = /\.exe$/i.test(String(app.assetName || ""));
+      const assetLabelKey = isExeAsset ? "spec_installer" : "spec_package";
+      const smartscreenHtml = isExeAsset
+        ? `<p class="smartscreen-note">${escapeHtml(t("smartscreen_prefix"))} <code class="smartscreen-cmd">${escapeHtml(psCmd)}</code>.</p>`
+        : "";
       return `
         <article class="app-dossier" id="app-${escapeHtml(app.id)}">
           <div class="dossier-rail">
@@ -283,7 +293,7 @@
             <div>
               <div class="dossier-ver"><a href="${releaseHref}" target="_blank" rel="noopener noreferrer">${escapeHtml(app.latestVersion)}</a></div>
               <div class="dossier-date">${escapeHtml(app.latestDate)}</div>
-              <div class="dossier-license">${escapeHtml(t("spec_license"))}</div>
+              <div class="dossier-license">${escapeHtml(licenseLabel)}</div>
             </div>
           </div>
           <div class="dossier-body">
@@ -295,7 +305,7 @@
             <table class="spec-table" aria-label="${escapeHtml(t("dossier_specs_aria", { app: app.name }))}">
               <tbody>
                 <tr><th>${escapeHtml(t("spec_engine"))}</th><td>${escapeHtml(app.runtime)} · ${escapeHtml(app.platform)}</td></tr>
-                <tr><th>${escapeHtml(t("spec_installer"))}</th><td><code>${escapeHtml(app.assetName)}</code> · ${escapeHtml(app.assetSize)}</td></tr>
+                <tr><th>${escapeHtml(t(assetLabelKey))}</th><td><code>${escapeHtml(app.assetName)}</code> · ${escapeHtml(app.assetSize)}</td></tr>
                 <tr><th>${escapeHtml(t("spec_integrity"))}</th><td>${escapeHtml(app.verificationMethod)}</td></tr>
                 <tr>
                   <th>SHA-256</th>
@@ -324,7 +334,7 @@
                 ${escapeHtml(t("btn_source"))}
               </a>
             </div>
-            <p class="smartscreen-note">${escapeHtml(t("smartscreen_prefix"))} <code class="smartscreen-cmd">${escapeHtml(psCmd)}</code>.</p>
+            ${smartscreenHtml}
           </div>
           ${quickstartHtml}
         </article>`;
@@ -578,11 +588,9 @@
   function init() {
     const initialLang = i18n.getLang();
     i18n.apply(initialLang);
-    if (initialLang !== "es") {
-      renderIndex();
-      renderDossiers();
-      renderChangelog();
-    }
+    renderIndex();
+    renderDossiers();
+    renderChangelog();
 
     const langSelect = $("lang-select");
     if (langSelect) {

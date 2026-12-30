@@ -4,9 +4,49 @@
     <title>OtterSolutions — Lanzamientos oficiales</title>
     <link>https://ottersolutions.org/</link>
     <atom:link href="https://ottersolutions.org/releases.xml" rel="self" type="application/rss+xml" />
-    <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice y OtterSwiss para Windows 10/11 x64.</description>
+    <description>Historial de lanzamientos verificados (Minisign / SHA-256) de OtterHTML, OtterOffice, OtterSwiss y OtterUnrar.</description>
     <language>es</language>
     <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>OtterSwiss v8.2.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.2.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.2.0</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] Soporte completo de contraseña para archivos RAR (incluidas cabeceras cifradas -hp y detección de CRC en RAR 3/4) con diálogo ES/EN en Archiver y MiniArchive sin guardar claves. · [Mejora] Motor OtterUnrar actualizado a v1.0.0 con aceleración SIMD/AES (aes, cbc, crc32fast, sha2, blake2s_simd a opt-level = 3) y eliminación de sync_all() por archivo manteniendo staging atómico (100× más rápido en miles de archivos pequeños). · [Docs] Atribución Apache-2.0 para rars-crypto y avisos completos de las nuevas dependencias criptográficas en THIRD_PARTY_NOTICES.md.</description>
+    </item>
+    <item>
+      <title>OtterUnrar v1.1.0</title>
+      <link>https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.1.0</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterUnrar</category>
+      <description>[Nuevo] Publicación de los 5 binarios oficiales (Windows x64, Linux x64/ARM64 y macOS x64/ARM64) con archivo SHA256SUMS verificado, logo oficial e historial CHANGELOG.md unificado. · [Docs] Añadida atribución explícita Apache-2.0 para rars-crypto en THIRD-PARTY-NOTICES.txt junto con avisos completos de dependencias aceleradas.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v8.1.1</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.1</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Mejora] Extracción y verificación RAR en paralelo con hasta 8 trabajadores respetando presupuesto de memoria, cuota global y orden de cadenas sólidas.</description>
+    </item>
+    <item>
+      <title>OtterOffice v2.5.1</title>
+      <link>https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.1</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterOffice/releases/tag/v2.5.1</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterOffice</category>
+      <description>[Corrección] Diálogos nativos de Windows (SaveFileDialog / OpenFileDialog) para exportar e importar progreso JSON hasta 10 MB en Tauri v2, conservando fallback en navegador. · [Corrección] Apertura nativa segura de enlaces oficiales de certificaciones (learn.microsoft.com) y reportes en GitHub Issues mediante open_external_url.</description>
+    </item>
+    <item>
+      <title>OtterSwiss v8.1.0</title>
+      <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.0</link>
+      <guid isPermaLink="true">https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.1.0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>OtterSwiss</category>
+      <description>[Nuevo] RIFE 4.17 Lite con inferencia adaptativa 810p → 60 FPS para fuentes CFR y opción experimental FSR Vulkan (EASU + RCAS sobre VkMat nativo) en OtterSwiss Player.</description>
+    </item>
     <item>
       <title>OtterSwiss v8.0.1</title>
       <link>https://github.com/Kurobanyi/OtterSwiss/releases/tag/v8.0.1</link>
@@ -29,7 +69,7 @@
       <guid isPermaLink="true">https://github.com/Kurobanyi/OtterUnrar/releases/tag/v1.0.0</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>OtterUnrar</category>
-      <description>[Nuevo] Primera versión estable publicada para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte completo de extracción RAR 1.4–7.0, SFX y volúmenes divididos. · [Nuevo] Motor integrado de forma nativa en OtterSwiss v8.0.0 para extraer archivos .rar con la misma ventana de .zip.</description>
+      <description>[Nuevo] Primera versión estable para Windows x64, Linux x64/ARM64 y macOS x64/ARM64 con soporte de extracción RAR 1.4–7.0, SFX, entradas de tamaño desconocido, nombres UTF-16 RAR3 y volúmenes divididos. · [Nuevo] Motor integrado de forma nativa en OtterSwiss v8.0+ para extraer archivos .rar con la misma ventana de .zip.</description>
     </item>
     <item>
       <title>OtterUnrar v0.2.0</title>
@@ -37,7 +77,7 @@
       <guid isPermaLink="true">https://github.com/Kurobanyi/OtterUnrar/releases/tag/v0.2.0</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>OtterUnrar</category>
-      <description>[Nuevo] Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y optimización de BLAKE2sp y AES portable.</description>
+      <description>[Nuevo] Extracción en paralelo, cifrado RAR 3/4 y RAR5 (-p/-hp), filtros VM RAR3, lectura de SFX/enlaces y aceleración opcional SIMD/AES.</description>
     </item>
     <item>
       <title>OtterSwiss v7.9.0</title>

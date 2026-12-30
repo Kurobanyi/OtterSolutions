@@ -22,12 +22,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-releases.mjs --fetch
-      - name: Comprobar sintaxis JS
+      - name: Comprobar sintaxis JS y paridad del portal
         run: |
           node --check public/data.js
           node --check public/data-en.js
           node --check public/i18n.js
+          node --check public/app.js
           node --check public/app-page.js
+          node scripts/validate-portal.mjs
       - name: Commit automático si hubo cambios
         run: |
           if [ -n "$(git status --porcelain)" ]; then
